@@ -57,10 +57,11 @@ void SlpmWidget::setupUi() {
     m_table = new QTableWidget();
     m_table->setColumnCount(4);
     m_table->setHorizontalHeaderLabels({"时间戳", "ECU", "原始 Payload", "解码摘要"});
-    m_table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::Fixed);
-    m_table->horizontalHeader()->setSectionResizeMode(1, QHeaderView::Fixed);
-    m_table->horizontalHeader()->setSectionResizeMode(2, QHeaderView::Fixed);
-    m_table->horizontalHeader()->setSectionResizeMode(3, QHeaderView::Stretch);
+    m_table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::Interactive);
+    m_table->horizontalHeader()->setSectionResizeMode(1, QHeaderView::Interactive);
+    m_table->horizontalHeader()->setSectionResizeMode(2, QHeaderView::Interactive);
+    m_table->horizontalHeader()->setSectionResizeMode(3, QHeaderView::Interactive);
+    m_table->horizontalHeader()->setStretchLastSection(true);
     m_table->setColumnWidth(0, 130);
     m_table->setColumnWidth(1, 60);
     m_table->setColumnWidth(2, 235);
