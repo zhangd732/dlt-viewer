@@ -1,0 +1,202 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HBD3_MR",
+    "description": "VIUR Core1 HBD驱动组3(座椅靠背/PSD锁/窗电机/门锁/后视镜折叠)",
+    "appId": "IOC1",
+    "contextId": "HBD3",
+    "payloadLength": 61,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatAdjMot_Back_MR_Cmd",
+      "label": "中排右座椅靠背调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatAdjMot_Back_MR_Duty",
+      "label": "中排右座椅靠背调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatAdjMot_Back_MR_Status",
+      "label": "中排右座椅靠背调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatAdjMot_Back_MR_Current",
+      "label": "中排右座椅靠背调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatAdjMot_Back_MR_Fault",
+      "label": "中排右座椅靠背调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatAdjMot_Back_MR_Cnt",
+      "label": "中排右座椅靠背调节计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "PSDLock_Ri_Cmd",
+      "label": "右侧PSD门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "PSDLock_Ri_Duty",
+      "label": "右侧PSD门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 14,
+      "name": "PSDLock_Ri_Status",
+      "label": "右侧PSD门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "PSDLock_Ri_Current",
+      "label": "右侧PSD门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 17,
+      "name": "PSDLock_Ri_Fault",
+      "label": "右侧PSD门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 21,
+      "name": "WinMot_RR_Cmd",
+      "label": "右后窗电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "WinMot_RR_Duty",
+      "label": "右后窗电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 24,
+      "name": "WinMot_RR_Status",
+      "label": "右后窗电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "WinMot_RR_Current",
+      "label": "右后窗电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 27,
+      "name": "WinMot_RR_Fault",
+      "label": "右后窗电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 31,
+      "name": "DoorLockPwrRels_FR_Cmd",
+      "label": "前右门锁电源释放命令",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "DoorLockPwrRels_FR_Duty",
+      "label": "前右门锁电源释放占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 34,
+      "name": "DoorLockPwrRels_FR_Status",
+      "label": "前右门锁电源释放驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 35,
+      "name": "DoorLockPwrRels_FR_Current",
+      "label": "前右门锁电源释放电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 37,
+      "name": "DoorLockPwrRels_FR_Fault",
+      "label": "前右门锁电源释放故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 41,
+      "name": "DoorLock_FR_Cmd",
+      "label": "前右门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 42,
+      "name": "DoorLock_FR_Duty",
+      "label": "前右门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 44,
+      "name": "DoorLock_FR_Status",
+      "label": "前右门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 45,
+      "name": "DoorLock_FR_Current",
+      "label": "前右门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 47,
+      "name": "DoorLock_FR_Fault",
+      "label": "前右门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 51,
+      "name": "ExtrMirrFoldMot_R_Cmd",
+      "label": "右外后视镜折叠电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 52,
+      "name": "ExtrMirrFoldMot_R_Duty",
+      "label": "右外后视镜折叠电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 54,
+      "name": "ExtrMirrFoldMot_R_Status",
+      "label": "右外后视镜折叠电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 55,
+      "name": "ExtrMirrFoldMot_R_Current",
+      "label": "右外后视镜折叠电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 57,
+      "name": "ExtrMirrFoldMot_R_Fault",
+      "label": "右外后视镜折叠电机故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HBD3_MR "
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC0_HSD2_MR",
+    "description": "VIUR Core0 大电流驱动输出2(高位灯/位置灯/电源)",
+    "appId": "IOC0",
+    "contextId": "HSD2",
+    "payloadLength": 32,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "PwrSply0_HSD6_Cmd",
+      "label": "电源0(HSD6)命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "PwrSply0_HSD6_Status",
+      "label": "电源0(HSD6)驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "PwrSply0_HSD6_Current",
+      "label": "电源0(HSD6)电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 4,
+      "name": "PwrSply0_HSD6_Fault",
+      "label": "电源0(HSD6)故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "PwrSply7_HSD9_Cmd",
+      "label": "电源7(HSD9)命令",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "PwrSply7_HSD9_Status",
+      "label": "电源7(HSD9)驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "PwrSply7_HSD9_Current",
+      "label": "电源7(HSD9)电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 12,
+      "name": "PwrSply7_HSD9_Fault",
+      "label": "电源7(HSD9)故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 16,
+      "name": "PwrSply2_HSD4_Cmd",
+      "label": "电源2(HSD4)命令",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "PwrSply2_HSD4_Status",
+      "label": "电源2(HSD4)驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "PwrSply2_HSD4_Current",
+      "label": "电源2(HSD4)电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 20,
+      "name": "PwrSply2_HSD4_Fault",
+      "label": "电源2(HSD4)故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 24,
+      "name": "PwrSply3_HSD5_Cmd",
+      "label": "电源3(HSD5)命令",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "PwrSply3_HSD5_Status",
+      "label": "电源3(HSD5)驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "PwrSply3_HSD5_Current",
+      "label": "电源3(HSD5)电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 28,
+      "name": "PwrSply3_HSD5_Fault",
+      "label": "电源3(HSD5)故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC0_HSD2_MR "
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_LSD2",
+    "description": "VIUR Core1 小电流驱动输出2(喇叭/中排左座椅通风靠背)",
+    "appId": "IOC1",
+    "contextId": "LSD2",
+    "payloadLength": 20,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Horn_Cmd",
+      "label": "喇叭命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Horn_Duty",
+      "label": "喇叭占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "Horn_Status",
+      "label": "喇叭驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Horn_Current",
+      "label": "喇叭电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "Horn_Fault",
+      "label": "喇叭故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatFanAssy_Back_ML_Vent_Cmd",
+      "label": "中排左座椅通风靠背命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatFanAssy_Back_ML_Vent_Duty",
+      "label": "中排左座椅通风靠背占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatFanAssy_Back_ML_Vent_Status",
+      "label": "中排左座椅通风靠背驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatFanAssy_Back_ML_Vent_Current",
+      "label": "中排左座椅通风靠背电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatFanAssy_Back_ML_Vent_Fault",
+      "label": "中排左座椅通风靠背故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "喇叭: Cmd={Horn_Cmd} Duty={Horn_Duty} 状态={Horn_Status} 电流={Horn_Current}mA 故障={Horn_Fault} | 中排左座椅通风靠背: Cmd={SeatFanAssy_Back_ML_Vent_Cmd} Duty={SeatFanAssy_Back_ML_Vent_Duty} 状态={SeatFanAssy_Back_ML_Vent_Status} 电流={SeatFanAssy_Back_ML_Vent_Current}mA 故障={SeatFanAssy_Back_ML_Vent_Fault}",
+    "shortTemplate": "LSD2 喇叭Cmd={Horn_Cmd} Duty={Horn_Duty} 座椅通风Cmd={SeatFanAssy_Back_ML_Vent_Cmd} Duty={SeatFanAssy_Back_ML_Vent_Duty}"
+  }
+}

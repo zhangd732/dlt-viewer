@@ -1,0 +1,88 @@
+{
+  "protocol": {
+    "name": "VIUL_PWRM_ML01",
+    "description": "VIUL电源管理状态",
+    "appId": "PWRM",
+    "contextId": "ML01",
+    "payloadLength": 13,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "UBD1Volt",
+      "label": "UBD1电压",
+      "type": "uint16"
+    },
+    {
+      "offset": 2,
+      "name": "VoltageMngr_State_0",
+      "label": "电压管理状态0",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "VoltageMngr_State_1",
+      "label": "电压管理状态1",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "VoltageMngr_State_2",
+      "label": "电压管理状态2",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "VoltageMngr_State_3",
+      "label": "电压管理状态3",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "VoltageMngr_State_4",
+      "label": "电压管理状态4",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "VoltageMngr_State_5",
+      "label": "电压管理状态5",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "VoltageMngr_State_6",
+      "label": "电压管理状态6",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "VoltageMngr_State_7",
+      "label": "电压管理状态7",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "VoltageMngr_State_8",
+      "label": "电压管理状态8",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "VoltageMngr_State_9",
+      "label": "电压管理状态9",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "VoltageMngr_State_10",
+      "label": "电压管理状态10",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PWRM_ML01 "
+  }
+}

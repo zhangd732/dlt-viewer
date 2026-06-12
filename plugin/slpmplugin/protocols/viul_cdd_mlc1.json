@@ -1,0 +1,100 @@
+{
+  "protocol": {
+    "name": "VIUL_CDD_MLC1",
+    "description": "VIUL Core1 CDD MLC1诊断(DRV871x/DRV890x/VN9Dxx)",
+    "appId": "CDD",
+    "contextId": "MLC1",
+    "payloadLength": 20,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DRV871x_DeviceFault_0",
+      "label": "DRV871x设备故障[0]",
+      "type": "uint16"
+    },
+    {
+      "offset": 2,
+      "name": "DRV871x_DeviceFault_1",
+      "label": "DRV871x设备故障[1]",
+      "type": "uint16"
+    },
+    {
+      "offset": 4,
+      "name": "DRV871x_DeviceFault_2",
+      "label": "DRV871x设备故障[2]",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "DRV871x_DeviceFault_3",
+      "label": "DRV871x设备故障[3]",
+      "type": "uint16"
+    },
+    {
+      "offset": 8,
+      "name": "DRV871x_DeviceFault_4",
+      "label": "DRV871x设备故障[4]",
+      "type": "uint16"
+    },
+    {
+      "offset": 10,
+      "name": "DRV871x_DeviceFault_5",
+      "label": "DRV871x设备故障[5]",
+      "type": "uint16"
+    },
+    {
+      "offset": 12,
+      "name": "DRV890x_DeviceFault_0",
+      "label": "DRV890x设备故障[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "DRV890x_DeviceFault_1",
+      "label": "DRV890x设备故障[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "DRV890x_DeviceFault_2",
+      "label": "DRV890x设备故障[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "DRV890x_DeviceFault_3",
+      "label": "DRV890x设备故障[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "DRV890x_DeviceFault_4",
+      "label": "DRV890x设备故障[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "VN9Dxx_DeviceStatus_0",
+      "label": "VN9Dxx设备状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "VN9Dxx_DeviceStatus_1",
+      "label": "VN9Dxx设备状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "VN9Dxx_DeviceStatus_2",
+      "label": "VN9Dxx设备状态[2]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "CDD_MLC1 "
+  }
+}

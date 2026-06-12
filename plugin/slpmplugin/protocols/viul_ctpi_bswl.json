@@ -1,0 +1,136 @@
+{
+  "protocol": {
+    "name": "VIUL_CTPI_BSWL",
+    "description": "VIUL Core1 CanTp信息",
+    "appId": "CTPI",
+    "contextId": "BSWL",
+    "payloadLength": 20,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CanTpData_0",
+      "label": "CanTp数据[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "CanTpData_1",
+      "label": "CanTp数据[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "CanTpData_2",
+      "label": "CanTp数据[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "CanTpData_3",
+      "label": "CanTp数据[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "CanTpData_4",
+      "label": "CanTp数据[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "CanTpData_5",
+      "label": "CanTp数据[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "CanTpData_6",
+      "label": "CanTp数据[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "CanTpData_7",
+      "label": "CanTp数据[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "CanTpData_8",
+      "label": "CanTp数据[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "CanTpData_9",
+      "label": "CanTp数据[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "CanTpData_10",
+      "label": "CanTp数据[10]",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "CanTpData_11",
+      "label": "CanTp数据[11]",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "CanTpData_12",
+      "label": "CanTp数据[12]",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "CanTpData_13",
+      "label": "CanTp数据[13]",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "CanTpData_14",
+      "label": "CanTp数据[14]",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "CanTpData_15",
+      "label": "CanTp数据[15]",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "CanTpData_16",
+      "label": "CanTp数据[16]",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "CanTpData_17",
+      "label": "CanTp数据[17]",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "CanTpData_18",
+      "label": "CanTp数据[18]",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "CanTpData_19",
+      "label": "CanTp数据[19]",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "CTPI_BSWL "
+  }
+}

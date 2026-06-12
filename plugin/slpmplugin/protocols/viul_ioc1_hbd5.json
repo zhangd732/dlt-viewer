@@ -1,0 +1,136 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HBD5",
+    "description": "VIUL Core1 HBD驱动组5(门锁/后视镜调节)",
+    "appId": "IOC1",
+    "contextId": "HBD5",
+    "payloadLength": 40,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DoorLockPwrRels_RL_Cmd",
+      "label": "右后门锁电源释放命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "DoorLockPwrRels_RL_Duty",
+      "label": "右后门锁电源释放占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "DoorLockPwrRels_RL_Status",
+      "label": "右后门锁电源释放驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "DoorLockPwrRels_RL_Current",
+      "label": "右后门锁电源释放电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "DoorLockPwrRels_RL_Fault",
+      "label": "右后门锁电源释放故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "DoorLock_RL_Cmd",
+      "label": "右后门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "DoorLock_RL_Duty",
+      "label": "右后门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "DoorLock_RL_Status",
+      "label": "右后门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "DoorLock_RL_Current",
+      "label": "右后门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "DoorLock_RL_Fault",
+      "label": "右后门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SlideRMot_ExtrMirrAdjYpos_L_Cmd",
+      "label": "左外后视镜Y向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SlideRMot_ExtrMirrAdjYpos_L_Duty",
+      "label": "左外后视镜Y向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SlideRMot_ExtrMirrAdjYpos_L_Status",
+      "label": "左外后视镜Y向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SlideRMot_ExtrMirrAdjYpos_L_Current",
+      "label": "左外后视镜Y向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SlideRMot_ExtrMirrAdjYpos_L_Fault",
+      "label": "左外后视镜Y向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "SlideRMot_ExtrMirrAdjXpos_L_Cmd",
+      "label": "左外后视镜X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "SlideRMot_ExtrMirrAdjXpos_L_Duty",
+      "label": "左外后视镜X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "SlideRMot_ExtrMirrAdjXpos_L_Status",
+      "label": "左外后视镜X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "SlideRMot_ExtrMirrAdjXpos_L_Current",
+      "label": "左外后视镜X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "SlideRMot_ExtrMirrAdjXpos_L_Fault",
+      "label": "左外后视镜X向调节故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "右后门锁电源释放={DoorLockPwrRels_RL_Cmd} | 右后门锁={DoorLock_RL_Cmd} | 左外后视镜Y向调节={SlideRMot_ExtrMirrAdjYpos_L_Cmd} | 左外后视镜X向调节={SlideRMot_ExtrMirrAdjXpos_L_Cmd}",
+    "shortTemplate": "IOC1_HBD5 DoorLockPwrRels_RL={DoorLockPwrRels_RL_Cmd} DoorLock_RL={DoorLock_RL_Cmd} SlideRMot_ExtrMirrAdjYpos_L={SlideRMot_ExtrMirrAdjYpos_L_Cmd} SlideRMot_ExtrMirrAdjXpos_L={SlideRMot_ExtrMirrAdjXpos_L_Cmd}"
+  }
+}

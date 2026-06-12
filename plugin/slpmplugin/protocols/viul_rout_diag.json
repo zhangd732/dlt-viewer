@@ -1,0 +1,172 @@
+{
+  "protocol": {
+    "name": "VIUL_ROUT_DIAG",
+    "description": "VIUL Core1 诊断路由DoIP信息",
+    "appId": "ROUT",
+    "contextId": "DIAG",
+    "payloadLength": 26,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DigRtData_0",
+      "label": "诊断路由数据[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "DigRtData_1",
+      "label": "诊断路由数据[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "DigRtData_2",
+      "label": "诊断路由数据[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "DigRtData_3",
+      "label": "诊断路由数据[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "DigRtData_4",
+      "label": "诊断路由数据[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "DigRtData_5",
+      "label": "诊断路由数据[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "DigRtData_6",
+      "label": "诊断路由数据[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "DigRtData_7",
+      "label": "诊断路由数据[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "DigRtData_8",
+      "label": "诊断路由数据[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "DigRtData_9",
+      "label": "诊断路由数据[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "DigRtData_10",
+      "label": "诊断路由数据[10]",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "DigRtData_11",
+      "label": "诊断路由数据[11]",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "DigRtData_12",
+      "label": "诊断路由数据[12]",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "DigRtData_13",
+      "label": "诊断路由数据[13]",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "DigRtData_14",
+      "label": "诊断路由数据[14]",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "DigRtData_15",
+      "label": "诊断路由数据[15]",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "DigRtData_16",
+      "label": "诊断路由数据[16]",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "DigRtData_17",
+      "label": "诊断路由数据[17]",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "DigRtData_18",
+      "label": "诊断路由数据[18]",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "DigRtData_19",
+      "label": "诊断路由数据[19]",
+      "type": "uint8"
+    },
+    {
+      "offset": 20,
+      "name": "DigRtData_20",
+      "label": "诊断路由数据[20]",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "DigRtData_21",
+      "label": "诊断路由数据[21]",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "DigRtData_22",
+      "label": "诊断路由数据[22]",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "DigRtData_23",
+      "label": "诊断路由数据[23]",
+      "type": "uint8"
+    },
+    {
+      "offset": 24,
+      "name": "DigRtData_24",
+      "label": "诊断路由数据[24]",
+      "type": "uint8"
+    },
+    {
+      "offset": 25,
+      "name": "DigRtData_25",
+      "label": "诊断路由数据[25]",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "ROUT_DIAG "
+  }
+}

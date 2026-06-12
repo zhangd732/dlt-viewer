@@ -1,0 +1,82 @@
+{
+  "protocol": {
+    "name": "VIUR_PWRM_MR01",
+    "description": "VIUR 右舱电源管理状态(UBD1电压/电压管理器状态)",
+    "appId": "PWRM",
+    "contextId": "MR01",
+    "payloadLength": 12,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "UBD1Volt",
+      "label": "UBD1电压(mV)",
+      "type": "uint16"
+    },
+    {
+      "offset": 2,
+      "name": "VoltageMngr_State_0",
+      "label": "电压管理器状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "VoltageMngr_State_1",
+      "label": "电压管理器状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "VoltageMngr_State_2",
+      "label": "电压管理器状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "VoltageMngr_State_3",
+      "label": "电压管理器状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "VoltageMngr_State_4",
+      "label": "电压管理器状态[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "VoltageMngr_State_5",
+      "label": "电压管理器状态[5]",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "VoltageMngr_State_6",
+      "label": "电压管理器状态[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "VoltageMngr_State_7",
+      "label": "电压管理器状态[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "VoltageMngr_State_8",
+      "label": "电压管理器状态[8]",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "VoltageMngr_State_9",
+      "label": "电压管理器状态[9]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PWRM_MR01 "
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HBD3",
+    "description": "VIUL Core1 HBD驱动组3(座椅调节/门锁/后视镜折叠)",
+    "appId": "IOC1",
+    "contextId": "HBD3",
+    "payloadLength": 63,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatAdjMot_Ypos_FL_Cmd",
+      "label": "前左座椅Y向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatAdjMot_Ypos_FL_Duty",
+      "label": "前左座椅Y向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatAdjMot_Ypos_FL_Status",
+      "label": "前左座椅Y向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatAdjMot_Ypos_FL_Current",
+      "label": "前左座椅Y向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatAdjMot_Ypos_FL_Fault",
+      "label": "前左座椅Y向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "DoorLockPwrSuc_FL_Cmd",
+      "label": "前左门锁电源吸合命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "DoorLockPwrSuc_FL_Duty",
+      "label": "前左门锁电源吸合占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "DoorLockPwrSuc_FL_Status",
+      "label": "前左门锁电源吸合驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "DoorLockPwrSuc_FL_Current",
+      "label": "前左门锁电源吸合电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "DoorLockPwrSuc_FL_Fault",
+      "label": "前左门锁电源吸合故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatAdjMot_Xpos_TRL_Cmd",
+      "label": "三排左座椅X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SeatAdjMot_Xpos_TRL_Duty",
+      "label": "三排左座椅X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SeatAdjMot_Xpos_TRL_Status",
+      "label": "三排左座椅X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SeatAdjMot_Xpos_TRL_Current",
+      "label": "三排左座椅X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SeatAdjMot_Xpos_TRL_Fault",
+      "label": "三排左座椅X向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "SeatAdjMot_Leg_ML_Cmd",
+      "label": "中排左座椅腿托调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "SeatAdjMot_Leg_ML_Duty",
+      "label": "中排左座椅腿托调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "SeatAdjMot_Leg_ML_Status",
+      "label": "中排左座椅腿托调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "SeatAdjMot_Leg_ML_Current",
+      "label": "中排左座椅腿托调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "SeatAdjMot_Leg_ML_Fault",
+      "label": "中排左座椅腿托调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "PSDLock_Le_Cmd",
+      "label": "左侧PSD门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "PSDLock_Le_Duty",
+      "label": "左侧PSD门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "PSDLock_Le_Status",
+      "label": "左侧PSD门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "PSDLock_Le_Current",
+      "label": "左侧PSD门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "PSDLock_Le_Fault",
+      "label": "左侧PSD门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "ExtrMirrFoldMot_L_Cmd",
+      "label": "左外后视镜折叠电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "ExtrMirrFoldMot_L_Duty",
+      "label": "左外后视镜折叠电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "ExtrMirrFoldMot_L_Status",
+      "label": "左外后视镜折叠电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "ExtrMirrFoldMot_L_Current",
+      "label": "左外后视镜折叠电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "ExtrMirrFoldMot_L_Fault",
+      "label": "左外后视镜折叠电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 60,
+      "name": "SeatAdjMot_Leg_ML_Cnt",
+      "label": "中排左座椅腿托计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 61,
+      "name": "SeatAdjMot_Xpos_TRL_Cnt",
+      "label": "三排左座椅X向计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 62,
+      "name": "SeatAdjMot_Ypos_FL_Cnt",
+      "label": "前左座椅Y向计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "前左座椅Y向调节={SeatAdjMot_Ypos_FL_Cmd} | 前左门锁电源吸合={DoorLockPwrSuc_FL_Cmd} | 三排左座椅X向调节={SeatAdjMot_Xpos_TRL_Cmd} | 中排左座椅腿托调节={SeatAdjMot_Leg_ML_Cmd} | 左侧PSD门锁={PSDLock_Le_Cmd} | 左外后视镜折叠电机={ExtrMirrFoldMot_L_Cmd}",
+    "shortTemplate": "IOC1_HBD3 SeatAdjMot_Ypos_FL={SeatAdjMot_Ypos_FL_Cmd} DoorLockPwrSuc_FL={DoorLockPwrSuc_FL_Cmd} SeatAdjMot_Xpos_TRL={SeatAdjMot_Xpos_TRL_Cmd} SeatAdjMot_Leg_ML={SeatAdjMot_Leg_ML_Cmd}"
+  }
+}

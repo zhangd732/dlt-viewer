@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_LSD1_MR",
+    "description": "VIUR Core1 小电流驱动输出1(座椅通风/洗涤泵)",
+    "appId": "IOC1",
+    "contextId": "LSD1",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatFanAssy_Back_MR_Vent_Cmd",
+      "label": "中排右座椅靠背通风命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatFanAssy_Back_MR_Vent_Duty",
+      "label": "中排右座椅靠背通风占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatFanAssy_Back_MR_Vent_Status",
+      "label": "中排右座椅靠背通风驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatFanAssy_Back_MR_Vent_Current",
+      "label": "中排右座椅靠背通风电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatFanAssy_Back_MR_Vent_Fault",
+      "label": "中排右座椅靠背通风故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatFanAssy_Back_FR_Cmd",
+      "label": "前右座椅靠背通风命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatFanAssy_Back_FR_Duty",
+      "label": "前右座椅靠背通风占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatFanAssy_Back_FR_Status",
+      "label": "前右座椅靠背通风驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatFanAssy_Back_FR_Current",
+      "label": "前右座椅靠背通风电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatFanAssy_Back_FR_Fault",
+      "label": "前右座椅靠背通风故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatFanAssy_Cush_FR_Cmd",
+      "label": "前右座椅坐垫通风命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SeatFanAssy_Cush_FR_Duty",
+      "label": "前右座椅坐垫通风占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SeatFanAssy_Cush_FR_Status",
+      "label": "前右座椅坐垫通风驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SeatFanAssy_Cush_FR_Current",
+      "label": "前右座椅坐垫通风电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SeatFanAssy_Cush_FR_Fault",
+      "label": "前右座椅坐垫通风故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "SeatFanAssy_Cush_MR_Vent_Cmd",
+      "label": "中排右座椅坐垫通风命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "SeatFanAssy_Cush_MR_Vent_Duty",
+      "label": "中排右座椅坐垫通风占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "SeatFanAssy_Cush_MR_Vent_Status",
+      "label": "中排右座椅坐垫通风驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "SeatFanAssy_Cush_MR_Vent_Current",
+      "label": "中排右座椅坐垫通风电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "SeatFanAssy_Cush_MR_Vent_Fault",
+      "label": "中排右座椅坐垫通风故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "DHW_R_Cmd",
+      "label": "右侧洗涤泵命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "DHW_R_Duty",
+      "label": "右侧洗涤泵占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "DHW_R_Status",
+      "label": "右侧洗涤泵驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "DHW_R_Current",
+      "label": "右侧洗涤泵电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "DHW_R_Fault",
+      "label": "右侧洗涤泵故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "DHW_F_Cmd",
+      "label": "前洗涤泵命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "DHW_F_Duty",
+      "label": "前洗涤泵占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "DHW_F_Status",
+      "label": "前洗涤泵驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "DHW_F_Current",
+      "label": "前洗涤泵电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "DHW_F_Fault",
+      "label": "前洗涤泵故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_LSD1_MR "
+  }
+}

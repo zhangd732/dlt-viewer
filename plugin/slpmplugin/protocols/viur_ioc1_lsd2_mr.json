@@ -1,0 +1,52 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_LSD2_MR",
+    "description": "VIUR Core1 小电流驱动输出2(雨刮/Crash计数)",
+    "appId": "IOC1",
+    "contextId": "LSD2",
+    "payloadLength": 11,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SngSpdWipr_R_Cmd",
+      "label": "右侧单速雨刮命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SngSpdWipr_R_Duty",
+      "label": "右侧单速雨刮占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SngSpdWipr_R_Status",
+      "label": "右侧单速雨刮驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SngSpdWipr_R_Current",
+      "label": "右侧单速雨刮电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SngSpdWipr_R_Fault",
+      "label": "右侧单速雨刮故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Crash_VIUMR_Cnt",
+      "label": "碰撞计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_LSD2_MR "
+  }
+}

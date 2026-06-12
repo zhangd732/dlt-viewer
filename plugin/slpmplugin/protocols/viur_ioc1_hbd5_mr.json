@@ -1,0 +1,184 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HBD5_MR",
+    "description": "VIUR Core1 HBD驱动组5(座椅调节/PSD电机/油箱盖锁/后视镜调节)",
+    "appId": "IOC1",
+    "contextId": "HBD5",
+    "payloadLength": 53,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatAdjMot_Allbackpos_MR_Cmd",
+      "label": "中排右座椅整体放倒命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatAdjMot_Allbackpos_MR_Duty",
+      "label": "中排右座椅整体放倒占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatAdjMot_Allbackpos_MR_Status",
+      "label": "中排右座椅整体放倒驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatAdjMot_Allbackpos_MR_Current",
+      "label": "中排右座椅整体放倒电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatAdjMot_Allbackpos_MR_Fault",
+      "label": "中排右座椅整体放倒故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatAdjMot_Allbackpos_MR_Cnt",
+      "label": "中排右座椅整体放倒计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "PSDMotor_Ri_Cmd",
+      "label": "右侧PSD电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "PSDMotor_Ri_Duty",
+      "label": "右侧PSD电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 14,
+      "name": "PSDMotor_Ri_Status",
+      "label": "右侧PSD电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "PSDMotor_Ri_Current",
+      "label": "右侧PSD电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 17,
+      "name": "PSDMotor_Ri_Fault",
+      "label": "右侧PSD电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 21,
+      "name": "PSDMotor_Ri_CntA",
+      "label": "右侧PSD电机A计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "PSDMotor_Ri_CntB",
+      "label": "右侧PSD电机B计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "GasolineDoorLock_Cmd",
+      "label": "油箱盖锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "GasolineDoorLock_Duty",
+      "label": "油箱盖锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "GasolineDoorLock_Status",
+      "label": "油箱盖锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "GasolineDoorLock_Current",
+      "label": "油箱盖锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 29,
+      "name": "GasolineDoorLock_Fault",
+      "label": "油箱盖锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 33,
+      "name": "ExtrMirrAdjYpos_R_Cmd",
+      "label": "右外后视镜Y向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "ExtrMirrAdjYpos_R_Duty",
+      "label": "右外后视镜Y向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "ExtrMirrAdjYpos_R_Status",
+      "label": "右外后视镜Y向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 37,
+      "name": "ExtrMirrAdjYpos_R_Current",
+      "label": "右外后视镜Y向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 39,
+      "name": "ExtrMirrAdjYpos_R_Fault",
+      "label": "右外后视镜Y向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 43,
+      "name": "ExtrMirrAdjXpos_R_Cmd",
+      "label": "右外后视镜X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "ExtrMirrAdjXpos_R_Duty",
+      "label": "右外后视镜X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "ExtrMirrAdjXpos_R_Status",
+      "label": "右外后视镜X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 47,
+      "name": "ExtrMirrAdjXpos_R_Current",
+      "label": "右外后视镜X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 49,
+      "name": "ExtrMirrAdjXpos_R_Fault",
+      "label": "右外后视镜X向调节故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HBD5_MR "
+  }
+}

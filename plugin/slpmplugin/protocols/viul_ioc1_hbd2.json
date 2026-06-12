@@ -1,0 +1,214 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HBD2",
+    "description": "VIUL Core1 HBD驱动组2(门把手/窗电机/充电锁/座椅调节)",
+    "appId": "IOC1",
+    "contextId": "HBD2",
+    "payloadLength": 63,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DoorHandler_RL_Cmd",
+      "label": "右后门把手命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "DoorHandler_RL_Duty",
+      "label": "右后门把手占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "DoorHandler_RL_Status",
+      "label": "右后门把手驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "DoorHandler_RL_Current",
+      "label": "右后门把手电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "DoorHandler_RL_Fault",
+      "label": "右后门把手故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "WinMot_RL_Cmd",
+      "label": "右后窗电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "WinMot_RL_Duty",
+      "label": "右后窗电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "WinMot_RL_Status",
+      "label": "右后窗电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "WinMot_RL_Current",
+      "label": "右后窗电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "WinMot_RL_Fault",
+      "label": "右后窗电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "ACChrgElectcLock_Cmd",
+      "label": "交流充电电子锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "ACChrgElectcLock_Duty",
+      "label": "交流充电电子锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "ACChrgElectcLock_Status",
+      "label": "交流充电电子锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "ACChrgElectcLock_Current",
+      "label": "交流充电电子锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "ACChrgElectcLock_Fault",
+      "label": "交流充电电子锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "SeatAdjMot_Xpos_ML_Cmd",
+      "label": "中排左座椅X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "SeatAdjMot_Xpos_ML_Duty",
+      "label": "中排左座椅X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "SeatAdjMot_Xpos_ML_Status",
+      "label": "中排左座椅X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "SeatAdjMot_Xpos_ML_Current",
+      "label": "中排左座椅X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "SeatAdjMot_Xpos_ML_Fault",
+      "label": "中排左座椅X向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "SeatAdjMot_Back_ML_Cmd",
+      "label": "中排左座椅靠背调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "SeatAdjMot_Back_ML_Duty",
+      "label": "中排左座椅靠背调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "SeatAdjMot_Back_ML_Status",
+      "label": "中排左座椅靠背调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "SeatAdjMot_Back_ML_Current",
+      "label": "中排左座椅靠背调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "SeatAdjMot_Back_ML_Fault",
+      "label": "中排左座椅靠背调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "SeatAdjMot_Xpos_FL_Cmd",
+      "label": "前左座椅X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "SeatAdjMot_Xpos_FL_Duty",
+      "label": "前左座椅X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "SeatAdjMot_Xpos_FL_Status",
+      "label": "前左座椅X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "SeatAdjMot_Xpos_FL_Current",
+      "label": "前左座椅X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "SeatAdjMot_Xpos_FL_Fault",
+      "label": "前左座椅X向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 60,
+      "name": "SeatAdjMot_Back_ML_Cnt",
+      "label": "中排左座椅靠背计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 61,
+      "name": "SeatAdjMot_Xpos_ML_Cnt",
+      "label": "中排左座椅X向计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 62,
+      "name": "SeatAdjMot_Xpos_FL_Cnt",
+      "label": "前左座椅X向计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "右后门把手={DoorHandler_RL_Cmd} | 右后窗电机={WinMot_RL_Cmd} | 交流充电电子锁={ACChrgElectcLock_Cmd} | 中排左座椅X向调节={SeatAdjMot_Xpos_ML_Cmd} | 中排左座椅靠背调节={SeatAdjMot_Back_ML_Cmd} | 前左座椅X向调节={SeatAdjMot_Xpos_FL_Cmd}",
+    "shortTemplate": "IOC1_HBD2 DoorHandler_RL={DoorHandler_RL_Cmd} WinMot_RL={WinMot_RL_Cmd} ACChrgElectcLock={ACChrgElectcLock_Cmd} SeatAdjMot_Xpos_ML={SeatAdjMot_Xpos_ML_Cmd}"
+  }
+}

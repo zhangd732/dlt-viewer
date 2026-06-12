@@ -1,0 +1,310 @@
+{
+  "protocol": {
+    "name": "VIUL_SLPM_ML01",
+    "description": "VIUML SLPM 左舱休眠管理",
+    "appId": "SLPM",
+    "contextId": "ML01",
+    "payloadLength": 15,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CanNmState",
+      "label": "CAN NM 当前状态",
+      "type": "enum",
+      "enums": {
+        "0": "NM_STATE_UNINIT",
+        "1": "NM_STATE_BUS_SLEEP",
+        "2": "NM_STATE_PREPARE_BUS_SLEEP",
+        "3": "NM_STATE_READY_SLEEP",
+        "4": "NM_STATE_NORMAL_OPERATION",
+        "5": "NM_STATE_REPEAT_MESSAGE",
+        "6": "NM_STATE_SYNCHRONIZE",
+        "7": "NM_STATE_OFFLINE"
+      },
+      "compareWith": {
+        "field": 1,
+        "arrows": {
+          "wakeup": {
+            "from": [
+              1,
+              2,
+              3
+            ],
+            "to": [
+              4
+            ]
+          },
+          "sleep": {
+            "from": [
+              4
+            ],
+            "to": [
+              1,
+              2,
+              3
+            ]
+          },
+          "nochange": {
+            "from": "*",
+            "to": "="
+          }
+        }
+      },
+      "color": {
+        "4": "#d4edda",
+        "1": "#cce5ff",
+        "2": "#fff3cd",
+        "3": "#fff3cd",
+        "*": "#ffffff"
+      }
+    },
+    {
+      "offset": 1,
+      "name": "LastCanNmState",
+      "label": "CAN NM 上次状态",
+      "type": "enum",
+      "enums": "ref://0"
+    },
+    {
+      "offset": 2,
+      "name": "LocalWakeSrc",
+      "label": "本地唤醒源",
+      "type": "enum",
+      "enums": {
+        "0": "LocalReq_Unknown",
+        "1": "LocalReq_VIUML_BUS",
+        "2": "LocalReq_BODY_BUS1",
+        "3": "LocalReq_BODY_BUS2",
+        "4": "LocalReq_LeftFrontDoorUnlockSw",
+        "5": "LocalReq_LeftFrontDoorLockSw",
+        "6": "LocalReq_LeftFrontDoorAjarSw",
+        "7": "LocalReq_LeftRearDoorAjarSw",
+        "8": "LocalReq_BrakeSwitchStateChange",
+        "9": "LocalReq_LeftFrontInnerDoorPowerSw",
+        "10": "LocalReq_LeftRearInnerDoorPowerSw",
+        "11": "LocalReq_DriverSeatUpDownAdjustSw",
+        "12": "LocalReq_DriverSeatCushionAngleAdjustSw",
+        "13": "LocalReq_DriverSeatBackrestAdjustSw",
+        "14": "LocalReq_DriverSeatForwardBackwardAdjustSw",
+        "15": "LocalReq_APlus",
+        "16": "LocalReq_CC2Signal",
+        "17": "LocalReq_CC1Signal",
+        "18": "LocalReq_DoorHandleWakeupSwLeftFront",
+        "19": "LocalReq_HornSw",
+        "20": "LocalReq_HoodDoorStateChange",
+        "21": "LocalReq_HazardWarningLightSwitchChange",
+        "22": "LocalReq_SlidingDoorRearLockPawlSignalSw",
+        "23": "LocalReq_SlidingDoorOuterHandleButtonSignal",
+        "24": "LocalReq_BPillarDoorOpenButtonSwLeft",
+        "25": "LocalReq_BPillarDoorCloseButtonSwLeft",
+        "26": "LocalReq_DetectElectricChargingPortCoverPressSw",
+        "27": "LocalReq_VIUML_LIN1",
+        "28": "LocalReq_LeftFrontDoorCentralControlSignal",
+        "29": "LocalReq_LeftRearSeatUnlockSw",
+        "30": "LocalReq_ThirdRowLeftSeatForeAftAdjustmentSw",
+        "31": "LocalReq_LeftRearSeatBackAdjustmentSw",
+        "32": "LocalReq_LeftRearSeatOttomanAdjustmentSw",
+        "33": "LocalReq_LeftRearSeatForeAftAdjustmentSw",
+        "34": "LocalReq_LeftRearSeatQuickEntryExitSw",
+        "35": "LocalReq_DiagReq",
+        "36": "LocalReq_NumberMax"
+      }
+    },
+    {
+      "offset": 3,
+      "name": "NmWakeType",
+      "label": "NM 唤醒类型",
+      "type": "enum",
+      "enums": {
+        "0": "WkNm_Unknown",
+        "1": "WkNm_VIUML_BUS",
+        "2": "WkNm_BODY_BUS1",
+        "3": "WkNm_BODY_BUS2",
+        "4": "WkNm_LeftFrontDoorUnlockSw",
+        "5": "WkNm_LeftFrontDoorLockSw",
+        "6": "WkNm_LeftFrontDoorAjarSw",
+        "7": "WkNm_LeftRearDoorAjarSw",
+        "8": "WkNm_BrakeSwitchStateChange",
+        "9": "WkNm_LeftFrontInnerDoorPowerSw",
+        "10": "WkNm_LeftRearInnerDoorPowerSw",
+        "11": "WkNm_DriverSeatUpDownAdjustSw",
+        "12": "WkNm_DriverSeatCushionAngleAdjustSw",
+        "13": "WkNm_DriverSeatBackrestAdjustSw",
+        "14": "WkNm_DriverSeatForwardBackwardAdjustSw",
+        "15": "WkNm_APlus",
+        "16": "WkNm_CC2Signal",
+        "17": "WkNm_CC1Signal",
+        "18": "WkNm_DoorHandleWakeupSwLeftFront",
+        "19": "WkNm_HornSw",
+        "20": "WkNm_HoodDoorStateChange",
+        "21": "WkNm_HazardWarningLightSwitchChange",
+        "22": "WkNm_SlidingDoorRearLockPawlSignalSw",
+        "23": "WkNm_SlidingDoorOuterHandleButtonSignal",
+        "24": "WkNm_BPillarDoorOpenButtonSwLeft",
+        "25": "WkNm_BPillarDoorCloseButtonSwLeft",
+        "26": "WkNm_DetectElectricChargingPortCoverPressSw",
+        "27": "WkNm_VIUML_LIN1",
+        "28": "WkNm_LeftFrontDoorCentralControlSignal",
+        "29": "WkNm_LeftRearSeatUnlockSw",
+        "30": "WkNm_ThirdRowLeftSeatForeAftAdjustmentSw",
+        "31": "WkNm_LeftRearSeatBackAdjustmentSw",
+        "32": "WkNm_LeftRearSeatOttomanAdjustmentSw",
+        "33": "WkNm_LeftRearSeatForeAftAdjustmentSw",
+        "34": "WkNm_LeftRearSeatQuickEntryExitSw",
+        "35": "WkNm_DiagReq",
+        "36": "WkNm_LeftRightTurnReq",
+        "37": "WkNm_NumberMax"
+      }
+    },
+    {
+      "offset": 4,
+      "name": "LocalKeepType",
+      "label": "本地保持源",
+      "type": "enum",
+      "enums": {
+        "0": "LK_Unknown",
+        "1": "LK_LeftFrontDoorUnlockSw",
+        "2": "LK_LeftFrontDoorLockSw",
+        "3": "LK_LeftFrontDoorAjarSw",
+        "4": "LK_LeftRearDoorAjarSw",
+        "5": "LK_LeftFrontInnerDoorPowerSw",
+        "6": "LK_LeftRearInnerDoorPowerSw",
+        "7": "LK_DriverSeatUpDownAdjustSw",
+        "8": "LK_DriverSeatCushionAngleAdjustSw",
+        "9": "LK_DriverSeatBackrestAdjustSw",
+        "10": "LK_DriverSeatForwardBackwardAdjustSw",
+        "11": "LK_APlus",
+        "12": "LK_CC2Signal",
+        "13": "LK_CC1Signal",
+        "14": "LK_DoorHandleWakeupSwLeftFront",
+        "15": "LK_HornSw",
+        "16": "LK_HoodDoorStateChange",
+        "17": "LK_HazardWarningLightSwitchChange",
+        "18": "LK_SlidingDoorRearLockPawlSignalSw",
+        "19": "LK_SlidingDoorOuterHandleButtonSignal",
+        "20": "LK_BPillarDoorOpenButtonSwLeft",
+        "21": "LK_BPillarDoorCloseButtonSwLeft",
+        "22": "LK_DetectElectricChargingPortCoverPressSw",
+        "23": "LK_LeftFrontDoorCentralControlSignal",
+        "24": "LK_LeftRearSeatUnlockSw",
+        "25": "LK_ThirdRowLeftSeatForeAftAdjustmentSw",
+        "26": "LK_LeftRearSeatBackAdjustmentSw",
+        "27": "LK_LeftRearSeatOttomanAdjustmentSw",
+        "28": "LK_LeftRearSeatForeAftAdjustmentSw",
+        "29": "LK_LeftRearSeatQuickEntryExitSw",
+        "30": "LK_BrakeSwitchStateChange",
+        "31": "LK_DiagReq",
+        "32": "LK_SwTypeMax",
+        "33": "LK_KL15",
+        "34": "LK_PowerSavingStatus",
+        "35": "LK_LeftFrontUpDownMotorStatus",
+        "36": "LK_LeftFrontCushionMotorStatus",
+        "37": "LK_LeftFrontHeadrestMotorStatus",
+        "38": "LK_LeftFrontLegRestMotorStatus",
+        "39": "LK_LeftFrontFrontBackMotorStatus",
+        "40": "LK_LeftFrontBackrestMotorStatus",
+        "41": "LK_LeftRearLegRestMotorStatus",
+        "42": "LK_LeftRearBackrestMotorStatus",
+        "43": "LK_ThirdRowFrontBackMotorStatus",
+        "44": "LK_LeftRearFrontBackMotorStatus",
+        "45": "LK_LeftRearReclineMotorStatus",
+        "46": "LK_LeftFrontCushionVentStatus",
+        "47": "LK_LeftFrontBackrestVentStatus",
+        "48": "LK_LeftRearCushionVentStatus",
+        "49": "LK_LeftRearBackrestVentStatus",
+        "50": "LK_LeftFrontCushionHeatStatus",
+        "51": "LK_LeftFrontBackrestHeatStatus",
+        "52": "LK_LeftRearCushionHeatStatus",
+        "53": "LK_LeftRearBackrestHeatStatus",
+        "54": "LK_ThirdRowCushionHeatStatus",
+        "55": "LK_SlidingDoorMotorStatus",
+        "56": "LK_Tx_Status",
+        "57": "LK_MustKeepLocalWhenTrueMax",
+        "58": "LK_LeftFrontTurnLightStatus",
+        "59": "LK_RightFrontTurnLightStatus",
+        "60": "LK_SlidingDoorStatus",
+        "61": "LK_NumberMax"
+      },
+      "highlight": {
+        "0": "normal",
+        "*": "warning"
+      }
+    },
+    {
+      "offset": 5,
+      "name": "WakeUpSource",
+      "label": "IO 唤醒源",
+      "type": "enum",
+      "enums": {
+        "0": "IoWakeUp_Unknown",
+        "1": "IoWakeUp_CAN1",
+        "2": "IoWakeUp_CAN2",
+        "3": "IoWakeUp_CAN3",
+        "4": "IoWakeUp_CAN4",
+        "5": "IoWakeUp_CAN5",
+        "6": "IoWakeUp_CAN6",
+        "7": "IoWakeUp_LIN1",
+        "8": "IoWakeUp_LIN2",
+        "9": "IoWakeUp_LIN3",
+        "10": "IoWakeUp_LIN4",
+        "11": "IoWakeUp_LIN5",
+        "12": "IoWakeUp_LIN6",
+        "13": "IoWakeUp_ETH1",
+        "14": "IoWakeUp_SBC",
+        "15": "IoWakeUp_BYPASS_1",
+        "16": "IoWakeUp_BYPASS_2",
+        "17": "IoWakeUp_SPINDLE",
+        "18": "IoWakeUp_Other",
+        "19": "IoWakeUp_NumberMax"
+      }
+    },
+    {
+      "offset": 6,
+      "name": "EcuMainState",
+      "label": "ECU 主状态",
+      "type": "enum",
+      "enums": {
+        "0": "EcuLocal_InitMode",
+        "1": "EcuLocal_SleepMode",
+        "2": "EcuLocal_ReadySleepMode",
+        "3": "EcuLocal_WakeMode"
+      },
+      "color": {
+        "3": "#d4edda",
+        "1": "#cce5ff",
+        "2": "#fff3cd",
+        "0": "#ffffff"
+      }
+    },
+    {
+      "offset": 7,
+      "name": "ComStates",
+      "label": "Com 网络状态",
+      "type": "enum_array",
+      "length": 8,
+      "enums": {
+        "0": "Com_Unknown",
+        "1": "Com_Can",
+        "2": "Com_Lin",
+        "3": "Com_Eth"
+      },
+      "networkLabels": [
+        "CAN(VIUBUS)",
+        "ETH_SYN",
+        "ETH_DCM",
+        "LIN1",
+        "LIN2",
+        "LIN3",
+        "ETH_DLT",
+        "ETH_VLAN2"
+      ],
+      "display": "grid"
+    }
+  ],
+  "summary": {
+    "template": "ECU: {EcuMainState} | CAN: {CanNmState} | 本地唤醒: {LocalWakeSrc} | IO唤醒: {WakeUpSource} | 保持: {LocalKeepType}",
+    "shortTemplate": "ECU:{EcuMainState} WkSrc:{WakeUpSource}"
+  }
+}

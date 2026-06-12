@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "name": "VIUL_PSDL_0001",
+    "description": "VIUL BCM左后门PSD控制状态",
+    "appId": "PSDL",
+    "contextId": "0001",
+    "payloadLength": 11,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "PSDCtrlStsOut",
+      "label": "PSD控制状态输出",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "MeIntOut",
+      "label": "MeInt输出",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "ntfLatch_Out",
+      "label": "NTF门锁输出",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "MechLearnOut",
+      "label": "机械学习输出",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "Latch_ControlFlagOut",
+      "label": "门锁控制标志输出",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "ntfLockCurrOutt",
+      "label": "NTF锁电流",
+      "type": "uint16"
+    },
+    {
+      "offset": 7,
+      "name": "Pawllllll",
+      "label": "Pawl状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "Ratchetttttt",
+      "label": "Ratchet状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "CinchResettttt",
+      "label": "Cinch复位状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "Releaseeeee",
+      "label": "释放状态",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PSDL_0001 "
+  }
+}

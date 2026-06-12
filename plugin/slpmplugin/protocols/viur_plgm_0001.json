@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "name": "VIUR_PLGM_0001",
+    "description": "VIUR BCM尾门控制状态",
+    "appId": "PLGM",
+    "contextId": "0001",
+    "payloadLength": 10,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "plg_error_type",
+      "label": "尾门错误类型",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "LatchSW_Primary",
+      "label": "锁闩开关Primary",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "LatchSW_Secondary",
+      "label": "锁闩开关Secondary",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "LatchSW_Detent",
+      "label": "锁闩开关Detent",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "PLG_Control_Cmd",
+      "label": "尾门控制命令",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "PLG_Unlatch_Rqst",
+      "label": "尾门解锁请求",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "Reserved1",
+      "label": "保留1",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "Reserved2",
+      "label": "保留2",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "Reserved3",
+      "label": "保留3",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "Reserved4",
+      "label": "保留4",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PLGM_0001 "
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HSD2",
+    "description": "VIUL Core1 HSD驱动组2(行车灯/亮度开关/位置灯/充电口)",
+    "appId": "IOC1",
+    "contextId": "HSD2",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Li_Runng_R_Cmd",
+      "label": "右侧行车灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Li_Runng_R_Duty",
+      "label": "右侧行车灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "Li_Runng_R_Status",
+      "label": "右侧行车灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Li_Runng_R_Current",
+      "label": "右侧行车灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "Li_Runng_R_Fault",
+      "label": "右侧行车灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Li_Runng_L_Cmd",
+      "label": "左侧行车灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Li_Runng_L_Duty",
+      "label": "左侧行车灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "Li_Runng_L_Status",
+      "label": "左侧行车灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Li_Runng_L_Current",
+      "label": "左侧行车灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "Li_Runng_L_Fault",
+      "label": "左侧行车灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "LiBrightSwt_Cmd",
+      "label": "灯光亮度开关命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "LiBrightSwt_Duty",
+      "label": "灯光亮度开关占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "LiBrightSwt_Status",
+      "label": "灯光亮度开关驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "LiBrightSwt_Current",
+      "label": "灯光亮度开关电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "LiBrightSwt_Fault",
+      "label": "灯光亮度开关故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "Li_Posn_FR_Ctrl_Cmd",
+      "label": "右前位置灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "Li_Posn_FR_Ctrl_Duty",
+      "label": "右前位置灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "Li_Posn_FR_Ctrl_Status",
+      "label": "右前位置灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "Li_Posn_FR_Ctrl_Current",
+      "label": "右前位置灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "Li_Posn_FR_Ctrl_Fault",
+      "label": "右前位置灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_CenUnLockIndcr_Cmd",
+      "label": "中控解锁指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_CenUnLockIndcr_Duty",
+      "label": "中控解锁指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_CenUnLockIndcr_Status",
+      "label": "中控解锁指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_CenUnLockIndcr_Current",
+      "label": "中控解锁指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_CenUnLockIndcr_Fault",
+      "label": "中控解锁指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "Li_ChrgPort_Cmd",
+      "label": "充电口指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "Li_ChrgPort_Duty",
+      "label": "充电口指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "Li_ChrgPort_Status",
+      "label": "充电口指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "Li_ChrgPort_Current",
+      "label": "充电口指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "Li_ChrgPort_Fault",
+      "label": "充电口指示灯故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "右侧行车灯={Li_Runng_R_Cmd} | 左侧行车灯={Li_Runng_L_Cmd} | 灯光亮度开关={LiBrightSwt_Cmd} | 右前位置灯={Li_Posn_FR_Ctrl_Cmd} | 中控解锁指示灯={Li_CenUnLockIndcr_Cmd} | 充电口指示灯={Li_ChrgPort_Cmd}",
+    "shortTemplate": "IOC1_HSD2 Li_Runng_R={Li_Runng_R_Cmd} Li_Runng_L={Li_Runng_L_Cmd} LiBrightSwt={LiBrightSwt_Cmd} Li_Posn_FR_Ctrl={Li_Posn_FR_Ctrl_Cmd}"
+  }
+}

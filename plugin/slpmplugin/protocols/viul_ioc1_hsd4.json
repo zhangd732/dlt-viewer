@@ -1,0 +1,172 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HSD4",
+    "description": "VIUL Core1 HSD驱动组4(牌照灯/位置灯/VIUMR电源)",
+    "appId": "IOC1",
+    "contextId": "HSD4",
+    "payloadLength": 52,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Li_NrPlate_R_Cmd",
+      "label": "后牌照灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Li_NrPlate_R_Duty",
+      "label": "后牌照灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "Li_NrPlate_R_Status",
+      "label": "后牌照灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Li_NrPlate_R_Current",
+      "label": "后牌照灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "Li_NrPlate_R_Fault",
+      "label": "后牌照灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Li_Posn_FL_Cmd",
+      "label": "前左位置灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Li_Posn_FL_Duty",
+      "label": "前左位置灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "Li_Posn_FL_Status",
+      "label": "前左位置灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Li_Posn_FL_Current",
+      "label": "前左位置灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "Li_Posn_FL_Fault",
+      "label": "前左位置灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "PwrSplyVIUMR_Core1_Cmd0_Cmd",
+      "label": "VIUMR Core1电源[0]命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "PwrSplyVIUMR_Core1_Cmd0_Status",
+      "label": "VIUMR Core1电源[0]驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "PwrSplyVIUMR_Core1_Cmd0_Current",
+      "label": "VIUMR Core1电源[0]电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 24,
+      "name": "PwrSplyVIUMR_Core1_Cmd0_Fault",
+      "label": "VIUMR Core1电源[0]故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "PwrSplyVIUMR_Core1_Cmd5_Cmd",
+      "label": "VIUMR Core1电源[5]命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "PwrSplyVIUMR_Core1_Cmd5_Status",
+      "label": "VIUMR Core1电源[5]驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "PwrSplyVIUMR_Core1_Cmd5_Current",
+      "label": "VIUMR Core1电源[5]电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 34,
+      "name": "PwrSplyVIUMR_Core1_Cmd5_Fault",
+      "label": "VIUMR Core1电源[5]故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "PwrSplyVIUMR_Core1_Cmd2_Cmd",
+      "label": "VIUMR Core1电源[2]命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "PwrSplyVIUMR_Core1_Cmd2_Status",
+      "label": "VIUMR Core1电源[2]驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 42,
+      "name": "PwrSplyVIUMR_Core1_Cmd2_Current",
+      "label": "VIUMR Core1电源[2]电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 44,
+      "name": "PwrSplyVIUMR_Core1_Cmd2_Fault",
+      "label": "VIUMR Core1电源[2]故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "PwrSplyVIUMR_Core1_Cmd6_Cmd",
+      "label": "VIUMR Core1电源[6]命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "PwrSplyVIUMR_Core1_Cmd6_Status",
+      "label": "VIUMR Core1电源[6]驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 52,
+      "name": "PwrSplyVIUMR_Core1_Cmd6_Current",
+      "label": "VIUMR Core1电源[6]电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 54,
+      "name": "PwrSplyVIUMR_Core1_Cmd6_Fault",
+      "label": "VIUMR Core1电源[6]故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "后牌照灯={Li_NrPlate_R_Cmd} | 前左位置灯={Li_Posn_FL_Cmd} | VIUMR Core1电源[0]={PwrSplyVIUMR_Core1_Cmd0_Cmd} | VIUMR Core1电源[5]={PwrSplyVIUMR_Core1_Cmd5_Cmd} | VIUMR Core1电源[2]={PwrSplyVIUMR_Core1_Cmd2_Cmd} | VIUMR Core1电源[6]={PwrSplyVIUMR_Core1_Cmd6_Cmd}",
+    "shortTemplate": "IOC1_HSD4 Li_NrPlate_R={Li_NrPlate_R_Cmd} Li_Posn_FL={Li_Posn_FL_Cmd} PwrSplyVIUMR_Core10={PwrSplyVIUMR_Core1_Cmd0_Cmd} PwrSplyVIUMR_Core15={PwrSplyVIUMR_Core1_Cmd5_Cmd}"
+  }
+}

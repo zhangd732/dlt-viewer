@@ -1,0 +1,304 @@
+{
+  "protocol": {
+    "name": "VIUR_OS_RNT2_MR",
+    "description": "VIUR DemoApp Core1 OS 任务运行跟踪",
+    "appId": "OS",
+    "contextId": "RNT2",
+    "payloadLength": 48,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "TaskRunTrace_0",
+      "label": "任务运行跟踪[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "TaskRunTrace_1",
+      "label": "任务运行跟踪[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "TaskRunTrace_2",
+      "label": "任务运行跟踪[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "TaskRunTrace_3",
+      "label": "任务运行跟踪[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "TaskRunTrace_4",
+      "label": "任务运行跟踪[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "TaskRunTrace_5",
+      "label": "任务运行跟踪[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "TaskRunTrace_6",
+      "label": "任务运行跟踪[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "TaskRunTrace_7",
+      "label": "任务运行跟踪[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "TaskRunTrace_8",
+      "label": "任务运行跟踪[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "TaskRunTrace_9",
+      "label": "任务运行跟踪[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "TaskRunTrace_10",
+      "label": "任务运行跟踪[10]",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "TaskRunTrace_11",
+      "label": "任务运行跟踪[11]",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "TaskRunTrace_12",
+      "label": "任务运行跟踪[12]",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "TaskRunTrace_13",
+      "label": "任务运行跟踪[13]",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "TaskRunTrace_14",
+      "label": "任务运行跟踪[14]",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "TaskRunTrace_15",
+      "label": "任务运行跟踪[15]",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "TaskRunTrace_16",
+      "label": "任务运行跟踪[16]",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "TaskRunTrace_17",
+      "label": "任务运行跟踪[17]",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "TaskRunTrace_18",
+      "label": "任务运行跟踪[18]",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "TaskRunTrace_19",
+      "label": "任务运行跟踪[19]",
+      "type": "uint8"
+    },
+    {
+      "offset": 20,
+      "name": "TaskRunTrace_20",
+      "label": "任务运行跟踪[20]",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "TaskRunTrace_21",
+      "label": "任务运行跟踪[21]",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "TaskRunTrace_22",
+      "label": "任务运行跟踪[22]",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "TaskRunTrace_23",
+      "label": "任务运行跟踪[23]",
+      "type": "uint8"
+    },
+    {
+      "offset": 24,
+      "name": "TaskRunTrace_24",
+      "label": "任务运行跟踪[24]",
+      "type": "uint8"
+    },
+    {
+      "offset": 25,
+      "name": "TaskRunTrace_25",
+      "label": "任务运行跟踪[25]",
+      "type": "uint8"
+    },
+    {
+      "offset": 26,
+      "name": "TaskRunTrace_26",
+      "label": "任务运行跟踪[26]",
+      "type": "uint8"
+    },
+    {
+      "offset": 27,
+      "name": "TaskRunTrace_27",
+      "label": "任务运行跟踪[27]",
+      "type": "uint8"
+    },
+    {
+      "offset": 28,
+      "name": "TaskRunTrace_28",
+      "label": "任务运行跟踪[28]",
+      "type": "uint8"
+    },
+    {
+      "offset": 29,
+      "name": "TaskRunTrace_29",
+      "label": "任务运行跟踪[29]",
+      "type": "uint8"
+    },
+    {
+      "offset": 30,
+      "name": "TaskRunTrace_30",
+      "label": "任务运行跟踪[30]",
+      "type": "uint8"
+    },
+    {
+      "offset": 31,
+      "name": "TaskRunTrace_31",
+      "label": "任务运行跟踪[31]",
+      "type": "uint8"
+    },
+    {
+      "offset": 32,
+      "name": "TaskRunTrace_32",
+      "label": "任务运行跟踪[32]",
+      "type": "uint8"
+    },
+    {
+      "offset": 33,
+      "name": "TaskRunTrace_33",
+      "label": "任务运行跟踪[33]",
+      "type": "uint8"
+    },
+    {
+      "offset": 34,
+      "name": "TaskRunTrace_34",
+      "label": "任务运行跟踪[34]",
+      "type": "uint8"
+    },
+    {
+      "offset": 35,
+      "name": "TaskRunTrace_35",
+      "label": "任务运行跟踪[35]",
+      "type": "uint8"
+    },
+    {
+      "offset": 36,
+      "name": "TaskRunTrace_36",
+      "label": "任务运行跟踪[36]",
+      "type": "uint8"
+    },
+    {
+      "offset": 37,
+      "name": "TaskRunTrace_37",
+      "label": "任务运行跟踪[37]",
+      "type": "uint8"
+    },
+    {
+      "offset": 38,
+      "name": "TaskRunTrace_38",
+      "label": "任务运行跟踪[38]",
+      "type": "uint8"
+    },
+    {
+      "offset": 39,
+      "name": "TaskRunTrace_39",
+      "label": "任务运行跟踪[39]",
+      "type": "uint8"
+    },
+    {
+      "offset": 40,
+      "name": "TaskRunTrace_40",
+      "label": "任务运行跟踪[40]",
+      "type": "uint8"
+    },
+    {
+      "offset": 41,
+      "name": "TaskRunTrace_41",
+      "label": "任务运行跟踪[41]",
+      "type": "uint8"
+    },
+    {
+      "offset": 42,
+      "name": "TaskRunTrace_42",
+      "label": "任务运行跟踪[42]",
+      "type": "uint8"
+    },
+    {
+      "offset": 43,
+      "name": "TaskRunTrace_43",
+      "label": "任务运行跟踪[43]",
+      "type": "uint8"
+    },
+    {
+      "offset": 44,
+      "name": "TaskRunTrace_44",
+      "label": "任务运行跟踪[44]",
+      "type": "uint8"
+    },
+    {
+      "offset": 45,
+      "name": "TaskRunTrace_45",
+      "label": "任务运行跟踪[45]",
+      "type": "uint8"
+    },
+    {
+      "offset": 46,
+      "name": "TaskRunTrace_46",
+      "label": "任务运行跟踪[46]",
+      "type": "uint8"
+    },
+    {
+      "offset": 47,
+      "name": "TaskRunTrace_47",
+      "label": "任务运行跟踪[47]",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "OS_RNT2_MR "
+  }
+}

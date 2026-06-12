@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HSD3",
+    "description": "VIUL Core1 HSD驱动组3(告警灯/Logo灯/刹车灯/继电器/位置灯)",
+    "appId": "IOC1",
+    "contextId": "HSD3",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Li_HzrdWarnSwtIndcr_Cmd",
+      "label": "危险警告开关指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Li_HzrdWarnSwtIndcr_Duty",
+      "label": "危险警告开关指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "Li_HzrdWarnSwtIndcr_Status",
+      "label": "危险警告开关指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Li_HzrdWarnSwtIndcr_Current",
+      "label": "危险警告开关指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "Li_HzrdWarnSwtIndcr_Fault",
+      "label": "危险警告开关指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Li_Logo_Cmd",
+      "label": "Logo灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Li_Logo_Duty",
+      "label": "Logo灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "Li_Logo_Status",
+      "label": "Logo灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Li_Logo_Current",
+      "label": "Logo灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "Li_Logo_Fault",
+      "label": "Logo灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "Li_Brk_R_Cmd",
+      "label": "右侧制动灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Li_Brk_R_Duty",
+      "label": "右侧制动灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "Li_Brk_R_Status",
+      "label": "右侧制动灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "Li_Brk_R_Current",
+      "label": "右侧制动灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "Li_Brk_R_Fault",
+      "label": "右侧制动灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "IG2Relay_Cmd",
+      "label": "IG2继电器命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "IG2Relay_Duty",
+      "label": "IG2继电器占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "IG2Relay_Status",
+      "label": "IG2继电器驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "IG2Relay_Current",
+      "label": "IG2继电器电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "IG2Relay_Fault",
+      "label": "IG2继电器故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_Posn_RL_Cmd",
+      "label": "左后位置灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_Posn_RL_Duty",
+      "label": "左后位置灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_Posn_RL_Status",
+      "label": "左后位置灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_Posn_RL_Current",
+      "label": "左后位置灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_Posn_RL_Fault",
+      "label": "左后位置灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "Li_Posn_RR_Ctrl_Cmd",
+      "label": "右后位置灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "Li_Posn_RR_Ctrl_Duty",
+      "label": "右后位置灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "Li_Posn_RR_Ctrl_Status",
+      "label": "右后位置灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "Li_Posn_RR_Ctrl_Current",
+      "label": "右后位置灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "Li_Posn_RR_Ctrl_Fault",
+      "label": "右后位置灯故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "危险警告开关指示灯={Li_HzrdWarnSwtIndcr_Cmd} | Logo灯={Li_Logo_Cmd} | 右侧制动灯={Li_Brk_R_Cmd} | IG2继电器={IG2Relay_Cmd} | 左后位置灯={Li_Posn_RL_Cmd} | 右后位置灯={Li_Posn_RR_Ctrl_Cmd}",
+    "shortTemplate": "IOC1_HSD3 Li_HzrdWarnSwtIndcr={Li_HzrdWarnSwtIndcr_Cmd} Li_Logo={Li_Logo_Cmd} Li_Brk_R={Li_Brk_R_Cmd} IG2Relay={IG2Relay_Cmd}"
+  }
+}

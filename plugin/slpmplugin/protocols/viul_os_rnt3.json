@@ -1,0 +1,214 @@
+{
+  "protocol": {
+    "name": "VIUL_OS_RNT3",
+    "description": "VIUL Core1 OS 任务运行记录",
+    "appId": "OS",
+    "contextId": "RNT3",
+    "payloadLength": 33,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "TaskRunRecordIndex_0",
+      "label": "任务运行记录索引[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "TaskRunRecordIndex_1",
+      "label": "任务运行记录索引[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "TaskRunRecordIndex_2",
+      "label": "任务运行记录索引[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "TaskRunRecord_Core0_0",
+      "label": "Core0任务运行记录[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "TaskRunRecord_Core0_1",
+      "label": "Core0任务运行记录[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "TaskRunRecord_Core0_2",
+      "label": "Core0任务运行记录[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "TaskRunRecord_Core0_3",
+      "label": "Core0任务运行记录[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "TaskRunRecord_Core0_4",
+      "label": "Core0任务运行记录[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "TaskRunRecord_Core0_5",
+      "label": "Core0任务运行记录[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "TaskRunRecord_Core0_6",
+      "label": "Core0任务运行记录[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "TaskRunRecord_Core0_7",
+      "label": "Core0任务运行记录[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "TaskRunRecord_Core0_8",
+      "label": "Core0任务运行记录[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "TaskRunRecord_Core0_9",
+      "label": "Core0任务运行记录[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "TaskRunRecord_Core1_0",
+      "label": "Core1任务运行记录[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "TaskRunRecord_Core1_1",
+      "label": "Core1任务运行记录[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "TaskRunRecord_Core1_2",
+      "label": "Core1任务运行记录[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "TaskRunRecord_Core1_3",
+      "label": "Core1任务运行记录[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "TaskRunRecord_Core1_4",
+      "label": "Core1任务运行记录[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "TaskRunRecord_Core1_5",
+      "label": "Core1任务运行记录[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "TaskRunRecord_Core1_6",
+      "label": "Core1任务运行记录[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 20,
+      "name": "TaskRunRecord_Core1_7",
+      "label": "Core1任务运行记录[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "TaskRunRecord_Core1_8",
+      "label": "Core1任务运行记录[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "TaskRunRecord_Core1_9",
+      "label": "Core1任务运行记录[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "TaskRunRecord_Core2_0",
+      "label": "Core2任务运行记录[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 24,
+      "name": "TaskRunRecord_Core2_1",
+      "label": "Core2任务运行记录[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 25,
+      "name": "TaskRunRecord_Core2_2",
+      "label": "Core2任务运行记录[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 26,
+      "name": "TaskRunRecord_Core2_3",
+      "label": "Core2任务运行记录[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 27,
+      "name": "TaskRunRecord_Core2_4",
+      "label": "Core2任务运行记录[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 28,
+      "name": "TaskRunRecord_Core2_5",
+      "label": "Core2任务运行记录[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 29,
+      "name": "TaskRunRecord_Core2_6",
+      "label": "Core2任务运行记录[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 30,
+      "name": "TaskRunRecord_Core2_7",
+      "label": "Core2任务运行记录[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 31,
+      "name": "TaskRunRecord_Core2_8",
+      "label": "Core2任务运行记录[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 32,
+      "name": "TaskRunRecord_Core2_9",
+      "label": "Core2任务运行记录[9]",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "OS_RNT3 "
+  }
+}

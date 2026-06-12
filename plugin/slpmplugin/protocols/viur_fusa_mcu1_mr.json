@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "name": "VIUR_FUSA_MCU1_MR",
+    "description": "VIUR Core0 FUSA MCU1诊断(LBIST/SMUAlive/MonBist等)",
+    "appId": "FUSA",
+    "contextId": "MCU1",
+    "payloadLength": 16,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Lbist",
+      "label": "LBIST结果",
+      "type": "uint16"
+    },
+    {
+      "offset": 2,
+      "name": "SmuAliveAlarm",
+      "label": "SMU Alive Alarm",
+      "type": "uint16"
+    },
+    {
+      "offset": 4,
+      "name": "MonBist",
+      "label": "MonBist结果",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "RegMonitor",
+      "label": "寄存器监控",
+      "type": "uint16"
+    },
+    {
+      "offset": 8,
+      "name": "Core0_VmtmBist",
+      "label": "Core0 VMTM BIST",
+      "type": "uint16"
+    },
+    {
+      "offset": 10,
+      "name": "SetThreshold",
+      "label": "阈值设置",
+      "type": "uint16"
+    },
+    {
+      "offset": 12,
+      "name": "Unused",
+      "label": "保留",
+      "type": "uint16"
+    },
+    {
+      "offset": 14,
+      "name": "Core1_VmtmBist",
+      "label": "Core1 VMTM BIST",
+      "type": "uint16"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "FUSA_MCU1_MR "
+  }
+}

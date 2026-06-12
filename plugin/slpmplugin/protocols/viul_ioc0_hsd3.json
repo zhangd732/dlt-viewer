@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC0_HSD3",
+    "description": "VIUL Core0 大电流驱动输出3(后视镜传感器电源/前左座椅风扇电源)",
+    "appId": "IOC0",
+    "contextId": "HSD3",
+    "payloadLength": 16,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "PwrSply_MirrSnsr_Cmd",
+      "label": "后视镜传感器电源供给命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "PwrSply_MirrSnsr_Status",
+      "label": "后视镜传感器电源驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "PwrSply_MirrSnsr_Current",
+      "label": "后视镜传感器电源电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 4,
+      "name": "PwrSply_MirrSnsr_Fault",
+      "label": "后视镜传感器电源故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "PwrSply_SeatFanAssy_FL_Cmd",
+      "label": "前左座椅风扇总成电源供给命令",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "PwrSply_SeatFanAssy_FL_Status",
+      "label": "前左座椅风扇总成电源驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "PwrSply_SeatFanAssy_FL_Current",
+      "label": "前左座椅风扇总成电源电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 12,
+      "name": "PwrSply_SeatFanAssy_FL_Fault",
+      "label": "前左座椅风扇总成电源故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "后视镜传感器电源:Cmd={PwrSply_MirrSnsr_Cmd} 状态={PwrSply_MirrSnsr_Status} 电流={PwrSply_MirrSnsr_Current}mA 故障={PwrSply_MirrSnsr_Fault} | 前左座椅风扇电源:Cmd={PwrSply_SeatFanAssy_FL_Cmd} 状态={PwrSply_SeatFanAssy_FL_Status} 电流={PwrSply_SeatFanAssy_FL_Current}mA 故障={PwrSply_SeatFanAssy_FL_Fault}",
+    "shortTemplate": "HSD3 后视镜电源Cmd={PwrSply_MirrSnsr_Cmd} 座椅风扇电源Cmd={PwrSply_SeatFanAssy_FL_Cmd}"
+  }
+}

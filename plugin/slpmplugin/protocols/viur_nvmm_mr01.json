@@ -1,0 +1,220 @@
+{
+  "protocol": {
+    "name": "VIUR_NVMM_MR01",
+    "description": "VIUR 右舱NvM请求状态(OTA/总线/块请求状态)",
+    "appId": "NVMM",
+    "contextId": "MR01",
+    "payloadLength": 34,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "OTAOperationPfalshFlag",
+      "label": "OTA操作Pflash标志",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "BusStatus",
+      "label": "总线状态",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "RequestStatus_0",
+      "label": "块请求状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "RequestStatus_1",
+      "label": "块请求状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "RequestStatus_2",
+      "label": "块请求状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "RequestStatus_3",
+      "label": "块请求状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "RequestStatus_4",
+      "label": "块请求状态[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "RequestStatus_5",
+      "label": "块请求状态[5]",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "RequestStatus_6",
+      "label": "块请求状态[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "RequestStatus_7",
+      "label": "块请求状态[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "RequestStatus_8",
+      "label": "块请求状态[8]",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "RequestStatus_9",
+      "label": "块请求状态[9]",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "RequestStatus_10",
+      "label": "块请求状态[10]",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "RequestStatus_11",
+      "label": "块请求状态[11]",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "RequestStatus_12",
+      "label": "块请求状态[12]",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "RequestStatus_13",
+      "label": "块请求状态[13]",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "RequestStatus_14",
+      "label": "块请求状态[14]",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "RequestStatus_15",
+      "label": "块请求状态[15]",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "RequestStatus_16",
+      "label": "块请求状态[16]",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "RequestStatus_17",
+      "label": "块请求状态[17]",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "RequestStatus_18",
+      "label": "块请求状态[18]",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "RequestStatus_19",
+      "label": "块请求状态[19]",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "RequestStatus_20",
+      "label": "块请求状态[20]",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "RequestStatus_21",
+      "label": "块请求状态[21]",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "RequestStatus_22",
+      "label": "块请求状态[22]",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "RequestStatus_23",
+      "label": "块请求状态[23]",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "RequestStatus_24",
+      "label": "块请求状态[24]",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "RequestStatus_25",
+      "label": "块请求状态[25]",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "RequestStatus_26",
+      "label": "块请求状态[26]",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "RequestStatus_27",
+      "label": "块请求状态[27]",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "RequestStatus_28",
+      "label": "块请求状态[28]",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "RequestStatus_29",
+      "label": "块请求状态[29]",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "RequestStatus_30",
+      "label": "块请求状态[30]",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "RequestStatus_31",
+      "label": "块请求状态[31]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "NVMM_MR01 "
+  }
+}

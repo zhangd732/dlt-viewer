@@ -3,11 +3,11 @@
 #include <QMutex>
 #include <QList>
 #include "plugininterface.h"
-#include "slpmdecoder.h"
+#include "protocolengine.h"
 
 class SlpmWidget;
 
-#define SLPM_PLUGIN_VERSION "1.0.0"
+#define SLPM_PLUGIN_VERSION "2.0.0"
 
 class SlpmPlugin : public QObject,
                    public QDLTPluginInterface,
@@ -46,10 +46,14 @@ public:
     void selectedIdxMsgDecoded(int index, QDltMsg &msg) override;
 
 private:
-    bool processMsg(int index, QDltMsg &msg, SlpmFrame &out);
+    void         loadProtocolsFromDefaultDir();
+    static QByteArray extractPayload(QDltMsg &msg, int expectedLen);
+    bool         processMsg(int index, QDltMsg &msg, DecodedFrame &out);
 
-    SlpmWidget        *m_widget  = nullptr;
-    QDltFile          *m_dltFile = nullptr;
-    QMutex             m_mutex;
-    QList<SlpmFrame>   m_buffer;
+    SlpmWidget      *m_widget    = nullptr;
+    QDltFile        *m_dltFile   = nullptr;
+    ProtocolEngine   m_engine;
+    QString          m_configDir; // set by loadConfig(); empty → use default dir
+    QMutex           m_mutex;
+    QList<DecodedFrame> m_buffer;
 };

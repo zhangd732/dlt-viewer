@@ -1,0 +1,118 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HBD2_MR",
+    "description": "VIUR Core1 HBD驱动组2(门锁/座椅调节/腿托)",
+    "appId": "IOC1",
+    "contextId": "HBD2",
+    "payloadLength": 32,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DoorLock_RR_Cmd",
+      "label": "右后门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "DoorLock_RR_Duty",
+      "label": "右后门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "DoorLock_RR_Status",
+      "label": "右后门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "DoorLock_RR_Current",
+      "label": "右后门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "DoorLock_RR_Fault",
+      "label": "右后门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatAdjMot_Xpos_TRR_Cmd",
+      "label": "三排右座椅X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatAdjMot_Xpos_TRR_Duty",
+      "label": "三排右座椅X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatAdjMot_Xpos_TRR_Status",
+      "label": "三排右座椅X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatAdjMot_Xpos_TRR_Current",
+      "label": "三排右座椅X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatAdjMot_Xpos_TRR_Fault",
+      "label": "三排右座椅X向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatAdjMot_Xpos_TRR_Cnt",
+      "label": "三排右座椅X向调节计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "SeatAdjMot_Leg_MR_Cmd",
+      "label": "中排右座椅腿托调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "SeatAdjMot_Leg_MR_Duty",
+      "label": "中排右座椅腿托调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 24,
+      "name": "SeatAdjMot_Leg_MR_Status",
+      "label": "中排右座椅腿托调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "SeatAdjMot_Leg_MR_Current",
+      "label": "中排右座椅腿托调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 27,
+      "name": "SeatAdjMot_Leg_MR_Fault",
+      "label": "中排右座椅腿托调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 31,
+      "name": "SeatAdjMot_Leg_MR_Cnt",
+      "label": "中排右座椅腿托调节计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HBD2_MR "
+  }
+}

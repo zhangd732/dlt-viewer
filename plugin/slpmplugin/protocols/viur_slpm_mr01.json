@@ -1,0 +1,322 @@
+{
+  "protocol": {
+    "name": "VIUR_SLPM_MR01",
+    "description": "VIUMR SLPM 右舱休眠管理",
+    "appId": "SLPM",
+    "contextId": "MR01",
+    "payloadLength": 15,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CanNmState",
+      "label": "CAN NM 当前状态",
+      "type": "enum",
+      "enums": {
+        "0": "NM_STATE_UNINIT",
+        "1": "NM_STATE_BUS_SLEEP",
+        "2": "NM_STATE_PREPARE_BUS_SLEEP",
+        "3": "NM_STATE_READY_SLEEP",
+        "4": "NM_STATE_NORMAL_OPERATION",
+        "5": "NM_STATE_REPEAT_MESSAGE",
+        "6": "NM_STATE_SYNCHRONIZE",
+        "7": "NM_STATE_OFFLINE"
+      },
+      "compareWith": {
+        "field": 1,
+        "arrows": {
+          "wakeup": {
+            "from": [
+              1,
+              2,
+              3
+            ],
+            "to": [
+              4
+            ]
+          },
+          "sleep": {
+            "from": [
+              4
+            ],
+            "to": [
+              1,
+              2,
+              3
+            ]
+          },
+          "nochange": {
+            "from": "*",
+            "to": "="
+          }
+        }
+      },
+      "color": {
+        "4": "#d4edda",
+        "1": "#cce5ff",
+        "2": "#fff3cd",
+        "3": "#fff3cd",
+        "*": "#ffffff"
+      }
+    },
+    {
+      "offset": 1,
+      "name": "LastCanNmState",
+      "label": "CAN NM 上次状态",
+      "type": "enum",
+      "enums": "ref://0"
+    },
+    {
+      "offset": 2,
+      "name": "LocalWakeSrc",
+      "label": "本地唤醒源",
+      "type": "enum",
+      "enums": {
+        "0": "LocalReq_Unknown",
+        "1": "LocalReq_VIUMR_BUS",
+        "2": "LocalReq_KL15",
+        "3": "LocalReq_RightRearSeatForeAftAdjustmentSw",
+        "4": "LocalReq_RightRearSeatBackAdjustmentSw",
+        "5": "LocalReq_RightRearSeatOttomanAdjustmentSw",
+        "6": "LocalReq_CopilotSeatBackAdjustmentSw",
+        "7": "LocalReq_CopilotSeatForeAftAdjustmentSw",
+        "8": "LocalReq_ThirdRowRightSeatForeAftAdjustmentSw",
+        "9": "LocalReq_LeftPoleHallSensorSignal1",
+        "10": "LocalReq_LeftPoleHallSensorSignal2",
+        "11": "LocalReq_RightPoleHallSensorSignal1",
+        "12": "LocalReq_RightPoleHallSensorSignal2",
+        "13": "LocalReq_SlideDoorRearLatchClawSignalSw",
+        "14": "LocalReq_SlideDoorOuterHandleButtonSignal",
+        "15": "LocalReq_RightBPillarDoorOpenButtonSw",
+        "16": "LocalReq_RightBPillarDoorCloseButtonSw",
+        "17": "LocalReq_LatchTongueSwitchSignal",
+        "18": "LocalReq_ClawSwitchSignal",
+        "19": "LocalReq_InsideTailgateLockSw",
+        "20": "LocalReq_ExternalTailgateUnlockSw",
+        "21": "LocalReq_RightFrontDoorMicroSw",
+        "22": "LocalReq_AL_LIN1",
+        "23": "LocalReq_AL_LIN2",
+        "24": "LocalReq_VIUMR_LIN1",
+        "25": "LocalReq_RightRearSeatQuickEntryExitSw",
+        "26": "LocalReq_ThirdRowLeftSeatForeAftAdjustmentTrunkSw",
+        "27": "LocalReq_ThirdRowRightSeatForeAftAdjustmentTrunkSw",
+        "28": "LocalReq_RightRearSeatUnlockSw",
+        "29": "LocalReq_RightSlideDoorLockSignal",
+        "30": "LocalReq_NumberMax"
+      }
+    },
+    {
+      "offset": 3,
+      "name": "NmWakeType",
+      "label": "NM 唤醒类型",
+      "type": "enum",
+      "enums": {
+        "0": "WkNm_Unknown",
+        "1": "WkNm_KL15",
+        "2": "WkNm_RightFrontDoorUnlockSw",
+        "3": "WkNm_RightFrontDoorLockSw",
+        "4": "WkNm_RightFrontInnerDoorElectricSw",
+        "5": "WkNm_RightRearInnerDoorElectricSw",
+        "6": "WkNm_RightRearSeatForeAftAdjustmentSw",
+        "7": "WkNm_RightRearSeatReclineAdjustmentSw",
+        "8": "WkNm_RightRearSeatBackAdjustmentSw",
+        "9": "WkNm_RightRearSeatHeadrestAdjustmentSw",
+        "10": "WkNm_RightRearSeatOttomanAdjustmentSw",
+        "11": "WkNm_RightRearSeatOttomanExtensionAdjustmentSw",
+        "12": "WkNm_RightRearSeatZeroGravityOneKeySw",
+        "13": "WkNm_CopilotSeatUpDownAdjustmentSw",
+        "14": "WkNm_CopilotSeatBossKeyForeAftAdjustmentSw",
+        "15": "WkNm_CopilotSeatBossKeySeatBackAngleAdjustmentSw",
+        "16": "WkNm_CopilotSeatOttomanAdjustmentSw",
+        "17": "WkNm_CopilotSeatBackAdjustmentSw",
+        "18": "WkNm_CopilotSeatForeAftAdjustmentSw",
+        "19": "WkNm_CopilotSeatShoulderWingAdjustmentSw",
+        "20": "WkNm_ThirdRowRightSeatForeAftAdjustmentSw",
+        "21": "WkNm_LeftPoleHallSensorSignal1",
+        "22": "WkNm_LeftPoleHallSensorSignal2",
+        "23": "WkNm_RightPoleHallSensorSignal1",
+        "24": "WkNm_RightPoleHallSensorSignal2",
+        "25": "WkNm_RightFrontDoorHandleSw",
+        "26": "WkNm_SlideDoorRearLatchClawSignalSw",
+        "27": "WkNm_SlideDoorOuterHandleButtonSignal",
+        "28": "WkNm_RightBPillarDoorOpenButtonSw",
+        "29": "WkNm_RightBPillarDoorCloseButtonSw",
+        "30": "WkNm_LatchTongueSwitchSignal",
+        "31": "WkNm_ClawSwitchSignal",
+        "32": "WkNm_InsideTailgateLockSw",
+        "33": "WkNm_ExternalTailgateUnlockSw",
+        "34": "WkNm_DriverSideTailgateUnlockSw",
+        "35": "WkNm_TailgateInnerLockSw",
+        "36": "WkNm_RightFrontDoorMicroSw",
+        "37": "WkNm_RightRearDoorMicroSw",
+        "38": "WkNm_RightRearSeatQuickEntryExitSw",
+        "39": "WkNm_ThirdRowLeftSeatForeAftAdjustmentTrunkSw",
+        "40": "WkNm_ThirdRowRightSeatForeAftAdjustmentTrunkSw",
+        "41": "WkNm_RightRearSeatUnlockSw",
+        "42": "WkNm_RightSlideDoorLockSignal",
+        "43": "WkNm_DiagReq",
+        "44": "WkNm_NumberMax"
+      }
+    },
+    {
+      "offset": 4,
+      "name": "LocalKeepType",
+      "label": "本地保持源",
+      "type": "enum",
+      "enums": {
+        "0": "LK_Unknown",
+        "1": "LK_RightFrontDoorUnlockSw",
+        "2": "LK_RightFrontDoorLockSw",
+        "3": "LK_RightFrontInnerDoorElectricSw",
+        "4": "LK_RightRearInnerDoorElectricSw",
+        "5": "LK_RightRearSeatForeAftAdjustmentSw",
+        "6": "LK_RightRearSeatReclineAdjustmentSw",
+        "7": "LK_RightRearSeatBackAdjustmentSw",
+        "8": "LK_RightRearSeatHeadrestAdjustmentSw",
+        "9": "LK_RightRearSeatOttomanAdjustmentSw",
+        "10": "LK_RightRearSeatOttomanExtensionAdjustmentSw",
+        "11": "LK_RightRearSeatZeroGravityOneKeySw",
+        "12": "LK_CopilotSeatUpDownAdjustmentSw",
+        "13": "LK_CopilotSeatBossKeyForeAftAdjustmentSw",
+        "14": "LK_CopilotSeatBossKeySeatBackAngleAdjustmentSw",
+        "15": "LK_CopilotSeatOttomanAdjustmentSw",
+        "16": "LK_CopilotSeatBackAdjustmentSw",
+        "17": "LK_CopilotSeatForeAftAdjustmentSw",
+        "18": "LK_CopilotSeatShoulderWingAdjustmentSw",
+        "19": "LK_ThirdRowRightSeatForeAftAdjustmentSw",
+        "20": "LK_LeftPoleHallSensorSignal1",
+        "21": "LK_LeftPoleHallSensorSignal2",
+        "22": "LK_RightPoleHallSensorSignal1",
+        "23": "LK_RightPoleHallSensorSignal2",
+        "24": "LK_RightFrontDoorHandleSw",
+        "25": "LK_SlideDoorRearLatchClawSignalSw",
+        "26": "LK_SlideDoorOuterHandleButtonSignal",
+        "27": "LK_RightBPillarDoorOpenButtonSw",
+        "28": "LK_RightBPillarDoorCloseButtonSw",
+        "29": "LK_LatchTongueSwitchSignal",
+        "30": "LK_ClawSwitchSignal",
+        "31": "LK_InsideTailgateLockSw",
+        "32": "LK_ExternalTailgateUnlockSw",
+        "33": "LK_DriverSideTailgateUnlockSw",
+        "34": "LK_TailgateInnerLockSw",
+        "35": "LK_RightFrontDoorMicroSw",
+        "36": "LK_RightRearDoorMicroSw",
+        "37": "LK_RightRearSeatQuickEntryExitSw",
+        "38": "LK_ThirdRowLeftSeatForeAftAdjustmentTrunkSw",
+        "39": "LK_ThirdRowRightSeatForeAftAdjustmentTrunkSw",
+        "40": "LK_RightRearSeatUnlockSw",
+        "41": "LK_RightSlideDoorLockSignal",
+        "42": "LK_DiagReq",
+        "43": "LK_SwTypeMax",
+        "44": "LK_KL15",
+        "45": "LK_PowerSavingStatus",
+        "46": "LK_RightFrontUpDownMotorStatus",
+        "47": "LK_RightFrontCushionMotorStatus",
+        "48": "LK_RightFrontHeadrestMotorStatus",
+        "49": "LK_RightFrontLegRestMotorStatus",
+        "50": "LK_RightFrontFrontBackMotorStatus",
+        "51": "LK_RightFrontBackrestMotorStatus",
+        "52": "LK_RightRearLegRestMotorStatus",
+        "53": "LK_RightRearBackrestMotorStatus",
+        "54": "LK_ThirdRowFrontBackMotorStatus",
+        "55": "LK_RightRearFrontBackMotorStatus",
+        "56": "LK_RightRearReclineMotorStatus",
+        "57": "LK_RightFrontCushionVentStatus",
+        "58": "LK_RightFrontBackrestVentStatus",
+        "59": "LK_RightRearCushionVentStatus",
+        "60": "LK_RightRearBackrestVentStatus",
+        "61": "LK_RightFrontCushionHeatStatus",
+        "62": "LK_RightFrontBackrestHeatStatus",
+        "63": "LK_RightRearCushionHeatStatus",
+        "64": "LK_RightRearBackrestHeatStatus",
+        "65": "LK_ThirdRowCushionHeatStatus",
+        "66": "LK_SlidingDoorMotorStatus",
+        "67": "LK_MustKeepLocalWhenTrueMax",
+        "68": "LK_TailgateHoldStatus",
+        "69": "LK_SlidingDoorStatus",
+        "70": "LK_NumberMax"
+      },
+      "highlight": {
+        "0": "normal",
+        "*": "warning"
+      }
+    },
+    {
+      "offset": 5,
+      "name": "WakeUpSource",
+      "label": "IO 唤醒源",
+      "type": "enum",
+      "enums": {
+        "0": "IoWakeUp_Unknown",
+        "1": "IoWakeUp_CAN1",
+        "2": "IoWakeUp_CAN2",
+        "3": "IoWakeUp_CAN3",
+        "4": "IoWakeUp_CAN4",
+        "5": "IoWakeUp_CAN5",
+        "6": "IoWakeUp_CAN6",
+        "7": "IoWakeUp_LIN1",
+        "8": "IoWakeUp_LIN2",
+        "9": "IoWakeUp_LIN3",
+        "10": "IoWakeUp_LIN4",
+        "11": "IoWakeUp_LIN5",
+        "12": "IoWakeUp_LIN6",
+        "13": "IoWakeUp_ETH1",
+        "14": "IoWakeUp_SBC",
+        "15": "IoWakeUp_BYPASS_1",
+        "16": "IoWakeUp_BYPASS_2",
+        "17": "IoWakeUp_89834",
+        "18": "IoWakeUp_SPINDLE",
+        "19": "IoWakeUp_Other",
+        "20": "IoWakeUp_NumberMax",
+        "21": "IoWakeUp_12400Offset"
+      }
+    },
+    {
+      "offset": 6,
+      "name": "EcuMainState",
+      "label": "ECU 主状态",
+      "type": "enum",
+      "enums": {
+        "0": "EcuLocal_InitMode",
+        "1": "EcuLocal_SleepMode",
+        "2": "EcuLocal_ReadySleepMode",
+        "3": "EcuLocal_WakeMode"
+      },
+      "color": {
+        "3": "#d4edda",
+        "1": "#cce5ff",
+        "2": "#fff3cd",
+        "0": "#ffffff"
+      }
+    },
+    {
+      "offset": 7,
+      "name": "ComStates",
+      "label": "Com 网络状态",
+      "type": "enum_array",
+      "length": 8,
+      "enums": {
+        "0": "Com_Unknown",
+        "1": "Com_Can",
+        "2": "Com_Lin",
+        "3": "Com_Eth"
+      },
+      "networkLabels": [
+        "CAN(VIUBUS)",
+        "ETH_SYN",
+        "ETH_DCM",
+        "LIN1",
+        "LIN2",
+        "LIN3",
+        "ETH_DLT",
+        "ETH_VLAN2"
+      ],
+      "display": "grid"
+    }
+  ],
+  "summary": {
+    "template": "ECU: {EcuMainState} | CAN: {CanNmState} | 本地唤醒: {LocalWakeSrc} | IO唤醒: {WakeUpSource} | 保持: {LocalKeepType}",
+    "shortTemplate": "ECU:{EcuMainState} WkSrc:{WakeUpSource}"
+  }
+}

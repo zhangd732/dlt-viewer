@@ -1,33 +1,82 @@
 #include "slpmplugin.h"
 #include "slpmwidget.h"
 #include "qdltargument.h"
+
+#include <QCoreApplication>
+#include <QDir>
 #include <QMutexLocker>
 
 SlpmPlugin::SlpmPlugin()  = default;
 SlpmPlugin::~SlpmPlugin() = default;
 
-QString SlpmPlugin::name()                   { return "SLPM Decoder Plugin"; }
-QString SlpmPlugin::pluginVersion()          { return SLPM_PLUGIN_VERSION; }
-QString SlpmPlugin::pluginInterfaceVersion() { return PLUGIN_INTERFACE_VERSION; }
-QString SlpmPlugin::description()            { return "VIUMR SLPM 休眠唤醒报文解析 (AppId=SLPM, CtxId=MR01)"; }
-QString SlpmPlugin::error()                  { return {}; }
-bool    SlpmPlugin::loadConfig(QString)      { return true; }
-bool    SlpmPlugin::saveConfig(QString)      { return true; }
-QStringList SlpmPlugin::infoConfig()         { return {}; }
+QString  SlpmPlugin::name()                   { return "SLPM Decoder Plugin"; }
+QString  SlpmPlugin::pluginVersion()          { return SLPM_PLUGIN_VERSION; }
+QString  SlpmPlugin::pluginInterfaceVersion() { return PLUGIN_INTERFACE_VERSION; }
+QString  SlpmPlugin::description()            { return "VIUMR SLPM 休眠唤醒报文通用解析 (JSON 协议驱动)"; }
+QString  SlpmPlugin::error()                  { return {}; }
+bool     SlpmPlugin::saveConfig(QString)      { return true; }
+QStringList SlpmPlugin::infoConfig()          { return {}; }
 
-QWidget *SlpmPlugin::initViewer() {
+bool SlpmPlugin::loadConfig(QString filename)
+{
+    if (!filename.isEmpty()) {
+        // User has explicitly configured a protocols directory via the plugin dialog.
+        m_configDir = filename;
+        m_engine.loadProtocols(filename);
+    } else {
+        // dlt-viewer calls loadConfig("") at plugin-enable time when no config is set.
+        // Use the default discovery path; skip if protocols are already loaded.
+        if (m_engine.allProtocols().isEmpty())
+            loadProtocolsFromDefaultDir();
+    }
+    if (m_widget)
+        m_widget->updateProtocolList(m_engine.allProtocols());
+    return true;
+}
+
+void SlpmPlugin::loadProtocolsFromDefaultDir()
+{
+    if (!m_configDir.isEmpty()) return; // explicit config takes precedence
+    if (!m_engine.allProtocols().isEmpty()) return; // already loaded, don't reload
+
+    QString appDir = QCoreApplication::applicationDirPath();
+
+    // Search order:
+    //  1. <appDir>/plugins/protocols/  — matches cmake install layout and build output
+    //  2. <appDir>/protocols/          — simple development fallback
+    QStringList candidates = {
+        appDir + "/plugins/protocols",
+        appDir + "/protocols",
+    };
+
+    for (const QString &dir : candidates) {
+        if (QDir(dir).exists()) {
+            m_engine.loadProtocols(dir);
+            return;
+        }
+    }
+
+    qWarning() << "SlpmPlugin: protocols directory not found. Searched:" << candidates;
+}
+
+QWidget *SlpmPlugin::initViewer()
+{
+    loadProtocolsFromDefaultDir();
     m_widget = new SlpmWidget();
+    m_widget->updateProtocolList(m_engine.allProtocols());
     return m_widget;
 }
 
-void SlpmPlugin::initFileStart(QDltFile *file) {
+void SlpmPlugin::initFileStart(QDltFile *file)
+{
     m_dltFile = file;
     QMutexLocker lock(&m_mutex);
     m_buffer.clear();
 }
 
-void SlpmPlugin::initMsg(int index, QDltMsg &msg) {
-    SlpmFrame frame;
+void SlpmPlugin::initMsg(int index, QDltMsg &msg)
+{
+    DecodedFrame frame;
     if (processMsg(index, msg, frame)) {
         QMutexLocker lock(&m_mutex);
         m_buffer.append(frame);
@@ -36,8 +85,9 @@ void SlpmPlugin::initMsg(int index, QDltMsg &msg) {
 
 void SlpmPlugin::initMsgDecoded(int, QDltMsg &) {}
 
-void SlpmPlugin::initFileFinish() {
-    QList<SlpmFrame> frames;
+void SlpmPlugin::initFileFinish()
+{
+    QList<DecodedFrame> frames;
     {
         QMutexLocker lock(&m_mutex);
         frames = std::move(m_buffer);
@@ -50,8 +100,9 @@ void SlpmPlugin::initFileFinish() {
 
 void SlpmPlugin::updateFileStart() {}
 
-void SlpmPlugin::updateMsg(int index, QDltMsg &msg) {
-    SlpmFrame frame;
+void SlpmPlugin::updateMsg(int index, QDltMsg &msg)
+{
+    DecodedFrame frame;
     if (processMsg(index, msg, frame)) {
         QMutexLocker lock(&m_mutex);
         m_buffer.append(frame);
@@ -60,8 +111,9 @@ void SlpmPlugin::updateMsg(int index, QDltMsg &msg) {
 
 void SlpmPlugin::updateMsgDecoded(int, QDltMsg &) {}
 
-void SlpmPlugin::updateFileFinish() {
-    QList<SlpmFrame> frames;
+void SlpmPlugin::updateFileFinish()
+{
+    QList<DecodedFrame> frames;
     {
         QMutexLocker lock(&m_mutex);
         frames = std::move(m_buffer);
@@ -73,17 +125,8 @@ void SlpmPlugin::updateFileFinish() {
 void SlpmPlugin::selectedIdxMsg(int, QDltMsg &)        {}
 void SlpmPlugin::selectedIdxMsgDecoded(int, QDltMsg &) {}
 
-bool SlpmPlugin::processMsg(int index, QDltMsg &msg, SlpmFrame &out) {
-    if (msg.getApid().trimmed() != "SLPM" || msg.getCtid().trimmed() != "MR01")
-        return false;
-
-    out.msgIndex  = index;
-    out.timestamp = msg.getTimeString();
-    out.ecuId     = msg.getEcuid().trimmed();
-
-    QByteArray raw;
-
-    // Path 1: verbose message — look for a RAW argument of exactly 15 bytes
+QByteArray SlpmPlugin::extractPayload(QDltMsg &msg, int expectedLen)
+{
     if (msg.getMode() == QDltMsg::DltModeVerbose) {
         msg.parseArguments();
         for (int i = 0; i < msg.sizeArguments(); i++) {
@@ -91,25 +134,31 @@ bool SlpmPlugin::processMsg(int index, QDltMsg &msg, SlpmFrame &out) {
             if (msg.getArgument(i, arg) &&
                 arg.getTypeInfo() == QDltArgument::DltTypeInfoRawd) {
                 QByteArray d = arg.getData();
-                if (d.size() == 15) { raw = d; break; }
+                if (d.size() == expectedLen) return d;
             }
         }
     }
+    QByteArray p = msg.getPayload();
+    if (p.size() == expectedLen)     return p;
+    if (p.size() == expectedLen + 4) return p.mid(4);
+    if (p.size() == expectedLen + 6) return p.mid(6);
+    return p;
+}
 
-    // Path 2: raw payload at various offsets
-    if (raw.size() != 15) {
-        QByteArray p = msg.getPayload();
-        if (p.size() == 15)       raw = p;
-        else if (p.size() == 19)  raw = p.mid(4);   // non-verbose: 4-byte msgId prefix
-        else if (p.size() == 21)  raw = p.mid(6);   // verbose RAW: 4 type_info + 2 len
-        else                      raw = p;           // unknown layout, store as-is
-    }
+bool SlpmPlugin::processMsg(int index, QDltMsg &msg, DecodedFrame &out)
+{
+    QString appId = msg.getApid().trimmed();
+    QString ctxId = msg.getCtid().trimmed();
 
-    out.validLength = (raw.size() == 15);
-    out.rawPayload  = out.validLength ? raw : msg.getPayload();
+    if (!m_engine.hasAppId(appId)) return false;
 
-    if (out.validLength)
-        SlpmDecoder::decode(raw, out);
+    int expectedLen = 0;
+    const ProtocolDef *proto = m_engine.match(appId, ctxId);
+    if (proto) expectedLen = proto->payloadLength;
 
+    QByteArray raw = extractPayload(msg, expectedLen);
+
+    out = m_engine.decode(index, msg.getTimeString(), msg.getEcuid().trimmed(),
+                          appId, ctxId, raw);
     return true;
 }

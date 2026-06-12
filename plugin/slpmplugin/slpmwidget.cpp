@@ -1,5 +1,4 @@
 #include "slpmwidget.h"
-#include "slpmdecoder.h"
 
 #include <QVBoxLayout>
 #include <QHBoxLayout>
@@ -11,60 +10,72 @@
 #include <QPushButton>
 #include <QHeaderView>
 #include <QSplitter>
-#include <QFileDialog>
-#include <QFile>
-#include <QTextStream>
 #include <QFont>
 #include <QColor>
 #include <QDockWidget>
 
-SlpmWidget::SlpmWidget(QWidget *parent) : QWidget(parent) {
+// ── Construction ──────────────────────────────────────────────────────────────
+
+SlpmWidget::SlpmWidget(QWidget *parent) : QWidget(parent)
+{
     setWindowTitle("SLPM Decoder");
     setupUi();
 }
 
-void SlpmWidget::setupUi() {
+void SlpmWidget::setupUi()
+{
     auto *mainLayout = new QVBoxLayout(this);
     mainLayout->setContentsMargins(4, 4, 4, 4);
     mainLayout->setSpacing(4);
 
-    // Toolbar
+    // ── Toolbar ──
     auto *toolBar = new QHBoxLayout();
+
+    toolBar->addWidget(new QLabel("协议:"));
+    m_protoCombo = new QComboBox();
+    m_protoCombo->addItem("Auto");
+    m_protoCombo->setMinimumWidth(130);
+    toolBar->addWidget(m_protoCombo);
+    toolBar->addSpacing(8);
+
     toolBar->addWidget(new QLabel("ECU:"));
     m_ecuCombo = new QComboBox();
     m_ecuCombo->addItem("All");
     m_ecuCombo->setMinimumWidth(90);
     toolBar->addWidget(m_ecuCombo);
     toolBar->addSpacing(12);
+
     m_countLabel = new QLabel("共 0 帧");
     toolBar->addWidget(m_countLabel);
     toolBar->addStretch();
+
     auto *clearBtn = new QPushButton("清空");
     clearBtn->setFixedWidth(54);
     toolBar->addWidget(clearBtn);
-    auto *exportBtn = new QPushButton("导出 CSV");
-    exportBtn->setFixedWidth(72);
-    toolBar->addWidget(exportBtn);
+
     m_maxBtn = new QPushButton("最大化");
     m_maxBtn->setFixedWidth(62);
     m_maxBtn->setToolTip("在独立窗口中最大化显示");
     toolBar->addWidget(m_maxBtn);
+
     mainLayout->addLayout(toolBar);
 
-    // Splitter: table on top, detail below
+    // ── Splitter: table on top, detail below ──
     auto *splitter = new QSplitter(Qt::Vertical);
 
     m_table = new QTableWidget();
-    m_table->setColumnCount(4);
-    m_table->setHorizontalHeaderLabels({"时间戳", "ECU", "原始 Payload", "解码摘要"});
+    m_table->setColumnCount(5);
+    m_table->setHorizontalHeaderLabels({"时间戳", "ECU", "协议", "原始 Payload", "解码摘要"});
     m_table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::Interactive);
     m_table->horizontalHeader()->setSectionResizeMode(1, QHeaderView::Interactive);
     m_table->horizontalHeader()->setSectionResizeMode(2, QHeaderView::Interactive);
     m_table->horizontalHeader()->setSectionResizeMode(3, QHeaderView::Interactive);
+    m_table->horizontalHeader()->setSectionResizeMode(4, QHeaderView::Interactive);
     m_table->horizontalHeader()->setStretchLastSection(true);
     m_table->setColumnWidth(0, 130);
     m_table->setColumnWidth(1, 60);
-    m_table->setColumnWidth(2, 235);
+    m_table->setColumnWidth(2, 100);
+    m_table->setColumnWidth(3, 235);
     m_table->setEditTriggers(QAbstractItemView::NoEditTriggers);
     m_table->setSelectionBehavior(QAbstractItemView::SelectRows);
     m_table->setSelectionMode(QAbstractItemView::SingleSelection);
@@ -84,29 +95,73 @@ void SlpmWidget::setupUi() {
     splitter->setStretchFactor(1, 2);
     mainLayout->addWidget(splitter);
 
-    connect(m_table, &QTableWidget::cellClicked, this, &SlpmWidget::onCellClicked);
-    connect(m_ecuCombo, QOverload<int>::of(&QComboBox::currentIndexChanged),
+    connect(m_table,      &QTableWidget::cellClicked,
+            this, &SlpmWidget::onCellClicked);
+    connect(m_protoCombo, QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, &SlpmWidget::onProtocolFilterChanged);
+    connect(m_ecuCombo,   QOverload<int>::of(&QComboBox::currentIndexChanged),
             this, &SlpmWidget::onEcuFilterChanged);
-    connect(clearBtn,  &QPushButton::clicked, this, &SlpmWidget::onClearClicked);
-    connect(exportBtn, &QPushButton::clicked, this, &SlpmWidget::onExportCsvClicked);
-    connect(m_maxBtn,  &QPushButton::clicked, this, &SlpmWidget::onMaximizeClicked);
+    connect(clearBtn,     &QPushButton::clicked, this, &SlpmWidget::onClearClicked);
+    connect(m_maxBtn,     &QPushButton::clicked, this, &SlpmWidget::onMaximizeClicked);
 }
 
-QColor SlpmWidget::rowColor(const SlpmFrame &f) const {
-    if (!f.validLength) return QColor(0xe9, 0xec, 0xef);  // gray
-    switch (f.ecuMainState) {
-        case 3: return QColor(0xd4, 0xed, 0xda);  // green  - Wake
-        case 1: return QColor(0xcc, 0xe5, 0xff);  // blue   - Sleep
-        case 2: return QColor(0xff, 0xf3, 0xcd);  // yellow - ReadySleep
-        default: return Qt::white;
+// ── Public API ────────────────────────────────────────────────────────────────
+
+void SlpmWidget::updateProtocolList(const QList<ProtocolDef> &protocols)
+{
+    m_protoCombo->blockSignals(true);
+    QString current = m_protoCombo->currentText();
+    m_protoCombo->clear();
+    m_protoCombo->addItem("Auto");
+    for (const auto &p : protocols)
+        m_protoCombo->addItem(QString("%1  [%2:%3]").arg(p.name, p.appId, p.contextId), p.name);
+    int idx = m_protoCombo->findText(current);
+    m_protoCombo->setCurrentIndex(qMax(0, idx));
+    m_protoCombo->blockSignals(false);
+}
+
+void SlpmWidget::addFrames(const QList<DecodedFrame> &frames)
+{
+    QStringList existingEcus;
+    for (int i = 1; i < m_ecuCombo->count(); i++)
+        existingEcus.append(m_ecuCombo->itemText(i));
+
+    for (const DecodedFrame &f : frames) {
+        m_allFrames.append(f);
+        if (!f.ecuId.isEmpty() && !existingEcus.contains(f.ecuId)) {
+            existingEcus.append(f.ecuId);
+            m_ecuCombo->addItem(f.ecuId);
+        }
     }
+    rebuildTable();
 }
 
-void SlpmWidget::rebuildTable() {
+void SlpmWidget::clearAll()
+{
+    m_allFrames.clear();
+    m_filtered.clear();
+    m_table->setRowCount(0);
+    m_detail->clear();
+
+    m_ecuCombo->blockSignals(true);
+    m_ecuCombo->clear();
+    m_ecuCombo->addItem("All");
+    m_ecuCombo->blockSignals(false);
+    m_ecuFilter.clear();
+
+    updateCountLabel();
+}
+
+// ── Filtering & table rebuild ─────────────────────────────────────────────────
+
+void SlpmWidget::rebuildTable()
+{
     m_filtered.clear();
     for (int i = 0; i < m_allFrames.size(); i++) {
-        if (m_ecuFilter.isEmpty() || m_allFrames[i].ecuId == m_ecuFilter)
-            m_filtered.append(i);
+        const DecodedFrame &f = m_allFrames[i];
+        if (!m_ecuFilter.isEmpty() && f.ecuId != m_ecuFilter) continue;
+        if (!m_protoFilter.isEmpty() && f.protocolName != m_protoFilter) continue;
+        m_filtered.append(i);
     }
 
     m_table->setUpdatesEnabled(false);
@@ -114,27 +169,27 @@ void SlpmWidget::rebuildTable() {
     m_table->setRowCount(m_filtered.size());
 
     for (int row = 0; row < m_filtered.size(); row++) {
-        const SlpmFrame &f = m_allFrames[m_filtered[row]];
-        QColor bg = rowColor(f);
+        const DecodedFrame &f  = m_allFrames[m_filtered[row]];
+        QColor bg              = rowBgColor(f);
+        QColor fg              = f.validLength ? Qt::black : QColor(0x77, 0x77, 0x77);
 
-        QString hexStr = QString(f.rawPayload.left(15).toHex(' ')).toUpper();
-        auto *i0 = new QTableWidgetItem(f.timestamp);
-        auto *i1 = new QTableWidgetItem(f.ecuId);
-        auto *i2 = new QTableWidgetItem(hexStr);
-        auto *i3 = new QTableWidgetItem(SlpmDecoder::buildSummary(f));
+        QString hexStr  = rawHex(f.rawPayload);
+        QString protoStr = f.matched ? f.protocolName : QString("? %1:%2").arg(f.appId, f.contextId);
+        QString summary  = f.validLength ? f.summary
+                                         : QString("[异常帧 len=%1]").arg(f.rawPayload.size());
 
-        QColor fg = f.validLength ? Qt::black : QColor(0x77, 0x77, 0x77);
-        for (auto *item : {i0, i1, i2, i3}) {
+        auto makeItem = [&](const QString &text) {
+            auto *item = new QTableWidgetItem(text);
             item->setBackground(bg);
             item->setForeground(fg);
-        }
-        if (f.validLength && f.localKeepType != 0)
-            i3->setForeground(QColor(0xdc, 0x35, 0x45));
+            return item;
+        };
 
-        m_table->setItem(row, 0, i0);
-        m_table->setItem(row, 1, i1);
-        m_table->setItem(row, 2, i2);
-        m_table->setItem(row, 3, i3);
+        m_table->setItem(row, 0, makeItem(f.timestamp));
+        m_table->setItem(row, 1, makeItem(f.ecuId));
+        m_table->setItem(row, 2, makeItem(protoStr));
+        m_table->setItem(row, 3, makeItem(hexStr));
+        m_table->setItem(row, 4, makeItem(summary));
     }
 
     m_table->blockSignals(false);
@@ -142,65 +197,190 @@ void SlpmWidget::rebuildTable() {
     updateCountLabel();
 }
 
-void SlpmWidget::addFrames(const QList<SlpmFrame> &frames) {
-    // Collect new ECU IDs
-    QStringList existing;
-    for (int i = 1; i < m_ecuCombo->count(); i++)
-        existing.append(m_ecuCombo->itemText(i));
+// ── Detail panel ─────────────────────────────────────────────────────────────
 
-    for (const SlpmFrame &f : frames) {
-        m_allFrames.append(f);
-        if (!f.ecuId.isEmpty() && !existing.contains(f.ecuId)) {
-            existing.append(f.ecuId);
-            m_ecuCombo->addItem(f.ecuId);
-        }
+void SlpmWidget::showDetail(int filteredRow)
+{
+    if (filteredRow < 0 || filteredRow >= m_filtered.size()) return;
+    const DecodedFrame &f = m_allFrames[m_filtered[filteredRow]];
+    m_detail->setHtml(buildDetailHtml(f));
+}
+
+QString SlpmWidget::buildDetailHtml(const DecodedFrame &f) const
+{
+    // ── Anomalous / unmatched frames ──
+    if (!f.validLength) {
+        return QString(
+            "<p style='color:gray'><b>异常帧</b> — Payload 长度 %1 字节，期望 %2 字节</p>"
+            "<p>协议: %3 | ECU: %4</p>"
+            "<p>原始数据: <tt>%5</tt></p>")
+            .arg(f.rawPayload.size()).arg(f.rawPayload.size())
+            .arg(f.matched ? f.protocolName : "未匹配")
+            .arg(f.ecuId)
+            .arg(rawHex(f.rawPayload, 64).toHtmlEscaped());
     }
-    rebuildTable();
+    if (!f.matched) {
+        return QString(
+            "<p><b>[未匹配帧]</b> AppId=%1 CtxId=%2 ECU=%3</p>"
+            "<p><tt>%4</tt></p>")
+            .arg(f.appId.toHtmlEscaped(), f.contextId.toHtmlEscaped(),
+                 f.ecuId.toHtmlEscaped(),
+                 rawHex(f.rawPayload, 64).toHtmlEscaped());
+    }
+
+    QString html;
+    html += "<table cellpadding='2' cellspacing='0'>";
+
+    // ── Header line (from summaryTemplate) ──
+    if (!f.detailHeader.isEmpty()) {
+        html += QString("<tr><td colspan='2' style='background:#f8f9fa; padding:4px'>"
+                        "<b>%1</b></td></tr>").arg(f.detailHeader.toHtmlEscaped());
+        html += "<tr><td colspan='2'><hr/></td></tr>";
+    }
+
+    // ── Fields ──
+    for (const DecodedField &df : f.fields) {
+        if (df.hidden) continue;
+
+        if (df.type == "enum_array") {
+            html += QString("<tr><td colspan='2'><b>%1</b></td></tr>")
+                        .arg(df.label.toHtmlEscaped());
+            if (df.display == "grid") {
+                html += "<tr><td colspan='2'>";
+                html += "<table border='1' cellpadding='4' cellspacing='0'>";
+                int cols = 4;
+                int rows = (df.arrayItems.size() + cols - 1) / cols;
+                for (int r = 0; r < rows; r++) {
+                    html += "<tr>";
+                    for (int c = 0; c < cols; c++) {
+                        int idx = r * cols + c;
+                        if (idx >= df.arrayItems.size()) {
+                            html += "<td></td>";
+                            continue;
+                        }
+                        const auto &item = df.arrayItems[idx];
+                        // Color cells by state (Wake=green, Pre/WaitSleep=yellow, Sleep=gray-blue)
+                        QString cellDisp = item.second;
+                        QString bg = "#e2eafc", fg = "#6c757d";
+                        if      (cellDisp.startsWith("Com_WakeMode"))       { bg = "#d4edda"; fg = "#155724"; }
+                        else if (cellDisp.startsWith("Com_PreSleepMode"))   { bg = "#fff3cd"; fg = "#856404"; }
+                        else if (cellDisp.startsWith("Com_WaitSleepMode"))  { bg = "#fff3cd"; fg = "#856404"; }
+                        html += QString("<td bgcolor='%1'><font color='%2'>"
+                                        "<b>%3</b><br>%4</font></td>")
+                                    .arg(bg, fg,
+                                         item.first.toHtmlEscaped(),
+                                         cellDisp.toHtmlEscaped());
+                    }
+                    html += "</tr>";
+                }
+                html += "</table></td></tr>";
+            } else {
+                for (const auto &item : df.arrayItems) {
+                    html += QString("<tr><td>&nbsp;&nbsp;%1:</td><td>%2</td></tr>")
+                                .arg(item.first.toHtmlEscaped(), item.second.toHtmlEscaped());
+                }
+            }
+            html += "<tr><td colspan='2'><hr/></td></tr>";
+            continue;
+        }
+
+        // ── Scalar field with compareWith ──
+        if (!df.changeDirection.isEmpty()) {
+            QString arrowColor, arrowIcon;
+            if      (df.changeDirection == "wakeup")   { arrowColor = "#28a745"; arrowIcon = "&#x26A1;"; }
+            else if (df.changeDirection == "sleep")     { arrowColor = "#0d6efd"; arrowIcon = "&#x1F319;"; }
+            else                                        { arrowColor = "#888888"; arrowIcon = "&#x27A1;"; }
+
+            QString changeHtml = df.changeLabel.isEmpty()
+                ? QString("<font color='%1'>%2 无变化</font>").arg(arrowColor, arrowIcon)
+                : QString("<font color='%1'><b>%2 %3</b></font>")
+                      .arg(arrowColor, arrowIcon, df.changeLabel.toHtmlEscaped());
+
+            html += QString("<tr><td>&nbsp;&nbsp;%1 (当前):</td><td><b>%2</b></td></tr>")
+                        .arg(df.label.toHtmlEscaped(), df.displayValue.toHtmlEscaped());
+            html += QString("<tr><td>&nbsp;&nbsp;变化:</td><td>%1</td></tr>").arg(changeHtml);
+            html += "<tr><td colspan='2'><hr/></td></tr>";
+            continue;
+        }
+
+        // ── Highlight coloring ──
+        QString valueHtml;
+        if (df.highlight == "error") {
+            valueHtml = QString("<font color='#dc3545'><b>&#x26A0; %1</b></font>")
+                            .arg(df.displayValue.toHtmlEscaped());
+        } else if (df.highlight == "warning") {
+            valueHtml = QString("<font color='#e6a817'><b>%1</b></font>")
+                            .arg(df.displayValue.toHtmlEscaped());
+        } else {
+            valueHtml = df.displayValue.toHtmlEscaped();
+            if (df.color.isValid()) {
+                valueHtml = QString("<font color='%1'>%2</font>")
+                                .arg(df.color.name(), df.displayValue.toHtmlEscaped());
+            }
+        }
+        html += QString("<tr><td>&nbsp;&nbsp;%1:</td><td>%2</td></tr>")
+                    .arg(df.label.toHtmlEscaped(), valueHtml);
+    }
+
+    // ── Raw payload footer ──
+    html += QString("<tr><td colspan='2'><hr/></td></tr>");
+    html += QString("<tr><td colspan='2'><small><b>原始 Payload:</b> "
+                    "<tt>%1</tt></small></td></tr>")
+                .arg(rawHex(f.rawPayload, 64).toHtmlEscaped());
+    html += "</table>";
+    return html;
 }
 
-void SlpmWidget::clearAll() {
-    m_allFrames.clear();
-    m_filtered.clear();
-    m_table->setRowCount(0);
-    m_detail->clear();
-    m_ecuCombo->blockSignals(true);
-    m_ecuCombo->clear();
-    m_ecuCombo->addItem("All");
-    m_ecuCombo->blockSignals(false);
-    m_ecuFilter.clear();
-    updateCountLabel();
+// ── Helpers ───────────────────────────────────────────────────────────────────
+
+QColor SlpmWidget::rowBgColor(const DecodedFrame &f) const
+{
+    if (!f.validLength || !f.matched)
+        return QColor(0xe9, 0xec, 0xef); // gray for anomalous/unmatched
+
+    // Use the background color of the first field that has a non-default color match
+    for (const auto &df : f.fields) {
+        if (df.color.isValid()) return df.color;
+    }
+    return Qt::white;
 }
 
-void SlpmWidget::updateCountLabel() {
+QString SlpmWidget::rawHex(const QByteArray &data, int maxBytes) const
+{
+    return QString(data.left(maxBytes).toHex(' ')).toUpper();
+}
+
+void SlpmWidget::updateCountLabel()
+{
     int total    = m_allFrames.size();
     int filtered = m_filtered.size();
-    if (m_ecuFilter.isEmpty() || filtered == total)
+    if (filtered == total)
         m_countLabel->setText(QString("共 %1 帧").arg(total));
     else
         m_countLabel->setText(QString("%1 / %2 帧").arg(filtered).arg(total));
 }
 
-void SlpmWidget::showDetail(int filteredRow) {
-    if (filteredRow < 0 || filteredRow >= m_filtered.size()) return;
-    const SlpmFrame &f = m_allFrames[m_filtered[filteredRow]];
-    m_detail->setHtml(SlpmDecoder::buildDetail(f));
+// ── Slots ─────────────────────────────────────────────────────────────────────
+
+void SlpmWidget::onCellClicked(int row, int /*col*/) { showDetail(row); }
+
+void SlpmWidget::onProtocolFilterChanged(int idx)
+{
+    // idx 0 = "Auto" (empty filter); idx > 0 → use the stored data (protocol name)
+    m_protoFilter = (idx <= 0) ? QString() : m_protoCombo->itemData(idx).toString();
+    rebuildTable();
 }
 
-void SlpmWidget::onCellClicked(int row, int /*col*/) {
-    showDetail(row);
-}
-
-void SlpmWidget::onEcuFilterChanged(int idx) {
+void SlpmWidget::onEcuFilterChanged(int idx)
+{
     m_ecuFilter = (idx <= 0) ? QString() : m_ecuCombo->itemText(idx);
     rebuildTable();
 }
 
-void SlpmWidget::onClearClicked() {
-    clearAll();
-}
+void SlpmWidget::onClearClicked() { clearAll(); }
 
-void SlpmWidget::onMaximizeClicked() {
-    // 向上遍历 parent 层级，找到 dlt-viewer 嵌套的 QDockWidget
+void SlpmWidget::onMaximizeClicked()
+{
     QDockWidget *dock = nullptr;
     QWidget *p = parentWidget();
     while (p) {
@@ -222,49 +402,7 @@ void SlpmWidget::onMaximizeClicked() {
             m_maxBtn->setText("还原");
         }
     } else {
-        // 未找到 QDockWidget（理论上不会发生）：直接对自身操作
         if (isMaximized()) { showNormal(); m_maxBtn->setText("最大化"); }
-        else                { showMaximized(); m_maxBtn->setText("还原"); }
-    }
-}
-
-void SlpmWidget::onExportCsvClicked() {
-    if (m_filtered.isEmpty()) return;
-
-    QString path = QFileDialog::getSaveFileName(
-        this, "导出 CSV", "slpm_export.csv", "CSV Files (*.csv)");
-    if (path.isEmpty()) return;
-
-    QFile file(path);
-    if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) return;
-
-    // UTF-8 BOM for Excel compatibility
-    file.write("\xEF\xBB\xBF");
-    QTextStream ts(&file);
-
-    ts << "时间戳,ECU,"
-       << "CAN_NM_当前,CAN_NM_上次,"
-       << "本地唤醒源,NM唤醒类型,本地保持源,IO唤醒源,ECU主状态,"
-       << "CAN_VIUBUS,ETH_SYN,ETH_DCM,LIN1,LIN2,LIN3,ETH_DLT,ETH_VLAN2,"
-       << "原始HEX,有效\n";
-
-    for (int i : m_filtered) {
-        const SlpmFrame &f = m_allFrames[i];
-        ts << f.timestamp << "," << f.ecuId << ",";
-        if (f.validLength) {
-            ts << SlpmDecoder::canNmStateName(f.canNmState)    << ","
-               << SlpmDecoder::canNmStateName(f.lastCanNmState) << ","
-               << SlpmDecoder::localWakeSrcName(f.localWakeSrc) << ","
-               << SlpmDecoder::nmWakeTypeName(f.nmWakeType)     << ","
-               << SlpmDecoder::localKeepTypeName(f.localKeepType) << ","
-               << SlpmDecoder::wakeUpSourceName(f.wakeUpSource) << ","
-               << SlpmDecoder::ecuMainStateName(f.ecuMainState);
-            for (int j = 0; j < 8; j++)
-                ts << "," << SlpmDecoder::comStateName(f.comState[j]);
-        } else {
-            ts << ",,,,,,,,,,,,,,,,";
-        }
-        ts << "," << QString(f.rawPayload.toHex(' ')).toUpper()
-           << "," << (f.validLength ? "Y" : "N") << "\n";
+        else               { showMaximized(); m_maxBtn->setText("还原"); }
     }
 }

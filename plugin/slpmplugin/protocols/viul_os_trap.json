@@ -1,0 +1,202 @@
+{
+  "protocol": {
+    "name": "VIUL_OS_TRAP",
+    "description": "VIUL Core1 OS Trap/FatalError信息",
+    "appId": "OS",
+    "contextId": "TRAP",
+    "payloadLength": 62,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CoreId",
+      "label": "核心ID",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "FatalError",
+      "label": "致命错误",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "TrapInfoClass",
+      "label": "Trap分类",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "TrapInfoTIN",
+      "label": "Trap TIN",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "TrapInfoReturnAddress",
+      "label": "返回地址",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "SCU_RSTSTAT",
+      "label": "SCU复位状态",
+      "type": "uint32"
+    },
+    {
+      "offset": 12,
+      "name": "DEADDAddress",
+      "label": "DEADD地址",
+      "type": "uint32"
+    },
+    {
+      "offset": 16,
+      "name": "DSTRAddress",
+      "label": "DSTR地址",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "TaskErrorInfo",
+      "label": "任务错误信息",
+      "type": "uint32"
+    },
+    {
+      "offset": 24,
+      "name": "IsrErrorInfo",
+      "label": "ISR错误信息",
+      "type": "uint32"
+    },
+    {
+      "offset": 28,
+      "name": "ServiceIdInfo",
+      "label": "OSErrorServiceId",
+      "type": "uint8"
+    },
+    {
+      "offset": 29,
+      "name": "A11_L1",
+      "label": "A11 L1",
+      "type": "uint32"
+    },
+    {
+      "offset": 33,
+      "name": "A11_L2",
+      "label": "A11 L2",
+      "type": "uint32"
+    },
+    {
+      "offset": 37,
+      "name": "A11_L3",
+      "label": "A11 L3",
+      "type": "uint32"
+    },
+    {
+      "offset": 41,
+      "name": "RstGlobalInfoAtomic",
+      "label": "GlobalInfoAtomic",
+      "type": "uint32"
+    },
+    {
+      "offset": 45,
+      "name": "RstWdgM_OldLocalStatus_0",
+      "label": "WdgM旧本地状态0",
+      "type": "uint8"
+    },
+    {
+      "offset": 46,
+      "name": "RstWdgM_OldLocalStatus_1",
+      "label": "WdgM旧本地状态1",
+      "type": "uint8"
+    },
+    {
+      "offset": 47,
+      "name": "RstWdgM_OldLocalStatus_2",
+      "label": "WdgM旧本地状态2",
+      "type": "uint8"
+    },
+    {
+      "offset": 48,
+      "name": "EcuMErrorAddress",
+      "label": "EcuM错误地址",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "TaskRunTrace_BSW_10ms_Core0",
+      "label": "Core0 BSW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 51,
+      "name": "TaskRunTrace_ASW_10ms_Core0",
+      "label": "Core0 ASW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 52,
+      "name": "TaskRunTrace_ASW_10ms_ASILB_Core0",
+      "label": "Core0 ASW 10ms ASILB运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 53,
+      "name": "TaskRunTrace_BSW_10ms_Core1",
+      "label": "Core1 BSW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 54,
+      "name": "TaskRunTrace_ASW_10ms_Core1",
+      "label": "Core1 ASW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 55,
+      "name": "TaskRunTrace_ASW_10ms_ASILB_Core1",
+      "label": "Core1 ASW ASILB 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 56,
+      "name": "TaskRunTrace_BSW_10ms_Core2",
+      "label": "Core2 BSW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 57,
+      "name": "TaskRunTrace_ASW_5ms_Core2",
+      "label": "Core2 ASW 5ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 58,
+      "name": "TaskRunTrace_ASW_10ms_Core2",
+      "label": "Core2 ASW 10ms运行跟踪",
+      "type": "uint8"
+    },
+    {
+      "offset": 59,
+      "name": "BswM_SleepWakeUpState_Core0",
+      "label": "Core0 BswM睡眠唤醒状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 60,
+      "name": "BswM_SleepWakeUpState_Core1",
+      "label": "Core1 BswM睡眠唤醒状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 61,
+      "name": "BswM_SleepWakeUpState_Core2",
+      "label": "Core2 BswM睡眠唤醒状态",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "OS_TRAP "
+  }
+}

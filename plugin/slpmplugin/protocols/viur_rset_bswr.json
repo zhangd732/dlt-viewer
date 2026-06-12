@@ -1,0 +1,70 @@
+{
+  "protocol": {
+    "name": "VIUR_RSET_BSWR",
+    "description": "VIUR DemoApp Core1 RSET复位信息(ECU软件版本号)",
+    "appId": "RSET",
+    "contextId": "BSWR",
+    "payloadLength": 9,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "ECUSoftwareVersionNumber_0",
+      "label": "ECU软件版本号[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "ECUSoftwareVersionNumber_1",
+      "label": "ECU软件版本号[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "ECUSoftwareVersionNumber_2",
+      "label": "ECU软件版本号[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "ECUSoftwareVersionNumber_3",
+      "label": "ECU软件版本号[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "ECUSoftwareVersionNumber_4",
+      "label": "ECU软件版本号[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "ECUSoftwareVersionNumber_5",
+      "label": "ECU软件版本号[5]",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "ECUSoftwareVersionNumber_6",
+      "label": "ECU软件版本号[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "ECUSoftwareVersionNumber_7",
+      "label": "ECU软件版本号[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "ECUSoftwareVersionNumber_8",
+      "label": "ECU软件版本号[8]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "RSET_BSWR "
+  }
+}

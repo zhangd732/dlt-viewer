@@ -1,0 +1,256 @@
+{
+  "protocol": {
+    "name": "VIUR_COMI_BSWR",
+    "description": "VIUR DemoApp Core1 BSW通信状态(CAN/LIN/ETH/COM/WdgM)",
+    "appId": "COMI",
+    "contextId": "BSWR",
+    "payloadLength": 40,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CanIf_CtrlPduMode",
+      "label": "CANIF控制器PDU模式",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "CanSM_ControllerState",
+      "label": "CANSM控制器状态",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "CanSM_BusSMMode",
+      "label": "CANSM总线模式",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "Com_IpduGrp_VIUBUS_Rx",
+      "label": "COM IPDU组VIUBUS接收",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Com_IpduGrp_VIUBUS_Tx",
+      "label": "COM IPDU组VIUBUS发送",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "LinIf_ChnlStateFlag_MRLIN1",
+      "label": "LINIF通道状态标志MRLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "LinIf_CurrentScheduleTable_MRLIN1",
+      "label": "LINIF当前调度表MRLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "LinSM_ChnlState_MRLIN1",
+      "label": "LINSM通道状态MRLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "Com_IpduGrp_MRLIN1_Rx",
+      "label": "COM IPDU组MRLIN1接收",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "Com_IpduGrp_MRLIN1_Tx",
+      "label": "COM IPDU组MRLIN1发送",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "LinIf_ChnlStateFlag_ALLIN1",
+      "label": "LINIF通道状态标志ALLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "LinIf_CurrentScheduleTable_ALLIN1",
+      "label": "LINIF当前调度表ALLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "LinSM_ChnlState_ALLIN1",
+      "label": "LINSM通道状态ALLIN1",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "Com_IpduGrp_ALLIN1_Rx",
+      "label": "COM IPDU组ALLIN1接收",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Com_IpduGrp_ALLIN1_Tx",
+      "label": "COM IPDU组ALLIN1发送",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "LinIf_ChnlStateFlag_ALLIN2",
+      "label": "LINIF通道状态标志ALLIN2",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "LinIf_CurrentScheduleTable_ALLIN2",
+      "label": "LINIF当前调度表ALLIN2",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "LinSM_ChnlState_ALLIN2",
+      "label": "LINSM通道状态ALLIN2",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "Com_IpduGrp_ALLIN2_Rx",
+      "label": "COM IPDU组ALLIN2接收",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "Com_IpduGrp_ALLIN2_Tx",
+      "label": "COM IPDU组ALLIN2发送",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "ComM_ChannelState_0",
+      "label": "COM通道状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "ComM_ChannelState_1",
+      "label": "COM通道状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "ComM_ChannelState_2",
+      "label": "COM通道状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "ComM_ChannelState_3",
+      "label": "COM通道状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "ComM_ChannelState_4",
+      "label": "COM通道状态[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "ComM_ChannelState_5",
+      "label": "COM通道状态[5]",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "ComM_ChannelState_6",
+      "label": "COM通道状态[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "ComM_ChannelState_7",
+      "label": "COM通道状态[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "CanNm_State",
+      "label": "CANNM状态",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "CanSM_UnsuccessfulModeReq",
+      "label": "CANSM不成功模式请求数",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "EthSM_NetState_0",
+      "label": "ETHSM网络状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "EthSM_NetState_1",
+      "label": "ETHSM网络状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "EthSM_NetState_2",
+      "label": "ETHSM网络状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "EthSM_NetState_3",
+      "label": "ETHSM网络状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "WdgTimeoutMt_H",
+      "label": "看门狗超时值高字节",
+      "type": "hex"
+    },
+    {
+      "offset": 35,
+      "name": "WdgTimeoutMt_L",
+      "label": "看门狗超时值低字节",
+      "type": "hex"
+    },
+    {
+      "offset": 36,
+      "name": "WdgM_GlobalStatus",
+      "label": "WdgM全局状态",
+      "type": "hex"
+    },
+    {
+      "offset": 37,
+      "name": "WdgM_OldLocalStatus_0",
+      "label": "WdgM旧本地状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 38,
+      "name": "WdgM_OldLocalStatus_1",
+      "label": "WdgM旧本地状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 39,
+      "name": "WdgM_OldLocalStatus_2",
+      "label": "WdgM旧本地状态[2]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "COMI_BSWR "
+  }
+}

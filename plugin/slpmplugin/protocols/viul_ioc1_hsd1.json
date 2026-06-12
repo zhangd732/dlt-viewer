@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HSD1",
+    "description": "VIUL Core1 HSD驱动组1(指示灯/座椅加热指示灯)",
+    "appId": "IOC1",
+    "contextId": "HSD1",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Li_CenLockIndcr_Cmd",
+      "label": "中控锁指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Li_CenLockIndcr_Duty",
+      "label": "中控锁指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "Li_CenLockIndcr_Status",
+      "label": "中控锁指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Li_CenLockIndcr_Current",
+      "label": "中控锁指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "Li_CenLockIndcr_Fault",
+      "label": "中控锁指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Li_BSDIndcr_L_Cmd",
+      "label": "左BSD指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Li_BSDIndcr_L_Duty",
+      "label": "左BSD指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "Li_BSDIndcr_L_Status",
+      "label": "左BSD指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Li_BSDIndcr_L_Current",
+      "label": "左BSD指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "Li_BSDIndcr_L_Fault",
+      "label": "左BSD指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "Li_SeatHeatIndcr_TRL1_Cmd",
+      "label": "三排左座椅加热指示灯1命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Li_SeatHeatIndcr_TRL1_Duty",
+      "label": "三排左座椅加热指示灯1占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "Li_SeatHeatIndcr_TRL1_Status",
+      "label": "三排左座椅加热指示灯1驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "Li_SeatHeatIndcr_TRL1_Current",
+      "label": "三排左座椅加热指示灯1电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "Li_SeatHeatIndcr_TRL1_Fault",
+      "label": "三排左座椅加热指示灯1故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "Li_SeatHeatIndcr_TRL2_Cmd",
+      "label": "三排左座椅加热指示灯2命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "Li_SeatHeatIndcr_TRL2_Duty",
+      "label": "三排左座椅加热指示灯2占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "Li_SeatHeatIndcr_TRL2_Status",
+      "label": "三排左座椅加热指示灯2驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "Li_SeatHeatIndcr_TRL2_Current",
+      "label": "三排左座椅加热指示灯2电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "Li_SeatHeatIndcr_TRL2_Fault",
+      "label": "三排左座椅加热指示灯2故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_Fog_FL_Cmd",
+      "label": "前左雾灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_Fog_FL_Duty",
+      "label": "前左雾灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_Fog_FL_Status",
+      "label": "前左雾灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_Fog_FL_Current",
+      "label": "前左雾灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_Fog_FL_Fault",
+      "label": "前左雾灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "Li_SeatHeatIndcr_TRL3_Cmd",
+      "label": "三排左座椅加热指示灯3命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "Li_SeatHeatIndcr_TRL3_Duty",
+      "label": "三排左座椅加热指示灯3占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "Li_SeatHeatIndcr_TRL3_Status",
+      "label": "三排左座椅加热指示灯3驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "Li_SeatHeatIndcr_TRL3_Current",
+      "label": "三排左座椅加热指示灯3电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "Li_SeatHeatIndcr_TRL3_Fault",
+      "label": "三排左座椅加热指示灯3故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "中控锁指示灯={Li_CenLockIndcr_Cmd} | 左BSD指示灯={Li_BSDIndcr_L_Cmd} | 三排左座椅加热指示灯1={Li_SeatHeatIndcr_TRL1_Cmd} | 三排左座椅加热指示灯2={Li_SeatHeatIndcr_TRL2_Cmd} | 前左雾灯={Li_Fog_FL_Cmd} | 三排左座椅加热指示灯3={Li_SeatHeatIndcr_TRL3_Cmd}",
+    "shortTemplate": "IOC1_HSD1 Li_CenLockIndcr={Li_CenLockIndcr_Cmd} Li_BSDIndcr_L={Li_BSDIndcr_L_Cmd} Li_SeatHeatIndcr_TRL1={Li_SeatHeatIndcr_TRL1_Cmd} Li_SeatHeatIndcr_TRL2={Li_SeatHeatIndcr_TRL2_Cmd}"
+  }
+}

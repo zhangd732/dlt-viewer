@@ -1,0 +1,184 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HBD1_MR",
+    "description": "VIUR Core1 HBD驱动组1(尾门锁/双霍尔电机/座椅调节/儿童锁)",
+    "appId": "IOC1",
+    "contextId": "HBD1",
+    "payloadLength": 53,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "TailgateLock_Cmd",
+      "label": "尾门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "TailgateLock_Duty",
+      "label": "尾门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "TailgateLock_Status",
+      "label": "尾门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "TailgateLock_Current",
+      "label": "尾门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "TailgateLock_Fault",
+      "label": "尾门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "DoubleHallMot_Tailgate_L_Cmd",
+      "label": "尾门左侧双霍尔电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "DoubleHallMot_Tailgate_L_Duty",
+      "label": "尾门左侧双霍尔电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "DoubleHallMot_Tailgate_L_Status",
+      "label": "尾门左侧双霍尔电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "DoubleHallMot_Tailgate_L_Current",
+      "label": "尾门左侧双霍尔电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "DoubleHallMot_Tailgate_L_Fault",
+      "label": "尾门左侧双霍尔电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "DoubleHallMot_Tailgate_LA_Cnt",
+      "label": "尾门左侧双霍尔电机A计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "DoubleHallMot_Tailgate_LB_Cnt",
+      "label": "尾门左侧双霍尔电机B计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "DoubleHallMot_Tailgate_R_Cmd",
+      "label": "尾门右侧双霍尔电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "DoubleHallMot_Tailgate_R_Duty",
+      "label": "尾门右侧双霍尔电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 25,
+      "name": "DoubleHallMot_Tailgate_R_Status",
+      "label": "尾门右侧双霍尔电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "DoubleHallMot_Tailgate_R_Current",
+      "label": "尾门右侧双霍尔电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 28,
+      "name": "DoubleHallMot_Tailgate_R_Fault",
+      "label": "尾门右侧双霍尔电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 32,
+      "name": "SeatAdjMot_Xpos_FR_Cmd",
+      "label": "前右座椅X向调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "SeatAdjMot_Xpos_FR_Duty",
+      "label": "前右座椅X向调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 35,
+      "name": "SeatAdjMot_Xpos_FR_Status",
+      "label": "前右座椅X向调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 36,
+      "name": "SeatAdjMot_Xpos_FR_Current",
+      "label": "前右座椅X向调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 38,
+      "name": "SeatAdjMot_Xpos_FR_Fault",
+      "label": "前右座椅X向调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 42,
+      "name": "SeatAdjMot_Xpos_FR_Cnt",
+      "label": "前右座椅X向调节计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 43,
+      "name": "ChildLock_R_Cmd",
+      "label": "右侧儿童锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "ChildLock_R_Duty",
+      "label": "右侧儿童锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "ChildLock_R_Status",
+      "label": "右侧儿童锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 47,
+      "name": "ChildLock_R_Current",
+      "label": "右侧儿童锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 49,
+      "name": "ChildLock_R_Fault",
+      "label": "右侧儿童锁故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HBD1_MR "
+  }
+}

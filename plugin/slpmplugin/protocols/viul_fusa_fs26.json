@@ -1,0 +1,28 @@
+{
+  "protocol": {
+    "name": "VIUL_FUSA_FS26",
+    "description": "VIUL Core0 FUSA FS26诊断(RstSrcErr/SelfTstErr)",
+    "appId": "FUSA",
+    "contextId": "FS26",
+    "payloadLength": 8,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "RstSrcErr",
+      "label": "FS26复位源错误",
+      "type": "uint32"
+    },
+    {
+      "offset": 4,
+      "name": "SelfTstErr",
+      "label": "FS26自检错误",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "FUSA_FS26 "
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HSD1_MR",
+    "description": "VIUR Core1 HSD驱动组1(座椅加热/指示灯/ADAS/后视镜/BSD)",
+    "appId": "IOC1",
+    "contextId": "HSD1",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatHeatr_Cush_TRR_Heat_Cmd",
+      "label": "三排右座椅坐垫加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatHeatr_Cush_TRR_Heat_Duty",
+      "label": "三排右座椅坐垫加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatHeatr_Cush_TRR_Heat_Status",
+      "label": "三排右座椅坐垫加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatHeatr_Cush_TRR_Heat_Current",
+      "label": "三排右座椅坐垫加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatHeatr_Cush_TRR_Heat_Fault",
+      "label": "三排右座椅坐垫加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatHeatr_FR_Cmd",
+      "label": "前右座椅加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatHeatr_FR_Duty",
+      "label": "前右座椅加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatHeatr_FR_Status",
+      "label": "前右座椅加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatHeatr_FR_Current",
+      "label": "前右座椅加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatHeatr_FR_Fault",
+      "label": "前右座椅加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "Li_ExtHndl_RR_Cmd",
+      "label": "右后外把手灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Li_ExtHndl_RR_Duty",
+      "label": "右后外把手灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "Li_ExtHndl_RR_Status",
+      "label": "右后外把手灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "Li_ExtHndl_RR_Current",
+      "label": "右后外把手灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "Li_ExtHndl_RR_Fault",
+      "label": "右后外把手灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "Li_ADAS_Cmd",
+      "label": "ADAS指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "Li_ADAS_Duty",
+      "label": "ADAS指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "Li_ADAS_Status",
+      "label": "ADAS指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "Li_ADAS_Current",
+      "label": "ADAS指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "Li_ADAS_Fault",
+      "label": "ADAS指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_Mirror_ADAS_Cmd",
+      "label": "后视镜ADAS指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_Mirror_ADAS_Duty",
+      "label": "后视镜ADAS指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_Mirror_ADAS_Status",
+      "label": "后视镜ADAS指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_Mirror_ADAS_Current",
+      "label": "后视镜ADAS指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_Mirror_ADAS_Fault",
+      "label": "后视镜ADAS指示灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "Li_BSDIndcr_R_Cmd",
+      "label": "右侧BSD指示灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "Li_BSDIndcr_R_Duty",
+      "label": "右侧BSD指示灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "Li_BSDIndcr_R_Status",
+      "label": "右侧BSD指示灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "Li_BSDIndcr_R_Current",
+      "label": "右侧BSD指示灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "Li_BSDIndcr_R_Fault",
+      "label": "右侧BSD指示灯故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HSD1_MR "
+  }
+}

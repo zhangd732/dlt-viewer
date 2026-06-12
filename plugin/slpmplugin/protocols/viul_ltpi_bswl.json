@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "name": "VIUL_LTPI_BSWL",
+    "description": "VIUL Core1 LinTp信息",
+    "appId": "LTPI",
+    "contextId": "BSWL",
+    "payloadLength": 8,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "LinTpRec_0",
+      "label": "LinTp记录[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "LinTpRec_1",
+      "label": "LinTp记录[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "LinTpRec_2",
+      "label": "LinTp记录[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "LinTpRec_3",
+      "label": "LinTp记录[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "LinTpRec_4",
+      "label": "LinTp记录[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "LinTpRec_5",
+      "label": "LinTp记录[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "LinTpRec_6",
+      "label": "LinTp记录[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "LinTpRec_7",
+      "label": "LinTp记录[7]",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "LTPI_BSWL "
+  }
+}

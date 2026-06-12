@@ -1,0 +1,112 @@
+{
+  "protocol": {
+    "name": "VIUR_CDD_MRC0",
+    "description": "VIUR Core0 CDD MRC0诊断(FS26/TIC12400/TCA9539)",
+    "appId": "CDD",
+    "contextId": "MRC0",
+    "payloadLength": 34,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "HRFS26xx_ResetSrcErr",
+      "label": "FS26复位源错误",
+      "type": "uint32"
+    },
+    {
+      "offset": 4,
+      "name": "HRFS26xx_SelfTestErr",
+      "label": "FS26自检错误",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "HRFS26xx_RealTimeErr",
+      "label": "FS26实时错误",
+      "type": "uint32"
+    },
+    {
+      "offset": 12,
+      "name": "Tic12400_OperState_0",
+      "label": "TIC12400运行状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "Tic12400_OperState_1",
+      "label": "TIC12400运行状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Tic12400_OperState_2",
+      "label": "TIC12400运行状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "Tic12400_OperState_3",
+      "label": "TIC12400运行状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "Tic12400_OperState_4",
+      "label": "TIC12400运行状态[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "Tic12400_DeviceFault_0",
+      "label": "TIC12400设备故障[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "Tic12400_DeviceFault_1",
+      "label": "TIC12400设备故障[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "Tic12400_DeviceFault_2",
+      "label": "TIC12400设备故障[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "Tic12400_DeviceFault_3",
+      "label": "TIC12400设备故障[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Tic12400_DeviceFault_4",
+      "label": "TIC12400设备故障[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "TCA9539_Diag0",
+      "label": "TCA9539诊断字节[0]",
+      "type": "uint32"
+    },
+    {
+      "offset": 26,
+      "name": "TCA9539_Diag1",
+      "label": "TCA9539诊断字节[1]",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "TCA9539_Diag2",
+      "label": "TCA9539诊断字节[2]",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "CDD_MRC0 "
+  }
+}

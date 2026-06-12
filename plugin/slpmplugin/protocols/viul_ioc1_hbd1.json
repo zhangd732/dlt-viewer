@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HBD1",
+    "description": "VIUL Core1 HBD驱动组1(座椅调节/门锁/窗电机)",
+    "appId": "IOC1",
+    "contextId": "HBD1",
+    "payloadLength": 62,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatAdjMot_Cush_FL_Cmd",
+      "label": "前左座椅调节坐垫命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatAdjMot_Cush_FL_Duty",
+      "label": "前左座椅调节坐垫占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatAdjMot_Cush_FL_Status",
+      "label": "前左座椅调节坐垫驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatAdjMot_Cush_FL_Current",
+      "label": "前左座椅调节坐垫电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatAdjMot_Cush_FL_Fault",
+      "label": "前左座椅调节坐垫故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatAdjMot_Back_FL_Cmd",
+      "label": "前左座椅调节靠背命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatAdjMot_Back_FL_Duty",
+      "label": "前左座椅调节靠背占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatAdjMot_Back_FL_Status",
+      "label": "前左座椅调节靠背驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatAdjMot_Back_FL_Current",
+      "label": "前左座椅调节靠背电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatAdjMot_Back_FL_Fault",
+      "label": "前左座椅调节靠背故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatUnlockMot_ML_Cmd",
+      "label": "中排左座椅解锁电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SeatUnlockMot_ML_Duty",
+      "label": "中排左座椅解锁电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SeatUnlockMot_ML_Status",
+      "label": "中排左座椅解锁电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SeatUnlockMot_ML_Current",
+      "label": "中排左座椅解锁电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SeatUnlockMot_ML_Fault",
+      "label": "中排左座椅解锁电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "DoorLock_FL_Cmd",
+      "label": "前左门锁命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "DoorLock_FL_Duty",
+      "label": "前左门锁占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "DoorLock_FL_Status",
+      "label": "前左门锁驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "DoorLock_FL_Current",
+      "label": "前左门锁电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "DoorLock_FL_Fault",
+      "label": "前左门锁故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "DoorLockPwrRels_FL_Cmd",
+      "label": "前左门锁电源释放命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "DoorLockPwrRels_FL_Duty",
+      "label": "前左门锁电源释放占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "DoorLockPwrRels_FL_Status",
+      "label": "前左门锁电源释放驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "DoorLockPwrRels_FL_Current",
+      "label": "前左门锁电源释放电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "DoorLockPwrRels_FL_Fault",
+      "label": "前左门锁电源释放故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "WinMot_FL_Cmd",
+      "label": "前左窗电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "WinMot_FL_Duty",
+      "label": "前左窗电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "WinMot_FL_Status",
+      "label": "前左窗电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "WinMot_FL_Current",
+      "label": "前左窗电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "WinMot_FL_Fault",
+      "label": "前左窗电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 60,
+      "name": "SeatAdjMot_Cush_FL_Cnt",
+      "label": "前左座椅调节坐垫计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 61,
+      "name": "SeatAdjMot_Back_FL_Cnt",
+      "label": "前左座椅调节靠背计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "前左座椅调节坐垫={SeatAdjMot_Cush_FL_Cmd} | 前左座椅调节靠背={SeatAdjMot_Back_FL_Cmd} | 中排左座椅解锁电机={SeatUnlockMot_ML_Cmd} | 前左门锁={DoorLock_FL_Cmd} | 前左门锁电源释放={DoorLockPwrRels_FL_Cmd} | 前左窗电机={WinMot_FL_Cmd}",
+    "shortTemplate": "IOC1_HBD1 SeatAdjMot_Cush_FL={SeatAdjMot_Cush_FL_Cmd} SeatAdjMot_Back_FL={SeatAdjMot_Back_FL_Cmd} SeatUnlockMot_ML={SeatUnlockMot_ML_Cmd} DoorLock_FL={DoorLock_FL_Cmd}"
+  }
+}

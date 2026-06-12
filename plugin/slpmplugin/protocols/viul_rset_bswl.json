@@ -1,0 +1,166 @@
+{
+  "protocol": {
+    "name": "VIUL_RSET_BSWL",
+    "description": "VIUL Core1 OS ProtectionHook复位信息",
+    "appId": "RSET",
+    "contextId": "BSWL",
+    "payloadLength": 73,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CoreId",
+      "label": "核心ID",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "FatalError",
+      "label": "致命错误",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "TrapInfoClass",
+      "label": "Trap分类(TCN)",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "TrapInfoTIN",
+      "label": "Trap TIN",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "TrapInfoReturnAddress",
+      "label": "返回地址",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "ReadyTasks",
+      "label": "就绪任务",
+      "type": "uint32"
+    },
+    {
+      "offset": 12,
+      "name": "RunningISR",
+      "label": "运行中ISR",
+      "type": "uint32"
+    },
+    {
+      "offset": 16,
+      "name": "RunningTask",
+      "label": "运行中任务",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "CurrentSpinlock",
+      "label": "当前自旋锁",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "Application",
+      "label": "应用",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "CurrentTerminator",
+      "label": "当前Terminator",
+      "type": "uint32"
+    },
+    {
+      "offset": 26,
+      "name": "CallingContext",
+      "label": "调用上下文",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "CurrentMeteredObject",
+      "label": "当前计量对象",
+      "type": "uint32"
+    },
+    {
+      "offset": 34,
+      "name": "AppAccess",
+      "label": "应用访问",
+      "type": "uint8"
+    },
+    {
+      "offset": 35,
+      "name": "AppOverride",
+      "label": "应用覆盖",
+      "type": "uint8"
+    },
+    {
+      "offset": 36,
+      "name": "CoreIsActive",
+      "label": "核心激活状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 37,
+      "name": "Task0",
+      "label": "任务0",
+      "type": "uint32"
+    },
+    {
+      "offset": 41,
+      "name": "Task1",
+      "label": "任务1",
+      "type": "uint32"
+    },
+    {
+      "offset": 45,
+      "name": "Task2",
+      "label": "任务2",
+      "type": "uint32"
+    },
+    {
+      "offset": 49,
+      "name": "Task3",
+      "label": "任务3",
+      "type": "uint32"
+    },
+    {
+      "offset": 53,
+      "name": "Task4",
+      "label": "任务4",
+      "type": "uint32"
+    },
+    {
+      "offset": 57,
+      "name": "Task5",
+      "label": "任务5",
+      "type": "uint32"
+    },
+    {
+      "offset": 61,
+      "name": "Task6",
+      "label": "任务6",
+      "type": "uint32"
+    },
+    {
+      "offset": 65,
+      "name": "Task7",
+      "label": "任务7",
+      "type": "uint32"
+    },
+    {
+      "offset": 69,
+      "name": "Task8",
+      "label": "任务8",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "RSET_BSWL "
+  }
+}

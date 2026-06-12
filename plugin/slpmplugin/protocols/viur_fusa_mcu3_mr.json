@@ -1,0 +1,22 @@
+{
+  "protocol": {
+    "name": "VIUR_FUSA_MCU3_MR",
+    "description": "VIUR Core0 FUSA MCU3诊断(Reset Info)",
+    "appId": "FUSA",
+    "contextId": "MCU3",
+    "payloadLength": 4,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Reset_Info",
+      "label": "复位信息",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "FUSA_MCU3_MR "
+  }
+}

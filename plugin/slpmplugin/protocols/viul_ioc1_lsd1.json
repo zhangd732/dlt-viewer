@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_LSD1",
+    "description": "VIUL Core1 小电流驱动输出1(座椅通风/洗涤泵/雨刮)",
+    "appId": "IOC1",
+    "contextId": "LSD1",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatFanAssy_Cush_FL_Cmd",
+      "label": "前左座椅通风坐垫命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatFanAssy_Cush_FL_Duty",
+      "label": "前左座椅通风坐垫占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatFanAssy_Cush_FL_Status",
+      "label": "前左座椅通风坐垫驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatFanAssy_Cush_FL_Current",
+      "label": "前左座椅通风坐垫电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatFanAssy_Cush_FL_Fault",
+      "label": "前左座椅通风坐垫故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatFanAssy_Back_FL_Cmd",
+      "label": "前左座椅通风靠背命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatFanAssy_Back_FL_Duty",
+      "label": "前左座椅通风靠背占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatFanAssy_Back_FL_Status",
+      "label": "前左座椅通风靠背驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatFanAssy_Back_FL_Current",
+      "label": "前左座椅通风靠背电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatFanAssy_Back_FL_Fault",
+      "label": "前左座椅通风靠背故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatFanAssy_Cush_ML_Vent_Cmd",
+      "label": "中排左座椅通风坐垫命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SeatFanAssy_Cush_ML_Vent_Duty",
+      "label": "中排左座椅通风坐垫占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SeatFanAssy_Cush_ML_Vent_Status",
+      "label": "中排左座椅通风坐垫驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SeatFanAssy_Cush_ML_Vent_Current",
+      "label": "中排左座椅通风坐垫电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SeatFanAssy_Cush_ML_Vent_Fault",
+      "label": "中排左座椅通风坐垫故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "WshrPmp_R_Cmd",
+      "label": "后洗涤泵命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "WshrPmp_R_Duty",
+      "label": "后洗涤泵占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "WshrPmp_R_Status",
+      "label": "后洗涤泵驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "WshrPmp_R_Current",
+      "label": "后洗涤泵电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "WshrPmp_R_Fault",
+      "label": "后洗涤泵故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "WshrPmp_F_Cmd",
+      "label": "前洗涤泵命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "WshrPmp_F_Duty",
+      "label": "前洗涤泵占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "WshrPmp_F_Status",
+      "label": "前洗涤泵驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "WshrPmp_F_Current",
+      "label": "前洗涤泵电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "WshrPmp_F_Fault",
+      "label": "前洗涤泵故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "TwoSpdWipr_F_Cmd",
+      "label": "前双速雨刮命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "TwoSpdWipr_F_Duty",
+      "label": "前双速雨刮占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "TwoSpdWipr_F_Status",
+      "label": "前双速雨刮驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "TwoSpdWipr_F_Current",
+      "label": "前双速雨刮电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "TwoSpdWipr_F_Fault",
+      "label": "前双速雨刮故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "前左座椅通风坐垫:Cmd={SeatFanAssy_Cush_FL_Cmd} Duty={SeatFanAssy_Cush_FL_Duty} | 前左座椅通风靠背:Cmd={SeatFanAssy_Back_FL_Cmd} Duty={SeatFanAssy_Back_FL_Duty} | 中排左座椅通风坐垫:Cmd={SeatFanAssy_Cush_ML_Vent_Cmd} Duty={SeatFanAssy_Cush_ML_Vent_Duty} | 后洗涤泵:Cmd={WshrPmp_R_Cmd} | 前洗涤泵:Cmd={WshrPmp_F_Cmd} | 前双速雨刮:Cmd={TwoSpdWipr_F_Cmd} Duty={TwoSpdWipr_F_Duty}",
+    "shortTemplate": "LSD1 前左坐垫={SeatFanAssy_Cush_FL_Cmd} 前左靠背={SeatFanAssy_Back_FL_Cmd} 中排坐垫={SeatFanAssy_Cush_ML_Vent_Cmd} 后洗涤={WshrPmp_R_Cmd} 前洗涤={WshrPmp_F_Cmd} 雨刮={TwoSpdWipr_F_Cmd}"
+  }
+}

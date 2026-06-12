@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "name": "VIUR_PSDR_0001",
+    "description": "VIUR BCM右侧PSD控制状态",
+    "appId": "PSDR",
+    "contextId": "0001",
+    "payloadLength": 11,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "PSDCtrlStsOut",
+      "label": "PSD控制状态输出",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "MeIntOut",
+      "label": "MeInt输出",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "ntfLatch_Out",
+      "label": "ntfLatch输出",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "MechLearnOut",
+      "label": "机械学习输出",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Latch_ControlFlagOut",
+      "label": "锁闩控制标志输出",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "ntfLockCurrOutt",
+      "label": "ntfLock电流输出",
+      "type": "uint16"
+    },
+    {
+      "offset": 7,
+      "name": "Pawl",
+      "label": "Pawl状态",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "Ratchet",
+      "label": "Ratchet状态",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "CinchReset",
+      "label": "Cinch复位",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "Release",
+      "label": "Release状态",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PSDR_0001 "
+  }
+}

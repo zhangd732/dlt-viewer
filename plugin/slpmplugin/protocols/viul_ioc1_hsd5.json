@@ -1,0 +1,136 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC1_HSD5",
+    "description": "VIUL Core1 HSD驱动组5(继电器/制动灯/大灯高度调节)",
+    "appId": "IOC1",
+    "contextId": "HSD5",
+    "payloadLength": 40,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "IG1Relay_Cmd",
+      "label": "IG1继电器命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "IG1Relay_Duty",
+      "label": "IG1继电器占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "IG1Relay_Status",
+      "label": "IG1继电器驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "IG1Relay_Current",
+      "label": "IG1继电器电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "IG1Relay_Fault",
+      "label": "IG1继电器故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "Li_Brk_Hi_Cmd",
+      "label": "高位制动灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Li_Brk_Hi_Duty",
+      "label": "高位制动灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "Li_Brk_Hi_Status",
+      "label": "高位制动灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Li_Brk_Hi_Current",
+      "label": "高位制动灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "Li_Brk_Hi_Fault",
+      "label": "高位制动灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "Li_Brk_L_Cmd",
+      "label": "左侧制动灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Li_Brk_L_Duty",
+      "label": "左侧制动灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "Li_Brk_L_Status",
+      "label": "左侧制动灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "Li_Brk_L_Current",
+      "label": "左侧制动灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "Li_Brk_L_Fault",
+      "label": "左侧制动灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "LightHeightMot_Cmd",
+      "label": "大灯高度调节电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "LightHeightMot_Duty",
+      "label": "大灯高度调节电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "LightHeightMot_Status",
+      "label": "大灯高度调节电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "LightHeightMot_Current",
+      "label": "大灯高度调节电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "LightHeightMot_Fault",
+      "label": "大灯高度调节电机故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "IG1继电器={IG1Relay_Cmd} | 高位制动灯={Li_Brk_Hi_Cmd} | 左侧制动灯={Li_Brk_L_Cmd} | 大灯高度调节电机={LightHeightMot_Cmd}",
+    "shortTemplate": "IOC1_HSD5 IG1Relay={IG1Relay_Cmd} Li_Brk_Hi={Li_Brk_Hi_Cmd} Li_Brk_L={Li_Brk_L_Cmd} LightHeightMot={LightHeightMot_Cmd}"
+  }
+}

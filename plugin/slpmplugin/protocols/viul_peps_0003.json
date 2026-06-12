@@ -1,0 +1,226 @@
+{
+  "protocol": {
+    "name": "VIUL_PEPS_0003",
+    "description": "VIUL PEPS RKE/ATA5293调试信息",
+    "appId": "PEPS",
+    "contextId": "0003",
+    "payloadLength": 63,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "NVM_RequetRltSts_Learning",
+      "label": "NVM学习请求结果状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "NVM_RequstRltSts_Polling",
+      "label": "NVM轮询请求结果状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "NVM_RequestMod_0",
+      "label": "NVM请求模式0",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "NVM_RequestMod_1",
+      "label": "NVM请求模式1",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "NVM_RequestMod_7",
+      "label": "NVM请求模式7",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "errCounterCnt",
+      "label": "错误计数器",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "Reserved_FF",
+      "label": "保留FF",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "ATA5293_DebugMeassage_0",
+      "label": "ATA5293调试消息0",
+      "type": "uint16"
+    },
+    {
+      "offset": 9,
+      "name": "ATA5293_DebugMeassage_1",
+      "label": "ATA5293调试消息1",
+      "type": "uint16"
+    },
+    {
+      "offset": 11,
+      "name": "ATA5293_DebugMeassage_2",
+      "label": "ATA5293调试消息2",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "ATA5293_DebugMeassage_3",
+      "label": "ATA5293调试消息3",
+      "type": "uint16"
+    },
+    {
+      "offset": 15,
+      "name": "ATA5293_DebugMeassage_4",
+      "label": "ATA5293调试消息4",
+      "type": "uint16"
+    },
+    {
+      "offset": 17,
+      "name": "ATA5293_DebugMeassage_5",
+      "label": "ATA5293调试消息5",
+      "type": "uint16"
+    },
+    {
+      "offset": 19,
+      "name": "ATA5293_DebugMeassage_6",
+      "label": "ATA5293调试消息6",
+      "type": "uint16"
+    },
+    {
+      "offset": 21,
+      "name": "ATA5293_DebugMeassage_7",
+      "label": "ATA5293调试消息7",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "ATA5293_DebugMeassage_8",
+      "label": "ATA5293调试消息8",
+      "type": "uint16"
+    },
+    {
+      "offset": 25,
+      "name": "ATA5293_DebugMeassage_9",
+      "label": "ATA5293调试消息9",
+      "type": "uint16"
+    },
+    {
+      "offset": 27,
+      "name": "ATA5293_DebugMeassage_10",
+      "label": "ATA5293调试消息10",
+      "type": "uint16"
+    },
+    {
+      "offset": 29,
+      "name": "ATA5293_DebugMeassage_11",
+      "label": "ATA5293调试消息11",
+      "type": "uint16"
+    },
+    {
+      "offset": 31,
+      "name": "ATA5293_DebugMeassage_12",
+      "label": "ATA5293调试消息12",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "ATA5293_DebugMeassage_13",
+      "label": "ATA5293调试消息13",
+      "type": "uint16"
+    },
+    {
+      "offset": 35,
+      "name": "ATA5293_DebugMeassage_14",
+      "label": "ATA5293调试消息14",
+      "type": "uint16"
+    },
+    {
+      "offset": 37,
+      "name": "ATA5293_DebugMeassage_15",
+      "label": "ATA5293调试消息15",
+      "type": "uint16"
+    },
+    {
+      "offset": 39,
+      "name": "ATA5293_DebugMeassage_16",
+      "label": "ATA5293调试消息16",
+      "type": "uint16"
+    },
+    {
+      "offset": 41,
+      "name": "ATA5293_DebugMeassage_17",
+      "label": "ATA5293调试消息17",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "ATA5293_DebugMeassage_18",
+      "label": "ATA5293调试消息18",
+      "type": "uint16"
+    },
+    {
+      "offset": 45,
+      "name": "ATA5293_DebugMeassage_19",
+      "label": "ATA5293调试消息19",
+      "type": "uint16"
+    },
+    {
+      "offset": 47,
+      "name": "ATA5293_DebugMeassage_20",
+      "label": "ATA5293调试消息20",
+      "type": "uint16"
+    },
+    {
+      "offset": 49,
+      "name": "ATA5293_DebugMeassage_21",
+      "label": "ATA5293调试消息21",
+      "type": "uint16"
+    },
+    {
+      "offset": 51,
+      "name": "ATA5293_DebugMeassage_22",
+      "label": "ATA5293调试消息22",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "ATA5293_DebugMeassage_23",
+      "label": "ATA5293调试消息23",
+      "type": "uint16"
+    },
+    {
+      "offset": 55,
+      "name": "ATA5293_DebugMeassage_24",
+      "label": "ATA5293调试消息24",
+      "type": "uint16"
+    },
+    {
+      "offset": 57,
+      "name": "ATA5293_DebugMeassage_25",
+      "label": "ATA5293调试消息25",
+      "type": "uint16"
+    },
+    {
+      "offset": 59,
+      "name": "ATA5293_DebugMeassage_26",
+      "label": "ATA5293调试消息26",
+      "type": "uint16"
+    },
+    {
+      "offset": 61,
+      "name": "ATA5293_DebugMeassage_27",
+      "label": "ATA5293调试消息27",
+      "type": "uint16"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PEPS_0003 "
+  }
+}

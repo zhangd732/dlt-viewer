@@ -1,0 +1,88 @@
+{
+  "protocol": {
+    "name": "VIUL_FUSA_MCU2",
+    "description": "VIUL Core0 FUSA MCU2诊断(SMU_ALM[0..11])",
+    "appId": "FUSA",
+    "contextId": "MCU2",
+    "payloadLength": 48,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SMU_ALM_0",
+      "label": "SMU Alarm 0",
+      "type": "uint32"
+    },
+    {
+      "offset": 4,
+      "name": "SMU_ALM_1",
+      "label": "SMU Alarm 1",
+      "type": "uint32"
+    },
+    {
+      "offset": 8,
+      "name": "SMU_ALM_2",
+      "label": "SMU Alarm 2",
+      "type": "uint32"
+    },
+    {
+      "offset": 12,
+      "name": "SMU_ALM_3",
+      "label": "SMU Alarm 3",
+      "type": "uint32"
+    },
+    {
+      "offset": 16,
+      "name": "SMU_ALM_4",
+      "label": "SMU Alarm 4",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SMU_ALM_5",
+      "label": "SMU Alarm 5",
+      "type": "uint32"
+    },
+    {
+      "offset": 24,
+      "name": "SMU_ALM_6",
+      "label": "SMU Alarm 6",
+      "type": "uint32"
+    },
+    {
+      "offset": 28,
+      "name": "SMU_ALM_7",
+      "label": "SMU Alarm 7",
+      "type": "uint32"
+    },
+    {
+      "offset": 32,
+      "name": "SMU_ALM_8",
+      "label": "SMU Alarm 8",
+      "type": "uint32"
+    },
+    {
+      "offset": 36,
+      "name": "SMU_ALM_9",
+      "label": "SMU Alarm 9",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "SMU_ALM_10",
+      "label": "SMU Alarm 10",
+      "type": "uint32"
+    },
+    {
+      "offset": 44,
+      "name": "SMU_ALM_11",
+      "label": "SMU Alarm 11",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "FUSA_MCU2 "
+  }
+}

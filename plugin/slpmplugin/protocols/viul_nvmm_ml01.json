@@ -1,0 +1,400 @@
+{
+  "protocol": {
+    "name": "VIUL_NVMM_ML01",
+    "description": "VIUL NvM请求状态",
+    "appId": "NVMM",
+    "contextId": "ML01",
+    "payloadLength": 64,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "OTAOperationPfalshFlag",
+      "label": "OTA操作Pflash标志",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "BusStatus",
+      "label": "总线状态",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "RequestStatus_0",
+      "label": "请求状态0",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "RequestStatus_1",
+      "label": "请求状态1",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "RequestStatus_2",
+      "label": "请求状态2",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "RequestStatus_3",
+      "label": "请求状态3",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "RequestStatus_4",
+      "label": "请求状态4",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "RequestStatus_5",
+      "label": "请求状态5",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "RequestStatus_6",
+      "label": "请求状态6",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "RequestStatus_7",
+      "label": "请求状态7",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "RequestStatus_8",
+      "label": "请求状态8",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "RequestStatus_9",
+      "label": "请求状态9",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "RequestStatus_10",
+      "label": "请求状态10",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "RequestStatus_11",
+      "label": "请求状态11",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "RequestStatus_12",
+      "label": "请求状态12",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "RequestStatus_13",
+      "label": "请求状态13",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "RequestStatus_14",
+      "label": "请求状态14",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "RequestStatus_15",
+      "label": "请求状态15",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "RequestStatus_16",
+      "label": "请求状态16",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "RequestStatus_17",
+      "label": "请求状态17",
+      "type": "uint8"
+    },
+    {
+      "offset": 20,
+      "name": "RequestStatus_18",
+      "label": "请求状态18",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "RequestStatus_19",
+      "label": "请求状态19",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "RequestStatus_20",
+      "label": "请求状态20",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "RequestStatus_21",
+      "label": "请求状态21",
+      "type": "uint8"
+    },
+    {
+      "offset": 24,
+      "name": "RequestStatus_22",
+      "label": "请求状态22",
+      "type": "uint8"
+    },
+    {
+      "offset": 25,
+      "name": "RequestStatus_23",
+      "label": "请求状态23",
+      "type": "uint8"
+    },
+    {
+      "offset": 26,
+      "name": "RequestStatus_24",
+      "label": "请求状态24",
+      "type": "uint8"
+    },
+    {
+      "offset": 27,
+      "name": "RequestStatus_25",
+      "label": "请求状态25",
+      "type": "uint8"
+    },
+    {
+      "offset": 28,
+      "name": "RequestStatus_26",
+      "label": "请求状态26",
+      "type": "uint8"
+    },
+    {
+      "offset": 29,
+      "name": "RequestStatus_27",
+      "label": "请求状态27",
+      "type": "uint8"
+    },
+    {
+      "offset": 30,
+      "name": "RequestStatus_28",
+      "label": "请求状态28",
+      "type": "uint8"
+    },
+    {
+      "offset": 31,
+      "name": "RequestStatus_29",
+      "label": "请求状态29",
+      "type": "uint8"
+    },
+    {
+      "offset": 32,
+      "name": "RequestStatus_30",
+      "label": "请求状态30",
+      "type": "uint8"
+    },
+    {
+      "offset": 33,
+      "name": "RequestStatus_31",
+      "label": "请求状态31",
+      "type": "uint8"
+    },
+    {
+      "offset": 34,
+      "name": "RequestStatus_32",
+      "label": "请求状态32",
+      "type": "uint8"
+    },
+    {
+      "offset": 35,
+      "name": "RequestStatus_33",
+      "label": "请求状态33",
+      "type": "uint8"
+    },
+    {
+      "offset": 36,
+      "name": "RequestStatus_34",
+      "label": "请求状态34",
+      "type": "uint8"
+    },
+    {
+      "offset": 37,
+      "name": "RequestStatus_35",
+      "label": "请求状态35",
+      "type": "uint8"
+    },
+    {
+      "offset": 38,
+      "name": "RequestStatus_36",
+      "label": "请求状态36",
+      "type": "uint8"
+    },
+    {
+      "offset": 39,
+      "name": "RequestStatus_37",
+      "label": "请求状态37",
+      "type": "uint8"
+    },
+    {
+      "offset": 40,
+      "name": "RequestStatus_38",
+      "label": "请求状态38",
+      "type": "uint8"
+    },
+    {
+      "offset": 41,
+      "name": "RequestStatus_39",
+      "label": "请求状态39",
+      "type": "uint8"
+    },
+    {
+      "offset": 42,
+      "name": "RequestStatus_40",
+      "label": "请求状态40",
+      "type": "uint8"
+    },
+    {
+      "offset": 43,
+      "name": "RequestStatus_41",
+      "label": "请求状态41",
+      "type": "uint8"
+    },
+    {
+      "offset": 44,
+      "name": "RequestStatus_42",
+      "label": "请求状态42",
+      "type": "uint8"
+    },
+    {
+      "offset": 45,
+      "name": "RequestStatus_43",
+      "label": "请求状态43",
+      "type": "uint8"
+    },
+    {
+      "offset": 46,
+      "name": "RequestStatus_44",
+      "label": "请求状态44",
+      "type": "uint8"
+    },
+    {
+      "offset": 47,
+      "name": "RequestStatus_45",
+      "label": "请求状态45",
+      "type": "uint8"
+    },
+    {
+      "offset": 48,
+      "name": "RequestStatus_46",
+      "label": "请求状态46",
+      "type": "uint8"
+    },
+    {
+      "offset": 49,
+      "name": "RequestStatus_47",
+      "label": "请求状态47",
+      "type": "uint8"
+    },
+    {
+      "offset": 50,
+      "name": "RequestStatus_48",
+      "label": "请求状态48",
+      "type": "uint8"
+    },
+    {
+      "offset": 51,
+      "name": "RequestStatus_49",
+      "label": "请求状态49",
+      "type": "uint8"
+    },
+    {
+      "offset": 52,
+      "name": "RequestStatus_50",
+      "label": "请求状态50",
+      "type": "uint8"
+    },
+    {
+      "offset": 53,
+      "name": "RequestStatus_51",
+      "label": "请求状态51",
+      "type": "uint8"
+    },
+    {
+      "offset": 54,
+      "name": "RequestStatus_52",
+      "label": "请求状态52",
+      "type": "uint8"
+    },
+    {
+      "offset": 55,
+      "name": "RequestStatus_53",
+      "label": "请求状态53",
+      "type": "uint8"
+    },
+    {
+      "offset": 56,
+      "name": "RequestStatus_54",
+      "label": "请求状态54",
+      "type": "uint8"
+    },
+    {
+      "offset": 57,
+      "name": "RequestStatus_55",
+      "label": "请求状态55",
+      "type": "uint8"
+    },
+    {
+      "offset": 58,
+      "name": "RequestStatus_56",
+      "label": "请求状态56",
+      "type": "uint8"
+    },
+    {
+      "offset": 59,
+      "name": "RequestStatus_57",
+      "label": "请求状态57",
+      "type": "uint8"
+    },
+    {
+      "offset": 60,
+      "name": "RequestStatus_58",
+      "label": "请求状态58",
+      "type": "uint8"
+    },
+    {
+      "offset": 61,
+      "name": "RequestStatus_59",
+      "label": "请求状态59",
+      "type": "uint8"
+    },
+    {
+      "offset": 62,
+      "name": "RequestStatus_60",
+      "label": "请求状态60",
+      "type": "uint8"
+    },
+    {
+      "offset": 63,
+      "name": "RequestStatus_61",
+      "label": "请求状态61",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "NVMM_ML01 "
+  }
+}

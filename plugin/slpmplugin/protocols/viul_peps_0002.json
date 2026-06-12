@@ -1,0 +1,118 @@
+{
+  "protocol": {
+    "name": "VIUL_PEPS_0002",
+    "description": "VIUL PEPS KPD钥匙定位/认证计数",
+    "appId": "PEPS",
+    "contextId": "0002",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "CIDLocation",
+      "label": "CID位置",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "Marker_F1",
+      "label": "标记F1",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "CIDPos_0",
+      "label": "CID位置0",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "CIDPos_1",
+      "label": "CID位置1",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "CIDPos_2",
+      "label": "CID位置2",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "CIDPos_3",
+      "label": "CID位置3",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "PollingRingPositionSts_0",
+      "label": "轮询环位置状态0",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "PollingRingPositionSts_1",
+      "label": "轮询环位置状态1",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "PollingRingPositionSts_2",
+      "label": "轮询环位置状态2",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "PollingRingPositionSts_3",
+      "label": "轮询环位置状态3",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "InCarTask_FindCmd",
+      "label": "车内任务查找命令",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "OsCarTask_FindCmd",
+      "label": "车外任务查找命令",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "KeyAuth_Result",
+      "label": "钥匙认证结果",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "Marker_F2",
+      "label": "标记F2",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "RfCall_Cnt",
+      "label": "RF调用计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "RfCom_Cnt",
+      "label": "RF通信计数",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "KPD_Rec_Cnt",
+      "label": "KPD接收计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PEPS_0002 "
+  }
+}

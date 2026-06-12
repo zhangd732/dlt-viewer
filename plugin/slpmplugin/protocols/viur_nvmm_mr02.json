@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "name": "VIUR_NVMM_MR02",
+    "description": "VIUR 右舱NvM块状态",
+    "appId": "NVMM",
+    "contextId": "MR02",
+    "payloadLength": 32,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "BlockStatus_0",
+      "label": "块状态[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "BlockStatus_1",
+      "label": "块状态[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "BlockStatus_2",
+      "label": "块状态[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "BlockStatus_3",
+      "label": "块状态[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "BlockStatus_4",
+      "label": "块状态[4]",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "BlockStatus_5",
+      "label": "块状态[5]",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "BlockStatus_6",
+      "label": "块状态[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "BlockStatus_7",
+      "label": "块状态[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "BlockStatus_8",
+      "label": "块状态[8]",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "BlockStatus_9",
+      "label": "块状态[9]",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "BlockStatus_10",
+      "label": "块状态[10]",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "BlockStatus_11",
+      "label": "块状态[11]",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "BlockStatus_12",
+      "label": "块状态[12]",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "BlockStatus_13",
+      "label": "块状态[13]",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "BlockStatus_14",
+      "label": "块状态[14]",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "BlockStatus_15",
+      "label": "块状态[15]",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "BlockStatus_16",
+      "label": "块状态[16]",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "BlockStatus_17",
+      "label": "块状态[17]",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "BlockStatus_18",
+      "label": "块状态[18]",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "BlockStatus_19",
+      "label": "块状态[19]",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "BlockStatus_20",
+      "label": "块状态[20]",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "BlockStatus_21",
+      "label": "块状态[21]",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "BlockStatus_22",
+      "label": "块状态[22]",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "BlockStatus_23",
+      "label": "块状态[23]",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "BlockStatus_24",
+      "label": "块状态[24]",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "BlockStatus_25",
+      "label": "块状态[25]",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "BlockStatus_26",
+      "label": "块状态[26]",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "BlockStatus_27",
+      "label": "块状态[27]",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "BlockStatus_28",
+      "label": "块状态[28]",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "BlockStatus_29",
+      "label": "块状态[29]",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "BlockStatus_30",
+      "label": "块状态[30]",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "BlockStatus_31",
+      "label": "块状态[31]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "NVMM_MR02 "
+  }
+}

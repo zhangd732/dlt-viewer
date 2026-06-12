@@ -1,0 +1,262 @@
+{
+  "protocol": {
+    "name": "VIUR_NVMM_MR03",
+    "description": "VIUR 右舱NvM应用数据(窗位置/功能ID)",
+    "appId": "NVMM",
+    "contextId": "MR03",
+    "payloadLength": 41,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Window_FR_Position_0",
+      "label": "前右窗位置[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "Window_FR_Position_1",
+      "label": "前右窗位置[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "Window_FR_Position_2",
+      "label": "前右窗位置[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "Window_FR_Position_3",
+      "label": "前右窗位置[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "Window_FR_Position_6",
+      "label": "前右窗位置[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "Window_FR_Position_7",
+      "label": "前右窗位置[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "Window_FR_Position_8",
+      "label": "前右窗位置[8]",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "Window_FR_Position_9",
+      "label": "前右窗位置[9]",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "Window_FR_Position_10",
+      "label": "前右窗位置[10]",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "Window_FR_Position_11",
+      "label": "前右窗位置[11]",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "Window_FR_Position_12",
+      "label": "前右窗位置[12]",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "Window_RR_Position_0",
+      "label": "右后窗位置[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "Window_RR_Position_1",
+      "label": "右后窗位置[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "Window_RR_Position_2",
+      "label": "右后窗位置[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "Window_RR_Position_3",
+      "label": "右后窗位置[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "Window_RR_Position_6",
+      "label": "右后窗位置[6]",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "Window_RR_Position_7",
+      "label": "右后窗位置[7]",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "Window_RR_Position_8",
+      "label": "右后窗位置[8]",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "Window_RR_Position_9",
+      "label": "右后窗位置[9]",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "Window_RR_Position_11",
+      "label": "右后窗位置[11]",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "Window_RR_Position_10",
+      "label": "右后窗位置[10]",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "Window_RR_Position_12",
+      "label": "右后窗位置[12]",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "FunctionID2_16",
+      "label": "功能ID2[16]",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "FunctionID2_17",
+      "label": "功能ID2[17]",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "FunctionID2_18",
+      "label": "功能ID2[18]",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "FunctionID2_19",
+      "label": "功能ID2[19]",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "FunctionID2_22",
+      "label": "功能ID2[22]",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "FunctionID2_23",
+      "label": "功能ID2[23]",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "FunctionID2_26",
+      "label": "功能ID2[26]",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "FunctionID2_27",
+      "label": "功能ID2[27]",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "FunctionID2_28",
+      "label": "功能ID2[28]",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "FunctionID2_29",
+      "label": "功能ID2[29]",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "FunctionID2_30",
+      "label": "功能ID2[30]",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "FunctionID2_31",
+      "label": "功能ID2[31]",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "FunctionID2_32",
+      "label": "功能ID2[32]",
+      "type": "hex"
+    },
+    {
+      "offset": 35,
+      "name": "FunctionID5_24",
+      "label": "功能ID5[24]",
+      "type": "hex"
+    },
+    {
+      "offset": 36,
+      "name": "FunctionID6_0",
+      "label": "功能ID6[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 37,
+      "name": "FunctionID6_1",
+      "label": "功能ID6[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 38,
+      "name": "FunctionID6_24",
+      "label": "功能ID6[24]",
+      "type": "hex"
+    },
+    {
+      "offset": 39,
+      "name": "FunctionID6_33",
+      "label": "功能ID6[33]",
+      "type": "hex"
+    },
+    {
+      "offset": 40,
+      "name": "FunctionID6_34",
+      "label": "功能ID6[34]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "NVMM_MR03 "
+  }
+}

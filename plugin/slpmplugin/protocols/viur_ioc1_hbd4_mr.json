@@ -1,0 +1,202 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC1_HBD4_MR",
+    "description": "VIUR Core1 HBD驱动组4(门锁吸合/门把手/窗电机/座椅靠背)",
+    "appId": "IOC1",
+    "contextId": "HBD4",
+    "payloadLength": 61,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "DoorLockPwrSuc_FR_Cmd",
+      "label": "前右门锁电源吸合命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "DoorLockPwrSuc_FR_Duty",
+      "label": "前右门锁电源吸合占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "DoorLockPwrSuc_FR_Status",
+      "label": "前右门锁电源吸合驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "DoorLockPwrSuc_FR_Current",
+      "label": "前右门锁电源吸合电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "DoorLockPwrSuc_FR_Fault",
+      "label": "前右门锁电源吸合故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "DoorHandler_FR_Cmd",
+      "label": "前右门把手命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "DoorHandler_FR_Duty",
+      "label": "前右门把手占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "DoorHandler_FR_Status",
+      "label": "前右门把手驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "DoorHandler_FR_Current",
+      "label": "前右门把手电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "DoorHandler_FR_Fault",
+      "label": "前右门把手故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "WinMot_FR_Cmd",
+      "label": "前右窗电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "WinMot_FR_Duty",
+      "label": "前右窗电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "WinMot_FR_Status",
+      "label": "前右窗电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "WinMot_FR_Current",
+      "label": "前右窗电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "WinMot_FR_Fault",
+      "label": "前右窗电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "SeatUnlockMot_MR_Cmd",
+      "label": "中排右座椅解锁电机命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "SeatUnlockMot_MR_Duty",
+      "label": "中排右座椅解锁电机占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "SeatUnlockMot_MR_Status",
+      "label": "中排右座椅解锁电机驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "SeatUnlockMot_MR_Current",
+      "label": "中排右座椅解锁电机电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "SeatUnlockMot_MR_Fault",
+      "label": "中排右座椅解锁电机故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "DoorHandler_RR_Cmd",
+      "label": "右后门把手命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "DoorHandler_RR_Duty",
+      "label": "右后门把手占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "DoorHandler_RR_Status",
+      "label": "右后门把手驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "DoorHandler_RR_Current",
+      "label": "右后门把手电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "DoorHandler_RR_Fault",
+      "label": "右后门把手故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "SeatAdjMot_Back_FR_Cmd",
+      "label": "前右座椅靠背调节命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "SeatAdjMot_Back_FR_Duty",
+      "label": "前右座椅靠背调节占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "SeatAdjMot_Back_FR_Status",
+      "label": "前右座椅靠背调节驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "SeatAdjMot_Back_FR_Current",
+      "label": "前右座椅靠背调节电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "SeatAdjMot_Back_FR_Fault",
+      "label": "前右座椅靠背调节故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 60,
+      "name": "SeatAdjMot_Back_FR_Cnt",
+      "label": "前右座椅靠背调节计数",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC1_HBD4_MR "
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "protocol": {
+    "name": "VIUR_DTCM_MR01",
+    "description": "VIUR 右舱DTC通信/诊断状态",
+    "appId": "DTCM",
+    "contextId": "MR01",
+    "payloadLength": 38,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "LinkOffSt_ETHSt",
+      "label": "ETH连接断开状态",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "VIUMRBUS_0x2D2_LostFlag",
+      "label": "VIUMR BUS 0x2D2丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "VIUMRBUS_0x226_LostFlag",
+      "label": "VIUMR BUS 0x226丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "VIUMRLIN1_0x1D_LostFlag",
+      "label": "VIUMR LIN1 0x1D丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "VIUMRLIN1_0x3A_LostFlag",
+      "label": "VIUMR LIN1 0x3A丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "VIUMRLIN1_0x0F_LostFlag",
+      "label": "VIUMR LIN1 0x0F丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "VIUMRLIN1_0x1C_LostFlag",
+      "label": "VIUMR LIN1 0x1C丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "VIUMRLIN1_0x31_LostFlag",
+      "label": "VIUMR LIN1 0x31丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "LIN1_0x10_LostFlag",
+      "label": "LIN1 0x10丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "LIN1_0x11_LostFlag",
+      "label": "LIN1 0x11丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "LIN1_0x12_LostFlag",
+      "label": "LIN1 0x12丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "LIN1_0x13_LostFlag",
+      "label": "LIN1 0x13丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "LIN1_0x14_LostFlag",
+      "label": "LIN1 0x14丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "LIN1_0x15_LostFlag",
+      "label": "LIN1 0x15丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "LIN1_0x16_LostFlag",
+      "label": "LIN1 0x16丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "LIN1_0x17_LostFlag",
+      "label": "LIN1 0x17丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "LIN2_0x10_LostFlag",
+      "label": "LIN2 0x10丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "LIN2_0x11_LostFlag",
+      "label": "LIN2 0x11丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "LIN2_0x12_LostFlag",
+      "label": "LIN2 0x12丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "LIN2_0x13_LostFlag",
+      "label": "LIN2 0x13丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "LIN2_0x14_LostFlag",
+      "label": "LIN2 0x14丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "LIN2_0x15_LostFlag",
+      "label": "LIN2 0x15丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "LIN2_0x16_LostFlag",
+      "label": "LIN2 0x16丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "LIN2_0x17_LostFlag",
+      "label": "LIN2 0x17丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "LIN2_0x18_LostFlag",
+      "label": "LIN2 0x18丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "LIN2_0x19_LostFlag",
+      "label": "LIN2 0x19丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "LIN2_0x1A_LostFlag",
+      "label": "LIN2 0x1A丢失标志",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "VIUBUS_PEPS_0x1B1_E2Eerr",
+      "label": "VIUBUS PEPS 0x1B1 E2E错误",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "FaultSt_Lin1",
+      "label": "LIN1故障状态",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "FaultSt_Lin2",
+      "label": "LIN2故障状态",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "FaultSt_Lin3",
+      "label": "LIN3故障状态",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "ServerSt_0x28",
+      "label": "0x28服务状态",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "SesCtrlType",
+      "label": "会话控制类型",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "RequestData_0",
+      "label": "请求数据[0]",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "RequestData_1",
+      "label": "请求数据[1]",
+      "type": "hex"
+    },
+    {
+      "offset": 35,
+      "name": "RequestData_2",
+      "label": "请求数据[2]",
+      "type": "hex"
+    },
+    {
+      "offset": 36,
+      "name": "RequestData_3",
+      "label": "请求数据[3]",
+      "type": "hex"
+    },
+    {
+      "offset": 37,
+      "name": "RequestData_4",
+      "label": "请求数据[4]",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "DTCM_MR01 "
+  }
+}

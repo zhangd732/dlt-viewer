@@ -1,0 +1,166 @@
+{
+  "protocol": {
+    "name": "VIUR_IOC0_HSD1_MR",
+    "description": "VIUR Core0 大电流驱动输出1(座椅加热/后视镜加热/PSD离合器/倒车灯)",
+    "appId": "IOC0",
+    "contextId": "HSD1",
+    "payloadLength": 50,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatHeatr_Cush_MR_Cmd",
+      "label": "中排座椅坐垫加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatHeatr_Cush_MR_Duty",
+      "label": "中排座椅坐垫加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatHeatr_Cush_MR_Status",
+      "label": "中排座椅坐垫加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatHeatr_Cush_MR_Current",
+      "label": "中排座椅坐垫加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatHeatr_Cush_MR_Fault",
+      "label": "中排座椅坐垫加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SeatHeatr_Back_MR_Cmd",
+      "label": "中排座椅靠背加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SeatHeatr_Back_MR_Duty",
+      "label": "中排座椅靠背加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SeatHeatr_Back_MR_Status",
+      "label": "中排座椅靠背加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SeatHeatr_Back_MR_Current",
+      "label": "中排座椅靠背加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SeatHeatr_Back_MR_Fault",
+      "label": "中排座椅靠背加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "ExtrMirrHeatr_R_Cmd",
+      "label": "右外后视镜加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "ExtrMirrHeatr_R_Duty",
+      "label": "右外后视镜加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "ExtrMirrHeatr_R_Status",
+      "label": "右外后视镜加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "ExtrMirrHeatr_R_Current",
+      "label": "右外后视镜加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "ExtrMirrHeatr_R_Fault",
+      "label": "右外后视镜加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "PSDClutch_Ri_Cmd",
+      "label": "右侧PSD离合器命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "PSDClutch_Ri_Duty",
+      "label": "右侧PSD离合器占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "PSDClutch_Ri_Status",
+      "label": "右侧PSD离合器驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "PSDClutch_Ri_Current",
+      "label": "右侧PSD离合器电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "PSDClutch_Ri_Fault",
+      "label": "右侧PSD离合器故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_Rvs_R_Cmd",
+      "label": "右倒车灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_Rvs_R_Duty",
+      "label": "右倒车灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_Rvs_R_Status",
+      "label": "右倒车灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_Rvs_R_Current",
+      "label": "右倒车灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_Rvs_R_Fault",
+      "label": "右倒车灯故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "IOC0_HSD1_MR "
+  }
+}

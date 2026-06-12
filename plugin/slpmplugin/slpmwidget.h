@@ -1,5 +1,5 @@
 #pragma once
-#include "slpmdecoder.h"
+#include "protocolengine.h"
 #include <QWidget>
 #include <QList>
 
@@ -14,14 +14,16 @@ class SlpmWidget : public QWidget {
 public:
     explicit SlpmWidget(QWidget *parent = nullptr);
 
-    void addFrames(const QList<SlpmFrame> &frames);
+    // Called after engine loads protocols so the dropdown can be populated.
+    void updateProtocolList(const QList<ProtocolDef> &protocols);
+    void addFrames(const QList<DecodedFrame> &frames);
     void clearAll();
 
 private slots:
     void onCellClicked(int row, int col);
+    void onProtocolFilterChanged(int idx);
     void onEcuFilterChanged(int idx);
     void onClearClicked();
-    void onExportCsvClicked();
     void onMaximizeClicked();
 
 private:
@@ -29,15 +31,20 @@ private:
     void rebuildTable();
     void showDetail(int filteredRow);
     void updateCountLabel();
-    QColor rowColor(const SlpmFrame &f) const;
 
-    QTableWidget     *m_table      = nullptr;
-    QTextEdit        *m_detail     = nullptr;
-    QComboBox        *m_ecuCombo   = nullptr;
-    QLabel           *m_countLabel = nullptr;
-    QPushButton      *m_maxBtn     = nullptr;
+    QString   buildDetailHtml(const DecodedFrame &f) const;
+    QColor    rowBgColor(const DecodedFrame &f) const;
+    QString   rawHex(const QByteArray &data, int maxBytes = 15) const;
 
-    QList<SlpmFrame>  m_allFrames;
-    QList<int>        m_filtered;   // indices into m_allFrames matching ECU filter
-    QString           m_ecuFilter;  // empty = All
+    QTableWidget *m_table        = nullptr;
+    QTextEdit    *m_detail       = nullptr;
+    QComboBox    *m_protoCombo   = nullptr; // protocol filter
+    QComboBox    *m_ecuCombo     = nullptr; // ECU filter
+    QLabel       *m_countLabel   = nullptr;
+    QPushButton  *m_maxBtn       = nullptr;
+
+    QList<DecodedFrame> m_allFrames;
+    QList<int>          m_filtered;    // indices into m_allFrames passing both filters
+    QString             m_protoFilter; // empty = Auto (all)
+    QString             m_ecuFilter;   // empty = All
 };

@@ -1,0 +1,274 @@
+{
+  "protocol": {
+    "name": "VIUL_COMI_BSWL",
+    "description": "VIUL Core1 BSW通信/DoIP调试信息",
+    "appId": "COMI",
+    "contextId": "BSWL",
+    "payloadLength": 61,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "BswData_0",
+      "label": "BSW通信数据[0]",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "BswData_1",
+      "label": "BSW通信数据[1]",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "BswData_2",
+      "label": "BSW通信数据[2]",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "BswData_3",
+      "label": "BSW通信数据[3]",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "BswData_4",
+      "label": "BSW通信数据[4]",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "BswData_5",
+      "label": "BSW通信数据[5]",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "BswData_6",
+      "label": "BSW通信数据[6]",
+      "type": "uint8"
+    },
+    {
+      "offset": 7,
+      "name": "BswData_7",
+      "label": "BSW通信数据[7]",
+      "type": "uint8"
+    },
+    {
+      "offset": 8,
+      "name": "BswData_8",
+      "label": "BSW通信数据[8]",
+      "type": "uint8"
+    },
+    {
+      "offset": 9,
+      "name": "BswData_9",
+      "label": "BSW通信数据[9]",
+      "type": "uint8"
+    },
+    {
+      "offset": 10,
+      "name": "BswData_10",
+      "label": "BSW通信数据[10]",
+      "type": "uint8"
+    },
+    {
+      "offset": 11,
+      "name": "BswData_11",
+      "label": "BSW通信数据[11]",
+      "type": "uint8"
+    },
+    {
+      "offset": 12,
+      "name": "BswData_12",
+      "label": "BSW通信数据[12]",
+      "type": "uint8"
+    },
+    {
+      "offset": 13,
+      "name": "BswData_13",
+      "label": "BSW通信数据[13]",
+      "type": "uint8"
+    },
+    {
+      "offset": 14,
+      "name": "BswData_14",
+      "label": "BSW通信数据[14]",
+      "type": "uint8"
+    },
+    {
+      "offset": 15,
+      "name": "BswData_15",
+      "label": "BSW通信数据[15]",
+      "type": "uint8"
+    },
+    {
+      "offset": 16,
+      "name": "BswData_16",
+      "label": "BSW通信数据[16]",
+      "type": "uint8"
+    },
+    {
+      "offset": 17,
+      "name": "BswData_17",
+      "label": "BSW通信数据[17]",
+      "type": "uint8"
+    },
+    {
+      "offset": 18,
+      "name": "BswData_18",
+      "label": "BSW通信数据[18]",
+      "type": "uint8"
+    },
+    {
+      "offset": 19,
+      "name": "BswData_19",
+      "label": "BSW通信数据[19]",
+      "type": "uint8"
+    },
+    {
+      "offset": 20,
+      "name": "BswData_20",
+      "label": "BSW通信数据[20]",
+      "type": "uint8"
+    },
+    {
+      "offset": 21,
+      "name": "BswData_21",
+      "label": "BSW通信数据[21]",
+      "type": "uint8"
+    },
+    {
+      "offset": 22,
+      "name": "BswData_22",
+      "label": "BSW通信数据[22]",
+      "type": "uint8"
+    },
+    {
+      "offset": 23,
+      "name": "BswData_23",
+      "label": "BSW通信数据[23]",
+      "type": "uint8"
+    },
+    {
+      "offset": 24,
+      "name": "BswData_24",
+      "label": "BSW通信数据[24]",
+      "type": "uint8"
+    },
+    {
+      "offset": 25,
+      "name": "BswData_25",
+      "label": "BSW通信数据[25]",
+      "type": "uint8"
+    },
+    {
+      "offset": 26,
+      "name": "BswData_26",
+      "label": "BSW通信数据[26]",
+      "type": "uint8"
+    },
+    {
+      "offset": 27,
+      "name": "BswData_27",
+      "label": "BSW通信数据[27]",
+      "type": "uint8"
+    },
+    {
+      "offset": 28,
+      "name": "BswData_28",
+      "label": "BSW通信数据[28]",
+      "type": "uint8"
+    },
+    {
+      "offset": 29,
+      "name": "BswData_29",
+      "label": "BSW通信数据[29]",
+      "type": "uint8"
+    },
+    {
+      "offset": 30,
+      "name": "BswData_30",
+      "label": "BSW通信数据[30]",
+      "type": "uint8"
+    },
+    {
+      "offset": 31,
+      "name": "BswData_31",
+      "label": "BSW通信数据[31]",
+      "type": "uint8"
+    },
+    {
+      "offset": 32,
+      "name": "Reserved",
+      "label": "保留",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "rxDoIPMessageCount",
+      "label": "接收DoIP消息数",
+      "type": "uint32"
+    },
+    {
+      "offset": 37,
+      "name": "diagRequestCount",
+      "label": "诊断请求数",
+      "type": "uint32"
+    },
+    {
+      "offset": 41,
+      "name": "ackTxConfirmCount",
+      "label": "ACK发送确认数",
+      "type": "uint32"
+    },
+    {
+      "offset": 45,
+      "name": "diagResponseTxConfirmCount",
+      "label": "诊断响应发送确认数",
+      "type": "uint32"
+    },
+    {
+      "offset": 49,
+      "name": "lastStage",
+      "label": "最后阶段",
+      "type": "uint8"
+    },
+    {
+      "offset": 50,
+      "name": "lastResult",
+      "label": "最后结果",
+      "type": "uint8"
+    },
+    {
+      "offset": 51,
+      "name": "lastPayloadType",
+      "label": "最后Payload类型",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "lastSourceAddress",
+      "label": "最后源地址",
+      "type": "uint16"
+    },
+    {
+      "offset": 55,
+      "name": "lastTargetAddress",
+      "label": "最后目标地址",
+      "type": "uint16"
+    },
+    {
+      "offset": 57,
+      "name": "lastChannelIdx",
+      "label": "最后通道索引",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "COMI_BSWL "
+  }
+}

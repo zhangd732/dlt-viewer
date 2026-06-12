@@ -1,0 +1,196 @@
+{
+  "protocol": {
+    "name": "VIUL_IOC0_HSD1",
+    "description": "VIUL Core0 大电流驱动输出1(座椅加热/方向盘加热/灯光)",
+    "appId": "IOC0",
+    "contextId": "HSD1",
+    "payloadLength": 60,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "SeatHeatrFL_Cmd",
+      "label": "前左座椅加热命令(坐垫/靠背)",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "SeatHeatrFL_Duty",
+      "label": "前左座椅加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 3,
+      "name": "SeatHeatrFL_Status",
+      "label": "前左座椅加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "SeatHeatrFL_Current",
+      "label": "前左座椅加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 6,
+      "name": "SeatHeatrFL_Fault",
+      "label": "前左座椅加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 10,
+      "name": "SteerWhlHeatr_Cmd",
+      "label": "方向盘加热命令",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "SteerWhlHeatr_Duty",
+      "label": "方向盘加热占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 13,
+      "name": "SteerWhlHeatr_Status",
+      "label": "方向盘加热驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "SteerWhlHeatr_Current",
+      "label": "方向盘加热电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 16,
+      "name": "SteerWhlHeatr_Fault",
+      "label": "方向盘加热故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 20,
+      "name": "SeatHeatr_Cush_ML_Cmd",
+      "label": "中排左座椅加热坐垫命令",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "SeatHeatr_Cush_ML_Duty",
+      "label": "中排左座椅加热坐垫占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 23,
+      "name": "SeatHeatr_Cush_ML_Status",
+      "label": "中排左座椅加热坐垫驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "SeatHeatr_Cush_ML_Current",
+      "label": "中排左座椅加热坐垫电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 26,
+      "name": "SeatHeatr_Cush_ML_Fault",
+      "label": "中排左座椅加热坐垫故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 30,
+      "name": "Li_Lo_R_Cmd",
+      "label": "右后位置灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "Li_Lo_R_Duty",
+      "label": "右后位置灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 33,
+      "name": "Li_Lo_R_Status",
+      "label": "右后位置灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "Li_Lo_R_Current",
+      "label": "右后位置灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 36,
+      "name": "Li_Lo_R_Fault",
+      "label": "右后位置灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 40,
+      "name": "Li_TurnSig_RR_Cmd",
+      "label": "右后转向灯命令",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "Li_TurnSig_RR_Duty",
+      "label": "右后转向灯占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 43,
+      "name": "Li_TurnSig_RR_Status",
+      "label": "右后转向灯驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "Li_TurnSig_RR_Current",
+      "label": "右后转向灯电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 46,
+      "name": "Li_TurnSig_RR_Fault",
+      "label": "右后转向灯故障码(原始值)",
+      "type": "uint32"
+    },
+    {
+      "offset": 50,
+      "name": "SeatHeatr_Cush_TRL_Cmd",
+      "label": "三排左座椅加热坐垫命令",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "SeatHeatr_Cush_TRL_Duty",
+      "label": "三排左座椅加热坐垫占空比",
+      "type": "uint16"
+    },
+    {
+      "offset": 53,
+      "name": "SeatHeatr_Cush_TRL_Status",
+      "label": "三排左座椅加热坐垫驱动状态(原始值)",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "SeatHeatr_Cush_TRL_Current",
+      "label": "三排左座椅加热坐垫电流(mA)",
+      "type": "uint16"
+    },
+    {
+      "offset": 56,
+      "name": "SeatHeatr_Cush_TRL_Fault",
+      "label": "三排左座椅加热坐垫故障码(原始值)",
+      "type": "uint32"
+    }
+  ],
+  "summary": {
+    "template": "前左座椅加热:Cmd={SeatHeatrFL_Cmd} Duty={SeatHeatrFL_Duty} | 方向盘加热:Cmd={SteerWhlHeatr_Cmd} Duty={SteerWhlHeatr_Duty} | 中排左座椅加热坐垫:Cmd={SeatHeatr_Cush_ML_Cmd} Duty={SeatHeatr_Cush_ML_Duty} | 右后位置灯:Cmd={Li_Lo_R_Cmd} | 右后转向灯:Cmd={Li_TurnSig_RR_Cmd} | 三排左座椅加热坐垫:Cmd={SeatHeatr_Cush_TRL_Cmd} Duty={SeatHeatr_Cush_TRL_Duty}",
+    "shortTemplate": "HSD1 前左座椅={SeatHeatrFL_Cmd} 方向盘={SteerWhlHeatr_Cmd} 中排坐垫={SeatHeatr_Cush_ML_Cmd} 右位置灯={Li_Lo_R_Cmd} 右转向灯={Li_TurnSig_RR_Cmd} 三排坐垫={SeatHeatr_Cush_TRL_Cmd}"
+  }
+}

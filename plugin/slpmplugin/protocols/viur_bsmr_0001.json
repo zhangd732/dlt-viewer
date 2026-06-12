@@ -1,0 +1,400 @@
+{
+  "protocol": {
+    "name": "VIUR_BSMR_0001",
+    "description": "VIUR BCM中排座椅状态",
+    "appId": "BSMR",
+    "contextId": "0001",
+    "payloadLength": 64,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "Cfg_Seat",
+      "label": "座椅配置",
+      "type": "hex"
+    },
+    {
+      "offset": 1,
+      "name": "VIU_Voltage",
+      "label": "VIU电压",
+      "type": "hex"
+    },
+    {
+      "offset": 2,
+      "name": "Mid_PassengerSt",
+      "label": "中排乘客状态",
+      "type": "hex"
+    },
+    {
+      "offset": 3,
+      "name": "Vehicle_OTAStFlag",
+      "label": "车辆OTA状态标志",
+      "type": "hex"
+    },
+    {
+      "offset": 4,
+      "name": "MotorCurr_AllBack",
+      "label": "整体放倒电机电流",
+      "type": "hex"
+    },
+    {
+      "offset": 5,
+      "name": "MotorFault_AllBack",
+      "label": "整体放倒电机故障",
+      "type": "hex"
+    },
+    {
+      "offset": 6,
+      "name": "StopFlag_AllBack",
+      "label": "整体放倒停止标志",
+      "type": "hex"
+    },
+    {
+      "offset": 7,
+      "name": "StallFlag_AllBack",
+      "label": "整体放倒堵转标志",
+      "type": "hex"
+    },
+    {
+      "offset": 8,
+      "name": "HallSnsrFaultFlag_AllBack",
+      "label": "整体放倒霍尔传感器故障",
+      "type": "hex"
+    },
+    {
+      "offset": 9,
+      "name": "MotorCurr_Leg",
+      "label": "腿托电机电流",
+      "type": "hex"
+    },
+    {
+      "offset": 10,
+      "name": "MotorFault_Leg",
+      "label": "腿托电机故障",
+      "type": "hex"
+    },
+    {
+      "offset": 11,
+      "name": "StopFlag_Leg",
+      "label": "腿托停止标志",
+      "type": "hex"
+    },
+    {
+      "offset": 12,
+      "name": "StallFlag_Leg",
+      "label": "腿托堵转标志",
+      "type": "hex"
+    },
+    {
+      "offset": 13,
+      "name": "HallSnsrFaultFlag_Leg",
+      "label": "腿托霍尔传感器故障",
+      "type": "hex"
+    },
+    {
+      "offset": 14,
+      "name": "MotorCurr_Back",
+      "label": "靠背电机电流",
+      "type": "hex"
+    },
+    {
+      "offset": 15,
+      "name": "MotorFault_Back",
+      "label": "靠背电机故障",
+      "type": "hex"
+    },
+    {
+      "offset": 16,
+      "name": "StopFlag_Back",
+      "label": "靠背停止标志",
+      "type": "hex"
+    },
+    {
+      "offset": 17,
+      "name": "StallFlag_Back",
+      "label": "靠背堵转标志",
+      "type": "hex"
+    },
+    {
+      "offset": 18,
+      "name": "HallSnsrFaultFlag_Back",
+      "label": "靠背霍尔传感器故障",
+      "type": "hex"
+    },
+    {
+      "offset": 19,
+      "name": "BackApSts",
+      "label": "靠背位置状态",
+      "type": "hex"
+    },
+    {
+      "offset": 20,
+      "name": "LegApSts",
+      "label": "腿托位置状态",
+      "type": "hex"
+    },
+    {
+      "offset": 21,
+      "name": "FrontSeat_MotorCurrPos_Persent_Back",
+      "label": "前座椅靠背电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 22,
+      "name": "FrontSeat_MotorCurrPos_Persent_Xpos",
+      "label": "前座椅X向电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 23,
+      "name": "MidSeat_MotorCurrPos_Persent_AllBack",
+      "label": "中座椅整体放倒电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 24,
+      "name": "MidSeat_MotorCurrPos_Persent_Leg",
+      "label": "中座椅腿托电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 25,
+      "name": "MidSeat_MotorCurrPos_Persent_Back",
+      "label": "中座椅靠背电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 26,
+      "name": "MidSeat_MotorCurrPos_Persent_Xpos",
+      "label": "中座椅X向电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 27,
+      "name": "RearSeat_MotorCurrPos_Persent_Xpos",
+      "label": "后座椅X向电机电流位置百分比",
+      "type": "hex"
+    },
+    {
+      "offset": 28,
+      "name": "FrontSeat_MotorState_Back",
+      "label": "前座椅靠背电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 29,
+      "name": "FrontSeat_MotorState_Xpos",
+      "label": "前座椅X向电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 30,
+      "name": "MidSeat_MotorState_AllBack",
+      "label": "中座椅整体放倒电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 31,
+      "name": "MidSeat_MotorState_Leg",
+      "label": "中座椅腿托电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 32,
+      "name": "MidSeat_MotorState_Back",
+      "label": "中座椅靠背电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 33,
+      "name": "MidSeat_MotorState_Xpos",
+      "label": "中座椅X向电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 34,
+      "name": "RearSeat_MotorState_Xpos",
+      "label": "后座椅X向电机状态",
+      "type": "hex"
+    },
+    {
+      "offset": 35,
+      "name": "FrontSeat_MotorAdjModeSt_Back",
+      "label": "前座椅靠背调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 36,
+      "name": "FrontSeat_MotorAdjModeSt_Xpos",
+      "label": "前座椅X向调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 37,
+      "name": "FrontSeat_MotorAdjModeSt_Height",
+      "label": "前座椅高度调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 38,
+      "name": "MidSeat_MotorAdjModeSt_MidBack",
+      "label": "中座椅靠背调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 39,
+      "name": "MidSeat_MotorAdjModeSt_MidXpos",
+      "label": "中座椅X向调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 40,
+      "name": "MidSeat_MotorAdjModeSt_MidLeg",
+      "label": "中座椅腿托调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 41,
+      "name": "MidSeat_MotorAdjModeSt_Allbackpos",
+      "label": "中座椅整体放倒调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 42,
+      "name": "RearSeat_MotorAdjModeSt_Xpos",
+      "label": "后座椅X向调节模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 43,
+      "name": "SwtEasyButton_Signal",
+      "label": "易用按钮信号",
+      "type": "hex"
+    },
+    {
+      "offset": 44,
+      "name": "ICCZeroButton_Signal",
+      "label": "ICC零位按钮信号",
+      "type": "hex"
+    },
+    {
+      "offset": 45,
+      "name": "SwtZeroButton_Signal",
+      "label": "零位按钮信号",
+      "type": "hex"
+    },
+    {
+      "offset": 46,
+      "name": "FrontSeat_SwtStatus",
+      "label": "前座椅开关状态",
+      "type": "hex"
+    },
+    {
+      "offset": 47,
+      "name": "MidSeat_SwtStatus",
+      "label": "中座椅开关状态",
+      "type": "hex"
+    },
+    {
+      "offset": 48,
+      "name": "RearSeat_SwtStatus",
+      "label": "后座椅开关状态",
+      "type": "hex"
+    },
+    {
+      "offset": 49,
+      "name": "Swt_Boss_DirectOrLinSwt",
+      "label": "Boss直接/LIN开关",
+      "type": "hex"
+    },
+    {
+      "offset": 50,
+      "name": "LongSlide_LearnResult",
+      "label": "长滑轨学习结果",
+      "type": "hex"
+    },
+    {
+      "offset": 51,
+      "name": "SBRSwtFltSt",
+      "label": "SBR开关故障状态",
+      "type": "hex"
+    },
+    {
+      "offset": 52,
+      "name": "Vehicle_speed",
+      "label": "车速",
+      "type": "hex"
+    },
+    {
+      "offset": 53,
+      "name": "AutoLearnResult",
+      "label": "自动学习结果",
+      "type": "hex"
+    },
+    {
+      "offset": 54,
+      "name": "EasyMdeSt",
+      "label": "易用模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 55,
+      "name": "FrontSeat_PassengerSt",
+      "label": "前座椅乘客状态",
+      "type": "hex"
+    },
+    {
+      "offset": 56,
+      "name": "RearSeat_PassengerSt",
+      "label": "后座椅乘客状态",
+      "type": "hex"
+    },
+    {
+      "offset": 57,
+      "name": "ZeroModeSt",
+      "label": "零位模式状态",
+      "type": "hex"
+    },
+    {
+      "offset": 58,
+      "name": "ZGMFeedback",
+      "label": "ZGM反馈",
+      "type": "hex"
+    },
+    {
+      "offset": 59,
+      "name": "GearMode",
+      "label": "档位模式",
+      "type": "hex"
+    },
+    {
+      "offset": 60,
+      "name": "SysMode",
+      "label": "系统模式",
+      "type": "hex"
+    },
+    {
+      "offset": 61,
+      "name": "TargetSysMode",
+      "label": "目标系统模式",
+      "type": "hex"
+    },
+    {
+      "offset": 62,
+      "name": "Anti_ICC_VoiceCompleteFlag",
+      "label": "Anti ICC语音完成标志",
+      "type": "hex"
+    },
+    {
+      "offset": 63,
+      "name": "Bdc_VehMod",
+      "label": "Bdc车辆模式",
+      "type": "hex"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "BSMR_0001 "
+  }
+}

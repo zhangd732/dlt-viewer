@@ -1,0 +1,58 @@
+{
+  "protocol": {
+    "name": "VIUL_PEPS_0004",
+    "description": "VIUL PEPS钥匙学习结果",
+    "appId": "PEPS",
+    "contextId": "0004",
+    "payloadLength": 7,
+    "validateLength": true
+  },
+  "fields": [
+    {
+      "offset": 0,
+      "name": "KeyLearningRs",
+      "label": "钥匙学习结果",
+      "type": "uint8"
+    },
+    {
+      "offset": 1,
+      "name": "LearntKeyNum",
+      "label": "已学习钥匙数",
+      "type": "uint8"
+    },
+    {
+      "offset": 2,
+      "name": "NVMFobSYNC_0",
+      "label": "NVM Fob同步0",
+      "type": "uint8"
+    },
+    {
+      "offset": 3,
+      "name": "NVMFobSYNC_1",
+      "label": "NVM Fob同步1",
+      "type": "uint8"
+    },
+    {
+      "offset": 4,
+      "name": "NVMFobSYNC_2",
+      "label": "NVM Fob同步2",
+      "type": "uint8"
+    },
+    {
+      "offset": 5,
+      "name": "NVMFobSYNC_3",
+      "label": "NVM Fob同步3",
+      "type": "uint8"
+    },
+    {
+      "offset": 6,
+      "name": "NVMFobSYNC_4",
+      "label": "NVM Fob同步4",
+      "type": "uint8"
+    }
+  ],
+  "summary": {
+    "template": "",
+    "shortTemplate": "PEPS_0004 "
+  }
+}
